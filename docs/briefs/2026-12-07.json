@@ -1,0 +1,226 @@
+{
+ "date": "2026-12-07",
+ "editorials": [
+  {
+   "date": "7 Dec 2026",
+   "examUse": "River erosion and climate displacement / wastage of public money in development projects.",
+   "source": "The Daily Star",
+   "summary": "Between 2000 and 2025 the government put more than Tk 1,700 crore into 17 projects to control Jamuna erosion in Sariakandi, Sonatola and Dhunat, yet the river keeps taking homes and farmland. The BWDB now proposes a Tk 1,516 crore project plus a Tk 47 crore one. The paper says embankments alone cannot tame a river that changes course; dredging, river management, study of past failures and consultation with local people are needed, along with a database of displaced families and one long-term plan.",
+   "title": "Stop funding river projects doomed to fail",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/stop-funding-river-projects-doomed-fail-4354936"
+  },
+  {
+   "date": "7 Dec 2026",
+   "examUse": "Women's empowerment and labour rights / health and dignity of marginalised workers.",
+   "source": "The Daily Star",
+   "summary": "Women in tea gardens face long hours, hard work, poor sanitation and little healthcare. A study at Malnicherra found 65.7% of women had joint or muscle pain, compared with 41.7% of men. Fear of losing wages or housing keeps many from treatment. Owners must provide clinics, safe water and toilets, the government must inspect, and the new union must prioritise women.",
+   "title": "Don't neglect women tea workers' health",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/dont-neglect-women-tea-workers-health-4354306"
+  },
+  {
+   "date": "6 Dec 2026",
+   "examUse": "Inflation and the poor / food security / the informal economy.",
+   "source": "The Daily Star",
+   "summary": "A BIDS–BRAC study using a 'Khichuri Index' found rickshaw pullers can afford only about 2.11 meals per family member a day. Women in informal work earn 44.4% less than men at the median (Tk 400 vs Tk 600 daily in agriculture). Open market sales of rice and flour fell 22%. The paper calls for minimum wage floors, stable food prices, targeted aid and equal pay.",
+   "title": "Ensure food security for informal workers",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/ensure-food-security-informal-workers-4354111"
+  }
+ ],
+ "facts": [
+  "November 2026 inflation (BBS): 7.97%, the lowest in 52 months.",
+  "Gross forex reserves: $34.08bn; BPM6: $29.26bn (6 Dec).",
+  "Banking Sector Crisis Management Council: 7 members, headed by BB Governor Mostaqur Rahman, under the Bank Resolution Act.",
+  "Defaulted loans at end-September 2026: Tk 6,27,404 crore (about 34%).",
+  "FY27 growth forecasts: BIDS 4.4%, IMF 3.2%, World Bank 3.4%, ADB 4%; government target 6.5%."
+ ],
+ "focus": {
+  "ideas": [
+   "Causes: revenue shortfall, large energy subsidies, the new pay scale, and foreign loan repayments exceeding new loans.",
+   "Scale: Tk 76,000 crore in five months, about double last year's pace.",
+   "Crowding out: private credit grows 4.48% against a 6.8% target, while government credit grows 35.73%.",
+   "Risk: banks already carry about 34% defaulted loans, so liquidity is strained.",
+   "Way forward: widen the tax net, cut waste, speed up the ADP, spend borrowed money only on productive sectors."
+  ],
+  "openings": [
+   "When a government cannot raise enough revenue, it turns to the banks, and in Bangladesh this turn has become a rush.",
+   "In just five months, the state has borrowed twice as much from banks as a year ago, raising an urgent question: who is left to lend to the private sector?"
+  ],
+  "topic": "Rising government borrowing from banks: causes and consequences"
+ },
+ "headline": "Inflation drops to a 52-month low while government bank borrowing doubles and BB tightens forex rules.",
+ "keyFigures": [
+  {
+   "label": "Inflation, November",
+   "value": "7.97%"
+  },
+  {
+   "label": "Gross forex reserves",
+   "value": "$34.08bn"
+  },
+  {
+   "label": "Govt bank borrowing, Jul–Nov",
+   "value": "Tk 76,000cr"
+  },
+  {
+   "label": "Defaulted loans share",
+   "value": "≈34%"
+  },
+  {
+   "label": "BIDS FY27 growth forecast",
+   "value": "4.4%"
+  }
+ ],
+ "news": [
+  {
+   "date": "7 Dec",
+   "numbers": [
+    "Overall 7.97% (Oct 8.27%)",
+    "Non-food 9.26% (Oct 9.89%)",
+    "Food 6.44% (Oct 6.40%)",
+    "July 2022: 7.48%"
+   ],
+   "source": "TBS",
+   "summary": "BBS data show inflation eased from 8.27% in October, mainly because non-food inflation slowed. Food inflation rose very slightly. The last lower level was July 2022.",
+   "title": "Inflation falls to 7.97% in November, lowest in 52 months",
+   "url": "https://www.tbsnews.net/economy/inflation-falls-797-nov-lowest-52-months-1625996"
+  },
+  {
+   "date": "7 Dec",
+   "numbers": [
+    "Circular: 6 Dec 2026",
+    "Applies to AD banks"
+   ],
+   "source": "The Financial Express",
+   "summary": "A Bangladesh Bank circular issued on Sunday tells authorised dealer banks to arrange foreign currency for clients' import payments from their own resources or the interbank market, not through 'corporate deals' with other banks. The aim is more discipline and transparency in the forex market.",
+   "title": "BB bars banks from sending importers elsewhere for dollars",
+   "url": "https://thefinancialexpress.com.bd/trade/bb-restricts-direct-forex-purchases"
+  },
+  {
+   "date": "6 Dec",
+   "numbers": [
+    "Gross $34.08bn",
+    "BPM6 $29.26bn"
+   ],
+   "source": "The Financial Express / BSS",
+   "summary": "Bangladesh Bank data show gross reserves at $34.08 billion; under the IMF's BPM6 method they stand at $29.26 billion.",
+   "title": "Gross forex reserves rise to $34.08 billion",
+   "url": "https://thefinancialexpress.com.bd/bangladesh/gross-forex-reserves-rise-to-3408b"
+  },
+  {
+   "date": "6 Dec",
+   "numbers": [
+    "Tk 76,000cr (Jul–Nov)",
+    "Target Tk 1.12 lakh cr",
+    "Last year Tk 37,000cr",
+    "NBR shortfall Tk 55,644cr",
+    "ADP use 6.53% (Jul–Oct)"
+   ],
+   "source": "TBS",
+   "summary": "Weak revenue, heavy energy subsidies and rising spending pushed net bank borrowing in July–November to about 68% of the yearly target, more than double last year's pace. Economists warn it may crowd out private credit.",
+   "title": "Govt borrows Tk 76,000 crore from banks in five months",
+   "url": "https://www.tbsnews.net/economy/govt-borrows-tk76000cr-banks-first-5-months-fy27-68-annual-target-1625386"
+  },
+  {
+   "date": "5 Dec",
+   "numbers": [
+    "Defaulted loans Tk 6,27,404cr (≈34%)",
+    "Provision shortfall Tk 2,18,338cr"
+   ],
+   "source": "TBS",
+   "summary": "Formed under the Bank Resolution Act and headed by Governor Mostaqur Rahman, the council will coordinate regulators and ministries to manage systemic banking crises.",
+   "title": "BB forms 7-member Banking Sector Crisis Management Council",
+   "url": "https://www.tbsnews.net/economy/banking/bangladesh-bank-forms-7-member-council-tackle-banking-sector-crisis-1624126"
+  },
+  {
+   "date": "6 Dec",
+   "numbers": [
+    "BIDS 4.4%",
+    "IMF 3.2%",
+    "WB 3.4%",
+    "ADB 4%",
+    "Govt target 6.5%",
+    "Private credit Oct 4.48% (target 6.8%)"
+   ],
+   "source": "TBS & FE",
+   "summary": "BIDS's forecast is above international lenders' but below the government target. Private credit growth rose to 4.48% in October thanks to an incentive loan scheme, while government credit grew 35.73%.",
+   "title": "BIDS projects 4.4% GDP growth; private credit edges up",
+   "url": "https://www.tbsnews.net/economy/bangladeshs-gdp-growth-projected-44-fy27-bids-1624641"
+  }
+ ],
+ "translations": [
+  {
+   "bn": "নভেম্বর মাসে দেশের সার্বিক মূল্যস্ফীতি কমে ৭.৯৭ শতাংশে নেমে এসেছে, যা গত ৫২ মাসের মধ্যে সর্বনিম্ন।",
+   "en": "Overall inflation in the country fell to 7.97 percent in November, the lowest in 52 months."
+  },
+  {
+   "bn": "রাজস্ব আদায়ে ঘাটতি থাকায় সরকার ব্যাংক থেকে বেশি ঋণ নিচ্ছে, ফলে বেসরকারি খাতে ঋণপ্রবাহ কমে যেতে পারে।",
+   "en": "As revenue collection is falling short, the government is borrowing more from banks, which may reduce the flow of credit to the private sector."
+  },
+  {
+   "bn": "চা বাগানের নারী শ্রমিকদের জন্য নিরাপদ পানি, স্বাস্থ্যসম্মত শৌচাগার ও মানসম্মত চিকিৎসা নিশ্চিত করা মালিকদের দায়িত্ব।",
+   "en": "It is the owners' responsibility to ensure safe water, hygienic toilets and quality healthcare for women workers in tea gardens."
+  }
+ ],
+ "vocab": [
+  {
+   "bangla": "খেলাপি ঋণ",
+   "example": "High NPLs weaken a bank's capital base.",
+   "meaning": "A loan not being repaid on time",
+   "term": "Non-performing loan (NPL)"
+  },
+  {
+   "bangla": "প্রভিশন ঘাটতি",
+   "example": "The provisioning shortfall shows how fragile some banks are.",
+   "meaning": "When a bank sets aside too little money to cover bad loans",
+   "term": "Provisioning shortfall"
+  },
+  {
+   "bangla": "বেসরকারি খাতকে সংকুচিত করা",
+   "example": "Excessive state borrowing may crowd out private investment.",
+   "meaning": "Government borrowing leaving less credit for private firms",
+   "term": "Crowd out"
+  },
+  {
+   "bangla": "পয়েন্ট-টু-পয়েন্ট মূল্যস্ফীতি",
+   "example": "Point-to-point inflation dropped below 8%.",
+   "meaning": "Price change compared with the same month last year",
+   "term": "Point-to-point inflation"
+  },
+  {
+   "bangla": "আন্তঃব্যাংক বাজার",
+   "example": "Banks must now source dollars from the interbank market.",
+   "meaning": "Where banks trade money or currency with each other",
+   "term": "Interbank market"
+  },
+  {
+   "bangla": "রাজস্ব ঘাটতি",
+   "example": "A revenue shortfall forces the state to borrow.",
+   "meaning": "Collecting less tax than planned",
+   "term": "Revenue shortfall"
+  },
+  {
+   "bangla": "পদ্ধতিগত সংকট",
+   "example": "A few weak banks can trigger a systemic crisis.",
+   "meaning": "A problem that threatens the whole financial system",
+   "term": "Systemic crisis"
+  },
+  {
+   "bangla": "নদীভাঙন",
+   "example": "Riverbank erosion makes thousands homeless every year.",
+   "meaning": "A river washing away land on its banks",
+   "term": "Riverbank erosion"
+  },
+  {
+   "bangla": "দায়বদ্ধ পক্ষ",
+   "example": "Employers are the main duty-bearers for workers' health.",
+   "meaning": "The body responsible for protecting someone's rights",
+   "term": "Duty-bearer"
+  },
+  {
+   "bangla": "জীবনযাত্রার ব্যয়ের সঙ্গে তাল মেলাতে না পারা",
+   "example": "Many wages have fallen behind the cost of living.",
+   "meaning": "Income rising more slowly than prices",
+   "term": "Fall behind the cost of living"
+  }
+ ]
+}
