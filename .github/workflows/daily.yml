@@ -1,0 +1,66 @@
+name: Daily BB Exam Brief
+
+on:
+  schedule:
+    - cron: "35 0 * * *"   # 00:35 UTC = 6:35 AM Dhaka time (GitHub may start it a little late)
+  workflow_dispatch:        # lets you press "Run workflow" by hand
+  push:
+    branches: [main]        # republishes the website when you change files
+
+permissions:
+  contents: write           # save each brief in docs/briefs
+  pages: write              # publish the website
+  id-token: write
+
+concurrency:
+  group: bb-exam-daily
+  cancel-in-progress: false
+
+jobs:
+  brief:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Make today's brief
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: python bbdaily.py
+
+      - name: Save the brief in the repository
+        run: |
+          git config user.name "bb-exam-daily"
+          git config user.email "actions@users.noreply.github.com"
+          git add docs/briefs/
+          git diff --cached --quiet || git commit -m "Brief for $(TZ=Asia/Dhaka date +%F)"
+          git push
+
+  website:
+    needs: brief
+    if: ${{ !cancelled() && needs.brief.result != 'failure' }}
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}   # includes the brief saved a moment ago
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+      - id: deploy
+        uses: actions/deploy-pages@v4
