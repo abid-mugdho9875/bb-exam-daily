@@ -1,0 +1,37 @@
+# BB Exam Daily
+
+A free daily study brief for the Bangladesh Bank AD / Officer exam.
+Every morning it reads The Daily Star, The Financial Express and The Business Standard,
+asks Google Gemini to write a study brief, saves it, and publishes it on the website.
+Every day's brief is kept, so you can open any earlier day from the date buttons.
+
+Website: https://abid-mugdho9875.github.io/bb-exam-daily/
+
+## Files
+
+| File | What it does |
+|---|---|
+| `bbdaily.py` | Collects the news, asks Gemini, saves `docs/briefs/YYYY-MM-DD.json` and rebuilds `docs/briefs/index.json` |
+| `.github/workflows/daily.yml` | Runs the script every morning (8:05 AM, with backups at 8:50 and 9:35 AM Dhaka time) and publishes the website |
+| `docs/index.html` | The website |
+| `docs/briefs/` | One file per day, plus `index.json` (the list of all days). Old days are never deleted |
+
+## One-time setup
+
+1. **Secrets:** Settings > Secrets and variables > Actions > New repository secret
+   - `GEMINI_API_KEY` (required, free from https://aistudio.google.com/apikey)
+   - `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID` (optional, to also get the brief on Telegram)
+2. **Pages:** Settings > Pages > Source: **GitHub Actions**
+3. **Actions:** Settings > Actions > General > Allow all actions
+4. Keep the workflow file on the **main** branch, in `.github/workflows/`.
+
+## Daily use
+
+Nothing to do. Open the website each morning.
+To make a brief by hand: Actions > Daily BB Exam Brief > Run workflow.
+
+## If a day is missing
+
+Actions > Daily BB Exam Brief: open the run for that day.
+- No run at all: GitHub skipped it; press Run workflow.
+- Red X: open "Make today's brief" and read the error (usually the Gemini key or quota).

@@ -17,6 +17,7 @@ Usage:
   python bbdaily.py                 normal daily run
   python bbdaily.py --test-telegram send a test message only
   python bbdaily.py --from-json F   send an existing brief file (no news, no AI)
+  python bbdaily.py --index         rebuild docs/briefs/index.json only
 """
 
 import html
@@ -38,6 +39,12 @@ UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
 MODELS = ["gemini-3.5-flash", "gemini-2.5-flash", "gemini-3.1-flash-lite"]
 SAVE_DIR = os.path.join("docs", "briefs")
 TG_LIMIT = 3900  # Telegram allows 4096 characters per message
+
+# FIX: time limits, so a slow or blocked news site can never make the whole
+# GitHub job run past its time limit (a timed-out job saves nothing).
+PAGE_TIMEOUT = 15          # seconds for one news page
+COLLECT_BUDGET = 6 * 60    # seconds for all news collecting together
+GEMINI_TIMEOUT = 120       # seconds for one Gemini call
 
 # Where to look. Each source: listing page, regex a link must match, how many.
 SOURCES = {
@@ -72,7 +79,7 @@ def log(*a):
     print(*a, file=sys.stderr, flush=True)
 
 
-def fetch(url, data=None, headers=None, timeout=30):
+def fetch(url, data=None, headers=None, timeout=PAGE_TIMEOUT):
     h = {"User-Agent": UA, "Accept-Language": "en-US,en;q=0.9"}
     h.update(headers or {})
     req = urllib.request.Request(url, data=data, headers=h)
@@ -168,8 +175,13 @@ def score(item):
 
 def collect():
     found, notes = {"editorial": [], "news": []}, []
+    deadline = time.time() + COLLECT_BUDGET
     for kind, sources in SOURCES.items():
         for name, page_url, pattern, limit in sources:
+            if time.time() > deadline:
+                log(f"Time budget used up, skipping {page_url}")
+                notes.append(f"{name} was partly skipped (slow sites)")
+                continue
             log(f"Reading {page_url}")
             try:
                 links = list_links(page_url, fetch(page_url), pattern, limit)
@@ -179,6 +191,10 @@ def collect():
                     links.sort(key=score, reverse=True)
                 for it in links[:limit]:
                     it["source"] = name
+                    if time.time() > deadline:  # keep the headline, skip the page
+                        it["text"] = ""
+                        found[kind].append(it)
+                        continue
                     found[kind].append(article(it))
                     time.sleep(1)
             except Exception as e:
@@ -251,7 +267,7 @@ def gemini(prompt):
         for attempt in range(2):
             try:
                 log(f"Asking Gemini ({model})")
-                res = json.loads(fetch(url, data=body, timeout=180, headers={
+                res = json.loads(fetch(url, data=body, timeout=GEMINI_TIMEOUT, headers={
                     "x-goog-api-key": key, "Content-Type": "application/json"}))
                 text = "".join(p.get("text", "") for p in
                                res["candidates"][0]["content"]["parts"])
@@ -383,12 +399,14 @@ def save(brief, date):
 
 def write_index():
     """docs/briefs/index.json: every saved date, newest first, for the website."""
+    os.makedirs(SAVE_DIR, exist_ok=True)
     days = sorted((f[:-5] for f in os.listdir(SAVE_DIR)
                    if re.fullmatch(r"\d{4}-\d{2}-\d{2}\.json", f)), reverse=True)
     entries = []
     for d in days:
         try:
-            b = json.load(open(os.path.join(SAVE_DIR, d + ".json"), encoding="utf-8"))
+            with open(os.path.join(SAVE_DIR, d + ".json"), encoding="utf-8") as fh:
+                b = json.load(fh)
         except Exception:
             continue
         entries.append({"date": d, "headline": b.get("headline", "")})
@@ -422,11 +440,12 @@ def main():
     if not os.environ.get("GEMINI_API_KEY"):
         sys.exit("Missing setting: GEMINI_API_KEY. Add it under Settings > Secrets and variables > Actions.")
 
+    log(f"Making the brief for {date} (Dhaka date)")
     found, notes = collect()
     log(f"Found {len(found['editorial'])} opinion pieces and {len(found['news'])} news items")
     if not found["editorial"] and not found["news"]:
         notify("⚠️ BB Exam Daily: no news could be collected today. The newspaper sites "
-               "may be down or may have changed. It will try again tomorrow.")
+               "may be down or may have changed. It will try again at the next backup time.")
         sys.exit(1)
 
     prompt = PROMPT.format(date=date, editorials=block(found["editorial"]), news=block(found["news"]))
@@ -444,8 +463,11 @@ def main():
     save(brief, date)
     log(f"Saved {SAVE_DIR}/{date}.json")
     if telegram_on():
-        send_all(to_messages(brief, date, notes))
-        log("Also sent to Telegram.")
+        try:  # FIX: a Telegram problem must not stop the brief being saved and published
+            send_all(to_messages(brief, date, notes))
+            log("Also sent to Telegram.")
+        except Exception as err:
+            log("Telegram failed, but the brief is saved:", err)
 
 
 if __name__ == "__main__":
