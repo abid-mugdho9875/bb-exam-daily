@@ -1,9 +1,12 @@
+# This file must stay at .github/workflows/daily.yml (with the dot) on the main branch.
+# GitHub only reads workflows from that folder, and only runs the schedule from main.
 name: Daily BB Exam Brief
 on:
   schedule:
-    - cron: "5 2 * * *"
-    - cron: "50 2 * * *"
-    - cron: "35 3 * * *"
+    # Cron times are UTC. Dhaka = UTC + 6. Later tries are skipped if today's brief exists.
+    - cron: "5 2 * * *"    # 08:05 Dhaka, main run
+    - cron: "50 2 * * *"   # 08:50 Dhaka, backup
+    - cron: "35 3 * * *"   # 09:35 Dhaka, backup
   workflow_dispatch:
     inputs:
       force:
