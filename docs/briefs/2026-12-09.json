@@ -1,0 +1,204 @@
+{
+ "headline": "Bangladesh's point-to-point inflation fell to a 52-month low of 7.97% in November 2026, driven primarily by a reduction in non-food price pressures.",
+ "keyFigures": [
+  {
+   "value": "7.97%",
+   "label": "Inflation, November 2026"
+  },
+  {
+   "value": "4.48%",
+   "label": "Private Credit Growth, October"
+  },
+  {
+   "value": "$7.91B",
+   "label": "Import LC Settlements, November"
+  },
+  {
+   "value": "145,480",
+   "label": "Tk 10m+ Deposit Accounts, Sept"
+  },
+  {
+   "value": "Tk 5M",
+   "label": "New Min Block Trade Floor"
+  }
+ ],
+ "editorials": [
+  {
+   "title": "Stop funding river projects doomed to fail",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/stop-funding-river-projects-doomed-fail-4354936",
+   "source": "The Daily Star",
+   "summary": "Repeated government initiatives costing hundreds of crores have failed to protect communities along the Jamuna River from severe bank erosion and displacement. Short-sighted embankment projects often wash away quickly because they lack proper scientific river management like dredging and local consultation. The Water Development Board must abandon piecemeal spending in favor of an integrated long-term plan coupled with direct support for displaced citizens.",
+   "examUse": "Climate change adaptation, sustainable infrastructure planning, and public expenditure efficiency."
+  },
+  {
+   "title": "Public safety must be a priority",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/public-safety-must-be-priority-4355986",
+   "source": "The Daily Star",
+   "summary": "A BIDS research paper highlights growing public anxiety over personal security, particularly in Dhaka division where nearly half of citizens fear muggings or physical attacks. Despite earlier data reflecting citizen perceptions, recent police statistics confirm a rise in major crimes across the nation. The government needs to enhance police professionalism, protect witnesses, and incorporate community policing to restore public faith in law enforcement.",
+   "examUse": "Good governance, administrative reform, and public law and order in socio-economic development."
+  },
+  {
+   "title": "Can we break the cycle of corruption or just keep changing its beneficiaries?",
+   "url": "https://www.thedailystar.net/opinion/views/news/can-we-break-the-cycle-corruption-or-just-keep-changing-its-beneficiaries-4356041",
+   "source": "The Daily Star",
+   "summary": "Systemic corruption acts as a major barrier to economic development, illicitly draining billions of dollars annually from Bangladesh while burdening poor households through mandatory service bribes. Weak and politicized state institutions protect corrupt networks, exacerbating wealth inequality and eroding basic human rights. Addressing this crisis requires structural anti-corruption reforms and international cooperation to recover stolen foreign assets.",
+   "examUse": "Anti-corruption measures, financial transparency, capital flight, and economic inequality."
+  }
+ ],
+ "news": [
+  {
+   "title": "Inflation drops to 52-month low at 7.97pc",
+   "url": "https://thefinancialexpress.com.bd/economy/inflation-drops-to-52-month-low-at-797pc",
+   "source": "The Financial Express",
+   "summary": "Bangladesh's overall point-to-point inflation dropped to 7.97 percent in November 2026, marking its lowest level in 52 months. The slowdown was driven by a decrease in non-food inflation to 9.26 percent, whereas food inflation rose slightly to 6.44 percent. However, the wage growth rate of 7.71 percent still trailed behind inflation, maintaining pressure on the purchasing power of low-income workers.",
+   "numbers": [
+    "7.97% November overall inflation",
+    "9.26% non-food inflation",
+    "6.44% food inflation",
+    "7.71% wage growth rate"
+   ]
+  },
+  {
+   "title": "BB ban on corporate dollar deals may raise importers' costs",
+   "url": "https://www.tbsnews.net/economy/banking/bb-ban-corporate-dollar-deals-may-raise-importers-costs-1626521",
+   "source": "The Business Standard",
+   "summary": "The Bangladesh Bank has instructed commercial banks to stop participating in corporate dollar deals, requiring the bank handling an import letter of credit to source foreign exchange internally or through the interbank market. Industry experts worry that removing the ability of importers to negotiate rates across different banks could increase transaction costs and weaken buyer bargaining power. Central bank officials state the measure aims to eliminate informal rates and build a disciplined, transparent interbank foreign exchange market.",
+   "numbers": [
+    "$70 million central bank sales",
+    "Tk 124.70-124.75 remittance rate"
+   ]
+  },
+  {
+   "title": "Import LC payments jump 41% in November on costly fuel",
+   "url": "https://www.tbsnews.net/economy/banking/import-lc-payments-jump-41-november-costly-fuel-1627711",
+   "source": "The Business Standard",
+   "summary": "Commercial banks in Bangladesh settled $7.91 billion in import letters of credit during November, a 40.75 percent increase from the same period last year. High energy import costs paid by public sector institutions like Petrobangla and the Bangladesh Petroleum Corporation drove the payment surge, surpassing total export and remittance inflows by roughly $1 billion. In response to exchange rate pressures, the central bank intervened by selling foreign reserves to stabilize the greenback.",
+   "numbers": [
+    "$7.91 billion import LC settlements",
+    "40.75% YoY LC payment surge",
+    "122.40% POL payment rise (July-Oct)"
+   ]
+  },
+  {
+   "title": "October brings modest recovery in private credit growth to 4.48pc",
+   "url": "https://thefinancialexpress.com.bd/economy/october-brings-modest-recovery-in-private-credit-growth-to-448pc",
+   "source": "The Financial Express",
+   "summary": "Growth in private sector lending reached 4.48 percent year-on-year in October, rising slightly from 4.07 percent in September due to faster loan disbursements under an incentive framework. Meanwhile, government borrowing from banks surged significantly by 35.73 percent, bringing outstanding public credit to Tk 5.3 trillion. Total private sector loans stood at Tk 18.38 trillion, though growth remains well below the central bank's target of 6.8 percent.",
+   "numbers": [
+    "4.48% October private credit growth",
+    "35.73% public credit growth",
+    "Tk 18.38 trillion total private loans"
+   ]
+  },
+  {
+   "title": "BSEC tightens block-trade rules, halves circuit breaker range",
+   "url": "https://thefinancialexpress.com.bd/stock/bsec-tightens-block-trade-rules-halves-circuit-breaker-range",
+   "source": "The Financial Express",
+   "summary": "The Bangladesh Securities and Exchange Commission has increased the minimum order size on the block market from Tk 0.5 million to Tk 5 million to prevent price manipulation and protect retail investors. Additionally, the regulator narrowed the circuit breaker limit for block trades from 10 percent to 5 percent. The BSEC also imposed heavy monetary penalties on former executives of Sonali Paper & Board Mills and Aamra Group companies over financial irregularities.",
+   "numbers": [
+    "Tk 5 million new minimum block value",
+    "5% circuit breaker limit",
+    "Tk 500 million fine on ex-directors"
+   ]
+  },
+  {
+   "title": "Banks cannot keep cash, dollars, firearms in lockers: Bangladesh Bank",
+   "url": "https://www.tbsnews.net/economy/banking/banks-cannot-keep-cash-dollars-firearms-lockers-bb-1627316",
+   "source": "The Business Standard",
+   "summary": "The central bank issued uniform locker operating guidelines effective January 1, 2027, strictly prohibiting clients from storing cash, foreign currency, weapons, explosives, and narcotics in bank vaults. Under the rules, banks can charge up to three years' rent as a security deposit, which must earn interest at savings account rates, and locker rental fees cannot be increased more than once every three years. Furthermore, financial institutions are mandated to procure comprehensive insurance cover and maintain CCTV footage of locker room access points for 360 days.",
+   "numbers": [
+    "January 1, 2027 effective date",
+    "3 years maximum security deposit rent",
+    "360 days minimum CCTV retention"
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "term": "Macroeconometric",
+   "meaning": "Relating to mathematical and statistical models used to analyze large-scale economic systems.",
+   "bangla": "সামষ্টিক অর্থনীতিমিতিক",
+   "example": "Economists used a macroeconometric model to forecast growth trends for the upcoming decade."
+  },
+  {
+   "term": "Circuit breaker",
+   "meaning": "A regulatory threshold that temporarily halts or restricts price movements of securities.",
+   "bangla": "সার্কিট ব্রেকার / দরের সীমা",
+   "example": "The stock exchange applied a strict circuit breaker to limit excessive volatility in share prices."
+  },
+  {
+   "term": "Dredging",
+   "meaning": "The removal of silt, sediment, and mud from the bottom of rivers or waterways.",
+   "bangla": "নদী খনন প্রক্রিয়া",
+   "example": "Regular dredging of the river bed helps reduce flood risks during the monsoon season."
+  },
+  {
+   "term": "Repatriation",
+   "meaning": "The process of returning money, assets, or individuals back to their country of origin.",
+   "bangla": "দেশে অর্থ বা সম্পদ ফেরত আনা",
+   "example": "The government is seeking international assistance for the repatriation of siphoned capital."
+  },
+  {
+   "term": "Regasification",
+   "meaning": "A process of converting liquefied natural gas back into a gaseous state.",
+   "bangla": "পুনঃগ্যাসীয়করণ",
+   "example": "The floating terminal increased its daily regasification output to supply domestic power plants."
+  },
+  {
+   "term": "Subdued",
+   "meaning": "Lacking energy, intensity, or strong activity; suppressed.",
+   "bangla": "মন্থর বা দমিত",
+   "example": "Subdued industrial demand led to a temporary drop in capital machinery imports."
+  },
+  {
+   "term": "Dereliction",
+   "meaning": "The deliberate failure to perform one's duty or responsibilities.",
+   "bangla": "দায়িত্বে অবহেলা",
+   "example": "Public officials were reprimanded for dereliction of duty in managing government tenders."
+  },
+  {
+   "term": "Outstrip",
+   "meaning": "To exceed, surpass, or grow faster than something else.",
+   "bangla": "ছাপিয়ে যাওয়া বা অতিক্রম করা",
+   "example": "Persistent inflation continued to outstrip nominal wage growth across major sectors."
+  }
+ ],
+ "focus": {
+  "topic": "Managing Structural Inflation and Foreign Currency Pressures in Bangladesh: Challenges and Policy Options",
+  "ideas": [
+   "Distinguish between monetary inflation drivers and structural supply constraints like energy shortages and global fuel price spikes.",
+   "Assess central bank interventions, including ending corporate dollar deals and selling reserves to stabilize the foreign exchange market.",
+   "Analyze the expanding imbalance between large energy import obligations and incoming foreign currency from exports and remittances.",
+   "Highlight the persistent decline in real purchasing power as wage growth continuously trails behind consumer inflation.",
+   "Propose structural reforms such as interbank forex market integration, long-term energy contracts, and enhanced capital market discipline."
+  ],
+  "openings": [
+   "Although headline inflation in Bangladesh has eased to a multi-year low, persistent structural bottlenecks and elevated energy import bills continue to weigh heavily on consumer purchasing power.",
+   "Restoring macroeconomic stability requires moving beyond traditional monetary tightening to address fundamental foreign exchange imbalances and market discipline."
+  ]
+ },
+ "translations": [
+  {
+   "bn": "নভেম্বর মাসে দেশে মূল্যস্ফীতির হার কমে ৭.৯৭ শতাংশে নেমে এসেছে, যা গত ৫২ মাসের মধ্যে সর্বনিম্ন।",
+   "en": "Overall inflation in the country dropped to 7.97 percent in November, marking the lowest rate in 52 months."
+  },
+  {
+   "bn": "জ্বালানি আমদানির ব্যয় বৃদ্ধি পাওয়ায় নভেম্বরে ব্যাংকগুলোর এলসি নিষ্পত্তি ৪১ শতাংশ বেড়েছে।",
+   "en": "Import LC settlements by banks surged by 41 percent in November due to rising energy import costs."
+  },
+  {
+   "bn": "কেন্দ্রীয় ব্যাংক বাণিজ্যিক ব্যাংকগুলোকে করপোরেট ডলার লেনদেন বন্ধ করার নির্দেশ দিয়েছে।",
+   "en": "The central bank has instructed commercial banks to cease corporate dollar transactions."
+  }
+ ],
+ "facts": [
+  "November 2026 point-to-point inflation in Bangladesh fell to 7.97%, the lowest level in 52 months.",
+  "The BSEC raised the minimum transaction floor in the block market from Tk 0.5 million to Tk 5 million.",
+  "Bangladesh Bank issued uniform guidelines banning cash, foreign currency, and firearms from bank deposit lockers effective January 1, 2027.",
+  "Private sector credit growth in Bangladesh reached 4.48% year-on-year in October 2026.",
+  "Import letter of credit (LC) settlements reached $7.91 billion in November 2026, rising by 40.75% year-on-year."
+ ],
+ "date": "2026-12-09",
+ "model": "gemini-3.5-flash",
+ "notes": []
+}
