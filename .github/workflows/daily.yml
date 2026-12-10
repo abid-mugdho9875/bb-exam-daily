@@ -4,9 +4,9 @@ name: Daily BB Exam Brief
 on:
   schedule:
     # Cron times are UTC. Dhaka = UTC + 6. Later tries are skipped if today's brief exists.
-    - cron: "5 2 * * *"    # 08:05 Dhaka, main run
-    - cron: "50 2 * * *"   # 08:50 Dhaka, backup
-    - cron: "35 3 * * *"   # 09:35 Dhaka, backup
+    - cron: "17 2 * * *"   # 08:17 Dhaka, main run
+    - cron: "47 2 * * *"   # 08:47 Dhaka, backup
+    - cron: "23 3 * * *"   # 09:23 Dhaka, backup
   workflow_dispatch:
     inputs:
       force:

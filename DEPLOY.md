@@ -68,15 +68,15 @@ The brief is made automatically every morning, Dhaka time:
 
 | Try | Dhaka time | Notes |
 |---|---|---|
-| 1 | 08:05 AM | main run |
-| 2 | 08:50 AM | backup, skipped if today's brief already exists |
-| 3 | 09:35 AM | backup, skipped if today's brief already exists |
+| 1 | 08:17 AM | main run |
+| 2 | 08:47 AM | backup, skipped if today's brief already exists |
+| 3 | 09:23 AM | backup, skipped if today's brief already exists |
 
 GitHub can start scheduled runs 10 to 30 minutes late, so the brief normally appears
 between 8 and 10 AM. You do not need to do anything.
 
 To change the times, edit the `cron` lines in `.github/workflows/daily.yml`.
-Cron uses UTC time: **Dhaka time minus 6 hours**. Example: 8:05 AM Dhaka = `"5 2 * * *"`.
+Cron uses UTC time: **Dhaka time minus 6 hours**. Example: 8:17 AM Dhaka = `"17 2 * * *"`.
 
 ## If something goes wrong
 
