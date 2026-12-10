@@ -1,0 +1,167 @@
+{
+ "headline": "Bangladesh Bank intervenes in the foreign exchange market by selling reserves to stabilize the taka and support private sector import payments.",
+ "keyFigures": [
+  {
+   "value": "33.8%",
+   "label": "Non-performing loan (NPL) ratio, September 2026"
+  },
+  {
+   "value": "$7.91 billion",
+   "label": "Import LC settlements, November 2026"
+  },
+  {
+   "value": "Tk 123.66",
+   "label": "Dollar selling rate by BB, Dec 10"
+  },
+  {
+   "value": "$2.96 billion",
+   "label": "Banks' foreign currency assets, October-end"
+  },
+  {
+   "value": "Tk 14.5 billion",
+   "label": "Bailout package for four bankrupt FIs"
+  }
+ ],
+ "editorials": [
+  {
+   "title": "Overhaul the ACC to make it effective",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/overhaul-the-acc-make-it-effective-4356821",
+   "source": "The Daily Star",
+   "summary": "The Anti-Corruption Commission (ACC) faces a massive backlog of cases with a low selection rate for inquiries. Successive governments have failed to ensure its independence, often using it for political intimidation. Effective reform requires a competent, non-partisan workforce and genuine political will to investigate powerful individuals.",
+   "examUse": "Essay on 'Good Governance' or 'Corruption in Bangladesh'"
+  },
+  {
+   "title": "Why engage a foreign company for immigration security?",
+   "url": "https://www.thedailystar.net/opinion/views/news/why-engage-foreign-company-immigration-security-4357006",
+   "source": "The Daily Star",
+   "summary": "The government is considering hiring a US-based firm, Securiport, to manage immigration security without competitive bidding. This raises concerns about national sovereignty, data privacy, and the financial burden on migrant workers. Critics argue that handing over critical infrastructure to a foreign entity poses significant security risks.",
+   "examUse": "Focus writing on 'National Security' or 'Digital Sovereignty'"
+  }
+ ],
+ "news": [
+  {
+   "title": "BB offers dollar to banks to settle pvt import LCs",
+   "url": "https://thefinancialexpress.com.bd/economy/bb-offers-dollar-to-banks-to-settle-pvt-import-lcs",
+   "source": "The Financial Express",
+   "summary": "Bangladesh Bank has relaxed its dollar-selling policy, allowing banks to purchase foreign currency directly from reserves for private sector import payments. This move aims to reduce market volatility and curb the practice of banks buying dollars at high rates from the open market.",
+   "numbers": [
+    "$481 million sold since Dec 1"
+   ]
+  },
+  {
+   "title": "Govt responds to Moody's banking report with 15-point reform agenda",
+   "url": "https://www.tbsnews.net/economy/banking/govt-responds-moodys-banking-report-15-point-reform-agenda-1629646",
+   "source": "The Business Standard",
+   "summary": "The government announced a 15-point reform plan to address banking sector weaknesses, including bad loans and governance failures. The agenda includes asset quality reviews, risk-based supervision, and establishing a speedy trial court for loan cases.",
+   "numbers": [
+    "33.8% NPL ratio"
+   ]
+  },
+  {
+   "title": "BSEC tightens block-trade rules, halves circuit breaker range",
+   "url": "https://thefinancialexpress.com.bd/stock/bsec-tightens-block-trade-rules-halves-circuit-breaker-range",
+   "source": "The Financial Express",
+   "summary": "The BSEC has increased the minimum block-trade transaction value to Tk 5 million and reduced the circuit breaker range to 5 percent. These measures are designed to curb market manipulation and improve transparency.",
+   "numbers": [
+    "Tk 5 million min trade"
+   ]
+  },
+  {
+   "title": "Import LC payments jump 41% in November on costly fuel",
+   "url": "https://www.tbsnews.net/economy/banking/import-lc-payments-jump-41-november-costly-fuel-1627711",
+   "source": "The Business Standard",
+   "summary": "Import LC settlements surged in November due to high government spending on fuel imports. The gap between import payments and combined remittance/export earnings reached nearly $1 billion.",
+   "numbers": [
+    "40.75% increase"
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "term": "Bailout",
+   "meaning": "Financial assistance to a failing business to prevent collapse",
+   "bangla": "আর্থিক উদ্ধার",
+   "example": "The government announced a bailout for the struggling financial institutions."
+  },
+  {
+   "term": "Liquidity",
+   "meaning": "The availability of liquid assets (cash) to a market or company",
+   "bangla": "তারল্য",
+   "example": "The central bank injected cash to improve market liquidity."
+  },
+  {
+   "term": "Volatility",
+   "meaning": "Frequent and unpredictable changes in price or value",
+   "bangla": "অস্থিরতা",
+   "example": "The foreign exchange market is experiencing high volatility."
+  },
+  {
+   "term": "Non-performing loan",
+   "meaning": "A loan that is in default or close to default",
+   "bangla": "খেলাপি ঋণ",
+   "example": "The bank is struggling with a high ratio of non-performing loans."
+  },
+  {
+   "term": "Tariff",
+   "meaning": "A tax imposed on imported goods",
+   "bangla": "শুল্ক",
+   "example": "Reducing tariffs can help lower the price of imported raw materials."
+  },
+  {
+   "term": "Circuit breaker",
+   "meaning": "A mechanism to temporarily halt trading to prevent extreme price swings",
+   "bangla": "সার্কিট ব্রেকার",
+   "example": "The regulator lowered the circuit breaker range to curb manipulation."
+  },
+  {
+   "term": "Remittance",
+   "meaning": "Money sent home by workers living abroad",
+   "bangla": "রেমিট্যান্স",
+   "example": "Remittance inflows are vital for the country's foreign exchange reserves."
+  },
+  {
+   "term": "Sovereign",
+   "meaning": "Possessing supreme or independent power",
+   "bangla": "সার্বভৌম",
+   "example": "The country's sovereign credit rating remains stable."
+  }
+ ],
+ "focus": {
+  "topic": "Reforming the Banking Sector in Bangladesh",
+  "ideas": [
+   "Implementing risk-based supervision to monitor bank health.",
+   "Strengthening the legal framework to recover defaulted loans.",
+   "Reducing political influence in bank management and appointments.",
+   "Adopting international accounting standards like IFRS 9.",
+   "Protecting depositors through effective bank resolution strategies."
+  ],
+  "openings": [
+   "The banking sector of Bangladesh is currently navigating a critical phase characterized by governance failures and high levels of non-performing loans.",
+   "To ensure long-term macroeconomic stability, the government must prioritize comprehensive structural reforms within the financial industry."
+  ]
+ },
+ "translations": [
+  {
+   "bn": "বাংলাদেশ ব্যাংক বৈদেশিক মুদ্রার বাজারের অস্থিরতা কমাতে বাণিজ্যিক ব্যাংকগুলোকে ডলার সহায়তা দিচ্ছে।",
+   "en": "Bangladesh Bank is providing dollar support to commercial banks to reduce volatility in the foreign exchange market."
+  },
+  {
+   "bn": "ব্যাংকিং খাতের সংস্কারের জন্য সরকার ১৫ দফা কর্মপরিকল্পনা ঘোষণা করেছে।",
+   "en": "The government has announced a 15-point action plan for the reform of the banking sector."
+  },
+  {
+   "bn": "আমদানি ব্যয় বৃদ্ধি পাওয়ায় বৈদেশিক মুদ্রার রিজার্ভের ওপর চাপ বাড়ছে।",
+   "en": "Pressure on foreign exchange reserves is mounting due to the rise in import costs."
+  }
+ ],
+ "facts": [
+  "The Bangladesh Bank's non-performing loan (NPL) ratio was 33.8% at the end of September 2026.",
+  "The government has approved a Tk 14.5 billion bailout for four distressed non-bank financial institutions.",
+  "BSEC has increased the minimum transaction value for block trades to Tk 5 million.",
+  "The government's sovereign credit rating remains at B2 with a stable outlook according to Moody's.",
+  "Bangladesh Bank has sold over $1.3 billion from its foreign exchange reserves in the current fiscal year."
+ ],
+ "date": "2026-12-11",
+ "model": "gemini-3.1-flash-lite",
+ "notes": []
+}
