@@ -1,0 +1,198 @@
+{
+ "headline": "Bangladesh faces economic headwinds as the Asian Development Bank lowers the country's growth forecast to 3.5 percent while raising inflation expectations to 9.5 percent for the current fiscal year.",
+ "keyFigures": [
+  {
+   "value": "7.97%",
+   "label": "Inflation, November 2026"
+  },
+  {
+   "value": "3.5%",
+   "label": "Projected GDP Growth, FY27 (ADB)"
+  },
+  {
+   "value": "9.5%",
+   "label": "Projected Inflation, FY27 (ADB)"
+  },
+  {
+   "value": "$15.287 billion",
+   "label": "Remittance Inflow, Jul 1 - Dec 8"
+  },
+  {
+   "value": "Tk 14.5 billion",
+   "label": "Bailout Package for Four NBFIs"
+  }
+ ],
+ "editorials": [
+  {
+   "title": "Overhaul the ACC to make it effective",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/overhaul-the-acc-make-it-effective-4356821",
+   "source": "The Daily Star",
+   "summary": "The Anti-Corruption Commission continues to grapple with a massive backlog of unaddressed complaints due to institutional deficiencies and workforce shortages. Although the proportion of complaints selected for inquiry has risen slightly in recent years, lack of transparency regarding rejections remains a concern. Reforming the agency requires nonpartisan appointments, adequate legal competence, and genuine political commitment to end selective investigation.",
+   "examUse": "Essays and focus writing on institutional governance, anti-corruption frameworks, and public sector accountability."
+  },
+  {
+   "title": "An unclear response to Ganges treaty request",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/unclear-response-ganges-treaty-request-4355826",
+   "source": "The Daily Star",
+   "summary": "India's response to Bangladesh's calls for negotiations on renewing the 30-year Ganges water-sharing treaty remains vague and conditional on a top-level leader summit. Despite the treaty nearing its expiration date, a formal negotiating team has not been fielded by New Delhi to settle terms ahead of any potential summit. Meaningful bilateral progress will require concrete assurances on crucial regional topics including water security and fugitive extraditions.",
+   "examUse": "Focus writing on Bangladesh-India bilateral relations, transboundary water management, and foreign policy challenges."
+  },
+  {
+   "title": "Why engage a US company for immigration security?",
+   "url": "https://www.thedailystar.net/opinion/views/news/why-engage-us-company-immigration-security-4357006",
+   "source": "The Daily Star",
+   "summary": "A proposal to award a foreign firm an unsolicited contract to run Bangladesh's airport immigration infrastructure under a Build-Operate-Transfer model raises fiscal and national security concerns. The project would levy an additional fee per passenger, adding extra financial strain on outgoing migrant workers. Entrusting foreign entities with citizens' sensitive biometric data also jeopardizes data privacy and national sovereignty under extraterritorial foreign laws.",
+   "examUse": "Arguments on public procurement transparency, data sovereignty, and financial protections for migrant workers."
+  }
+ ],
+ "news": [
+  {
+   "title": "ADB too lowers GDP growth, ups inflation",
+   "url": "https://thefinancialexpress.com.bd/bangladesh/adb-too-lowers-gdp-growth-ups-inflation",
+   "source": "The Financial Express",
+   "summary": "The Asian Development Bank has reduced its economic growth outlook for Bangladesh to 3.5 percent and raised its inflation forecast to 9.5 percent for FY2026-27. The development bank cited elevated borrowing costs, persistent power shortages, sluggish investment, and industrial unrest as key growth deterrents. Nevertheless, resilient worker remittances and steady garment shipments offer essential support to domestic spending.",
+   "numbers": [
+    "3.5%: Projected FY27 GDP growth rate",
+    "9.5%: Projected FY27 inflation rate",
+    "13.6%: Drop in Q1 capital goods imports"
+   ]
+  },
+  {
+   "title": "Tk 14.5b bailout for four bankrupt FIs’ depositors",
+   "url": "https://thefinancialexpress.com.bd/economy/tk-145b-bailout-for-four-bankrupt-fis-depositors",
+   "source": "The Financial Express",
+   "summary": "The government has granted primary approval for a Tk 14.5-billion rescue package sourced from the Bank Restructuring Fund to reimburse depositors of four failing non-bank financial institutions. The release of funds is conditional on completing legal prerequisites under the Bank Resolution Act 2026, including asset valuation, license cancellation, and winding-up orders. Liquidators will subsequently distribute asset proceeds according to statutory claim priorities.",
+   "numbers": [
+    "Tk 14.5 billion: Total bailout package",
+    "4: Bankrupt financial institutions covered"
+   ]
+  },
+  {
+   "title": "BSEC tightens block-trade rules, halves circuit breaker range",
+   "url": "https://thefinancialexpress.com.bd/stock/bsec-tightens-block-trade-rules-halves-circuit-breaker-range",
+   "source": "The Financial Express",
+   "summary": "The Bangladesh Securities and Exchange Commission has increased the baseline transaction value for block trades tenfold to Tk 5 million to curb market manipulation. In addition, the regulator halved the permissible circuit breaker range for negotiated trades from 10 percent to 5 percent. The decision aims to bring discipline and prevent artificial price manipulation during high-volume share transfers.",
+   "numbers": [
+    "Tk 5 million: New minimum block trade threshold",
+    "5%: Revised circuit breaker range for block market"
+   ]
+  },
+  {
+   "title": "Govt weighs curbs on banks' G-sec investments",
+   "url": "https://thefinancialexpress.com.bd/bangladesh/govt-weighs-curbs-on-banks-g-sec-investments",
+   "source": "The Financial Express",
+   "summary": "Policy makers are considering limiting primary dealer banks' participation in government securities auctions by raising non-competitive investment caps for retail and institutional buyers. The strategy seeks to compel commercial banks to deploy excess funds into real-economy lending rather than risk-free sovereign debt. Restricting bank holdings in government bonds is intended to prevent private sector credit from being crowded out.",
+   "numbers": [
+    "15%: Current ceiling for non-competitive auction bids"
+   ]
+  },
+  {
+   "title": "Import LC payments jump 41% in November on costly fuel",
+   "url": "https://www.tbsnews.net/economy/banking/import-lc-payments-jump-41-november-costly-fuel-1627711",
+   "source": "The Business Standard",
+   "summary": "Import letter of credit settlements climbed by 40.75 percent year-on-year to $7.91 billion in November, primarily driven by large public sector energy purchases. The monthly settlement total exceeded cumulative foreign exchange inflows from exports and remittances by roughly $1 billion. Increased expenditures for petroleum imports put fresh strain on foreign exchange liquidity, prompting dollar interventions by the central bank.",
+   "numbers": [
+    "$7.91 billion: November import LC settlements",
+    "40.75%: Year-on-year increase in LC settlements",
+    "122.40%: Surge in petroleum import payments (July-Oct)"
+   ]
+  },
+  {
+   "title": "Bangladesh seeks stronger global support to navigate LDC graduation",
+   "url": "https://www.tbsnews.net/economy/bangladesh-seeks-stronger-global-support-navigate-ldc-graduation-1628636",
+   "source": "The Business Standard",
+   "summary": "At an OECD roundtable in Paris, Bangladesh called on international partners for predictable trade access and affordable development finance to smooth its transition out of the LDC category. The Bangladeshi envoy presented the nation's National Roadmap for 2026–2029, which focuses on industrial transformation and macroeconomic stability. The strategy aims to help the country manage trade preference losses and climate vulnerabilities post-graduation.",
+   "numbers": [
+    "2026-2029: Period covered by the National Roadmap"
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "term": "Overhaul",
+   "meaning": "To completely examine and repair or reform a system or institution.",
+   "bangla": "সংস্কার বা সম্পূর্ণ পরিবর্তন",
+   "example": "The government needs to overhaul the regulatory framework to restore confidence in the financial sector."
+  },
+  {
+   "term": "Proviso",
+   "meaning": "A clause or condition attached to an agreement.",
+   "bangla": "শর্ত বা অনুবাক্য",
+   "example": "The loan was approved with the explicit proviso that all existing defaults be cleared immediately."
+  },
+  {
+   "term": "Extradition",
+   "meaning": "The formal surrender of an accused or convicted individual to another jurisdiction.",
+   "bangla": "প্রত্যর্পণ",
+   "example": "The foreign ministry filed an official request for the extradition of the accused offender."
+  },
+  {
+   "term": "Liquidation",
+   "meaning": "The process of winding up a company's affairs and converting its assets into cash to pay off debts.",
+   "bangla": "অবলুপ্তি বা অবসান",
+   "example": "The court ordered the liquidation of the insolvent non-bank financial institution."
+  },
+  {
+   "term": "Crowding-out",
+   "meaning": "A situation where high government borrowing reduces private sector access to loanable funds.",
+   "bangla": "বেসরকারি বিনিয়োগে বাধা বা স্থানচ্যুতি",
+   "example": "Excessive government debt sales can cause a crowding-out effect that limits private sector credit."
+  },
+  {
+   "term": "Reschedule",
+   "meaning": "To alter the repayment schedule or terms of an existing debt.",
+   "bangla": "ঋণের পুনর্নির্ধারণ বা পুনঃতপশিলীকরণ",
+   "example": "Troubled business entities frequently apply to reschedule their overdue loans."
+  },
+  {
+   "term": "Nonpartisan",
+   "meaning": "Free from bias or political party affiliation.",
+   "bangla": "অরাজনৈতিক বা নিরপেক্ষ",
+   "example": "Selecting nonpartisan leadership is critical for maintaining institutional neutrality."
+  },
+  {
+   "term": "Netting",
+   "meaning": "Offsetting purchase and sale positions so that only the balance is settled.",
+   "bangla": "নিট জের হিসাবায়ন",
+   "example": "The introduction of intraday scrip netting allows traders to settle transactions on a net basis."
+  }
+ ],
+ "focus": {
+  "topic": "Bank Resolution, Bailouts, and Managing Distressed Assets in Bangladesh",
+  "ideas": [
+   "Establishing clear legal frameworks under the Bank Resolution Act 2026 is vital to protecting small depositors.",
+   "Independent asset valuation must precede any financial assistance to ensure fair utilization of the Bank Restructuring Fund.",
+   "Over-reliance on government bailouts creates moral hazard if negligent management and major defaulters are not held accountable.",
+   "Encouraging banks to fund real-economy ventures instead of risk-free government securities drives sustainable credit growth.",
+   "Orderly liquidation of insolvent non-bank financial institutions restores systemic trust and preserves financial stability."
+  ],
+  "openings": [
+   "Resolving insolvent non-bank financial institutions through transparent regulatory mechanisms is essential for upholding public confidence in Bangladesh's financial architecture.",
+   "Systemic stability in the financial sector requires a balanced approach that protects innocent depositors while enforcing strict legal remedies against mismanaged institutions."
+  ]
+ },
+ "translations": [
+  {
+   "bn": "দেশের অর্থনীতিকে গতিশীল রাখতে বেসরকারি খাতে ঋণ প্রবাহ বাড়ানো অত্যন্ত জরুরি।",
+   "en": "Increasing credit flow to the private sector is essential to keep the country's economy dynamic."
+  },
+  {
+   "bn": "মূল্যস্ফীতির চাপ হ্রাস না পেলে নিম্ন আয়ের মানুষের প্রকৃত ক্রয়ক্ষমতা পুনরুদ্ধার করা সম্ভব নয়।",
+   "en": "Without reducing inflationary pressure, it is impossible to restore the real purchasing power of low-income people."
+  },
+  {
+   "bn": "খেলাপি ঋণ পুনঃতপশিলীকরণের ক্ষেত্রে কেন্দ্রীয় ব্যাংকের নিয়ন্ত্রণমূলক তদারকি জোরদার করা উচিত।",
+   "en": "Central bank regulatory supervision should be strengthened regarding the rescheduling of default loans."
+  }
+ ],
+ "facts": [
+  "ADB lowered Bangladesh's GDP growth projection for FY2026-27 to 3.5 percent and raised its inflation forecast to 9.5 percent.",
+  "Point-to-point inflation in Bangladesh dropped to a 52-month low of 7.97 percent in November 2026.",
+  "The government approved a Tk 14.5-billion bailout package for depositors of four liquidation-bound non-bank financial institutions.",
+  "BSEC raised the minimum transaction threshold for block market trades tenfold from Tk 0.5 million to Tk 5 million.",
+  "Remittance inflows to Bangladesh reached $15.287 billion between July 1 and December 8 of FY2026-27."
+ ],
+ "date": "2026-12-10",
+ "model": "gemini-3.5-flash",
+ "notes": []
+}
