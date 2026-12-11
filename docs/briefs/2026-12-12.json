@@ -1,0 +1,188 @@
+{
+ "headline": "Bangladesh Bank relaxes dollar sales rules to help commercial banks settle private import LCs and curb foreign exchange market volatility.",
+ "keyFigures": [
+  {
+   "value": "7.97%",
+   "label": "Inflation rate, November 2026 (52-month low)"
+  },
+  {
+   "value": "$15.287 billion",
+   "label": "Remittance inflows (July 1 - Dec 8, FY27)"
+  },
+  {
+   "value": "33.8%",
+   "label": "Headline NPL ratio (end of Sept 2026)"
+  },
+  {
+   "value": "Tk 14.5 billion",
+   "label": "Bailout package approved for 4 bankrupt FIs"
+  },
+  {
+   "value": "40.75%",
+   "label": "YoY increase in import LC payments, Nov 2026"
+  }
+ ],
+ "editorials": [
+  {
+   "title": "Urban healthcare must be accessible to all",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/urban-healthcare-must-be-accessible-all-4358391",
+   "source": "The Daily Star",
+   "summary": "Rapid urban expansion in Bangladesh has brought 5.84 crore people into cities, yet primary healthcare services remain inadequate and uncoordinated. Slum dwellers are severely affected, with 52 percent lacking basic housing and healthcare access due to flawed urban planning. Although the government plans to open 170 new healthcare centres in Dhaka and Chattogram, comprehensive inter-agency cooperation is needed to cover the vast urban population.",
+   "examUse": "Focus writing and essays on Urbanisation Challenges, Public Health Infrastructure, and Inclusive Social Welfare."
+  },
+  {
+   "title": "Phase out hazardous pesticides without delay",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/phase-out-hazardous-pesticides-without-delay-4358006",
+   "source": "The Daily Star",
+   "summary": "The government has planned a gradual phase-out of 13 highly toxic pesticides that cause severe health risks and ecological damage. Chemical imports have expanded 13-fold since 2007, leaving dangerous pesticide residues in over 29 percent of tested vegetable samples. Runoff into water bodies has also reduced haor fish production by more than 1.03 lakh tonnes over the past decade, demanding strict regulatory enforcement.",
+   "examUse": "Essays and argument writing on Environmental Protection, Agricultural Policy, and Food Safety."
+  },
+  {
+   "title": "Do not let lack of official IDs deny citizens their fundamental rights",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/do-not-let-lack-official-ids-deny-citizens-their-fundamental-rights-4357681",
+   "source": "The Daily Star",
+   "summary": "A high proportion of Bangladesh's population remains excluded from education, voting, and safety net benefits due to missing birth certificates or national identity cards. Data indicates that 36.64 percent of citizens lack birth registration, while 58.2 percent of surveyed street children have no birth certificates. Ignorance of registration rules and administrative harassment by public officials further worsen the exclusion of marginalised groups.",
+   "examUse": "Focus writing on Governance Reforms, Human Rights, and Social Security Coverage."
+  }
+ ],
+ "news": [
+  {
+   "title": "BB offers dollar to banks to settle pvt import LCs",
+   "url": "https://thefinancialexpress.com.bd/economy/bb-offers-dollar-to-banks-to-settle-pvt-import-lcs",
+   "source": "The Financial Express",
+   "summary": "Bangladesh Bank has eased its foreign exchange policy to allow commercial banks to purchase dollars directly from central bank reserves to settle private import bills. Previously restricted mainly to government imports, this intervention aims to reduce aggressive dollar buying among banks and stabilise exchange rates. The central bank has sold $481 million since December 1, lowering the remittance exchange rate to Tk 124.90 per dollar.",
+   "numbers": [
+    "$481 million: Central bank dollar sales since Dec 1",
+    "Tk 124.90: Reduced remittance exchange rate per dollar"
+   ]
+  },
+  {
+   "title": "Tk 14.5b bailout for four bankrupt FIs’ depositors",
+   "url": "https://thefinancialexpress.com.bd/economy/tk-145b-bailout-for-four-bankrupt-fis-depositors",
+   "source": "The Financial Express",
+   "summary": "The Finance Division has given in-principle approval for a Tk 14.5 billion bailout from Bangladesh Bank's Bank Restructuring Fund to pay depositors of four liquidating non-bank financial institutions. The funds will settle claims of general depositors, provident funds, and trust funds once mandatory legal requirements are completed under the Bank Resolution Act 2026. Formal disbursement requires asset valuation at fair value, licence cancellation, and High Court winding-up orders.",
+   "numbers": [
+    "Tk 14.5 billion: Restructuring bailout package",
+    "4: Liquidation-bound non-bank financial institutions"
+   ]
+  },
+  {
+   "title": "Inflation drops to 52-month low at 7.97pc",
+   "url": "https://thefinancialexpress.com.bd/economy/inflation-drops-to-52-month-low-at-797pc",
+   "source": "The Financial Express",
+   "summary": "Overall point-to-point inflation in Bangladesh fell to 7.97 percent in November 2026, marking its lowest rate in 52 months due to declining non-food price growth. Non-food inflation slowed to 9.26 percent while food inflation rose slightly to 6.44 percent. Despite the overall slowdown, annual wage growth stood at 7.71 percent, lagging behind inflation and keeping low-income workers' real purchasing power under pressure.",
+   "numbers": [
+    "7.97%: Overall November inflation rate",
+    "7.71%: Wage Rate Index in November"
+   ]
+  },
+  {
+   "title": "Govt responds to Moody's banking report with 15-point reform agenda",
+   "url": "https://www.tbsnews.net/economy/banking/govt-responds-moodys-banking-report-15-point-reform-agenda-1629646",
+   "source": "The Business Standard",
+   "summary": "Following a banking sector assessment by Moody's, the Ministry of Finance announced a 15-point reform plan to restore financial stability and strengthen bank supervision. Key measures include asset quality reviews, expected credit loss provisioning under IFRS 9, establishing a private credit bureau, and setting up speedy trial courts for loan recovery. The government clarified that Bangladesh's sovereign rating remains unchanged at B2 with a stable outlook.",
+   "numbers": [
+    "33.8%: Headline NPL ratio in September 2026",
+    "15: Policy action points in bank reform agenda"
+   ]
+  },
+  {
+   "title": "BSEC tightens block-trade rules, halves circuit breaker range",
+   "url": "https://thefinancialexpress.com.bd/stock/bsec-tightens-block-trade-rules-halves-circuit-breaker-range",
+   "source": "The Financial Express",
+   "summary": "The Bangladesh Securities and Exchange Commission has increased the minimum transaction requirement on the block market from Tk 0.5 million to Tk 5 million to prevent price manipulation. The regulator also halved the circuit breaker limit for block transactions to 5 percent to enhance trading discipline. Additionally, monetary penalties were imposed on former directors of listed companies for financial irregularities and non-payment of dividends.",
+   "numbers": [
+    "Tk 5 million: Minimum value for block market trades",
+    "5%: Lowered circuit breaker range for block trades"
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "term": "Liquidation",
+   "meaning": "The process of closing a business and selling its assets to pay off debts.",
+   "bangla": "বিলোপসাধন",
+   "example": "The High Court initiated liquidation proceedings for the insolvent non-bank financial institution."
+  },
+  {
+   "term": "Restructuring",
+   "meaning": "Reorganising the operational or financial structure of an institution.",
+   "bangla": "পুনর্গঠন",
+   "example": "The government created a special fund for financial sector restructuring."
+  },
+  {
+   "term": "Liquidity",
+   "meaning": "The availability of cash or liquid assets within a financial market.",
+   "bangla": "তারল্য",
+   "example": "Central bank dollar injections provided immediate liquidity to commercial lenders."
+  },
+  {
+   "term": "Provisioning",
+   "meaning": "Setting aside money from profits to cover potential defaults on loans.",
+   "bangla": "প্রোভিশনিং / সঞ্চিতি সংরক্ষণ",
+   "example": "Banks increased loan loss provisioning to absorb non-performing assets."
+  },
+  {
+   "term": "Recapitalisation",
+   "meaning": "Injecting fresh capital into a company or bank to restore balance sheet strength.",
+   "bangla": "পুনঃমূলধন সংস্থান",
+   "example": "State-owned banks require recapitalisation to meet international capital adequacy standards."
+  },
+  {
+   "term": "Vulnerable",
+   "meaning": "Exposed to the possibility of harm, poverty, or financial distress.",
+   "bangla": "ঝুঁকিপূর্ণ / অরক্ষিত",
+   "example": "Marginalised communities remain vulnerable to sudden spikes in food prices."
+  },
+  {
+   "term": "Rationalisation",
+   "meaning": "Reorganising a system to make it more efficient and logical.",
+   "bangla": "যৌক্তিকীকরণ",
+   "example": "Rationalisation of import tariffs can enhance domestic industrial competitiveness."
+  },
+  {
+   "term": "Non-performing",
+   "meaning": "A loan or debt on which scheduled interest or principal payments are overdue.",
+   "bangla": "খেলাপি / নিষ্ক্রিয়",
+   "example": "High non-performing loan ratios severely hinder commercial bank profitability."
+  }
+ ],
+ "focus": {
+  "topic": "Challenges in Managing Banking Sector Liquidity and Foreign Exchange Volatility in Bangladesh",
+  "ideas": [
+   "Escalating import payment obligations, especially for fuel and essential energy imports, exert heavy strain on foreign exchange reserves.",
+   "Direct central bank dollar injections for private LCs provide short-term exchange rate stabilization but reduce reserves.",
+   "High non-performing loans and mandatory provisioning reduce banks' willingness to extend fresh credit to productive sectors.",
+   "Liquidity remains concentrated in a few resilient banks while undercapitalised institutions face balance sheet distress.",
+   "Comprehensive structural reforms, swift recovery of default loans, and export diversification are essential for lasting economic stability."
+  ],
+  "openings": [
+   "Managing foreign exchange volatility while maintaining adequate banking liquidity has emerged as a critical macroeconomic priority for Bangladesh's central bank.",
+   "A persistent structural gap between import settlement demands and foreign currency inflows continues to test the resilience of Bangladesh's financial sector."
+  ]
+ },
+ "translations": [
+  {
+   "bn": "বাংলাদেশ ব্যাংক বাণিজ্যিক ব্যাংকগুলোর কাছে ডলার বিক্রি করে বৈদেশিক মুদ্রাবাজারের অস্থিরতা কমানোর উদ্যোগ নিয়েছে।",
+   "en": "Bangladesh Bank has taken initiatives to reduce volatility in the foreign exchange market by selling dollars to commercial banks."
+  },
+  {
+   "bn": "খাদ্যবহির্ভূত পণ্যের মূল্যবৃদ্ধি হ্রাস পাওয়ায় নভেম্বর মাসে সার্বিক মূল্যস্ফীতি কমে সাত দশমিক ৯৭ শতাংশে নেমে এসেছে।",
+   "en": "Overall inflation dropped to 7.97 percent in November as non-food price pressures eased."
+  },
+  {
+   "bn": "খেলাপি ঋণ হ্রাস এবং ব্যাংকিং খাতের সুশাসন শক্তিশালী করতে অর্থ মন্ত্রণালয় একটি ১৫ দফা সংস্কার এজেন্ডা ঘোষণা করেছে।",
+   "en": "The Ministry of Finance has announced a 15-point reform agenda to reduce non-performing loans and strengthen governance in the banking sector."
+  }
+ ],
+ "facts": [
+  "Overall point-to-point inflation in Bangladesh fell to a 52-month low of 7.97% in November 2026.",
+  "Bangladesh received $15.287 billion in remittances between July 1 and December 8 of FY 2026-27.",
+  "Bangladesh Bank sold $481 million from reserves between December 1 and December 10, 2026, to ease foreign exchange pressures.",
+  "BSEC increased the minimum transaction size for block trades on stock exchanges from Tk 0.5 million to Tk 5 million.",
+  "The headline non-performing loan (NPL) ratio in Bangladesh's banking sector reached 33.8% at the end of September 2026."
+ ],
+ "date": "2026-12-12",
+ "model": "gemini-3.5-flash",
+ "notes": []
+}
