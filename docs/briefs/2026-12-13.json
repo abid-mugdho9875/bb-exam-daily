@@ -1,0 +1,204 @@
+{
+ "headline": "Bangladesh Bank opens reserve dollar sales for private import LCs while economic experts urge comprehensive banking and tariff reforms to drive growth.",
+ "keyFigures": [
+  {
+   "value": "$481 million",
+   "label": "Central bank dollar sales since Dec 1"
+  },
+  {
+   "value": "33-34%",
+   "label": "Banking sector NPL ratio as of Sept 2026"
+  },
+  {
+   "value": "Tk 14.5 billion",
+   "label": "Bailout package for depositors of 4 bankrupt FIs"
+  },
+  {
+   "value": "Tk 350 billion",
+   "label": "Proposed cut in ADP foreign project aid"
+  },
+  {
+   "value": "40.75%",
+   "label": "YoY surge in import LC payments (Nov)"
+  }
+ ],
+ "editorials": [
+  {
+   "title": "Ganges treaty is crucial for both countries",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/ganges-treaty-crucial-both-countries-4359036",
+   "source": "The Daily Star",
+   "summary": "The expiration of the 30-year Ganges Water Sharing Treaty on December 12 without renewal has created unease in Bangladesh ahead of the upcoming lean water season. Around 37 percent of Bangladesh's land area and 26 districts rely on the river for agriculture, livelihoods, and ecological survival. A temporary extension of current arrangements and a comprehensive long-term agreement with guaranteed water flows during lean months are vital to protect the environment and regional stability.",
+   "examUse": "Useful for essays and focus writing on Bangladesh-India bilateral relations, transboundary water security, and climate adaptation."
+  },
+  {
+   "title": "Prioritise safe water, not just access",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/prioritise-safe-water-not-just-access-4358521",
+   "source": "The Daily Star",
+   "summary": "A recent WHO report shows Bangladesh recorded 22,400 preventable deaths from unsafe water, sanitation, and poor hygiene in 2023, ranking eighth globally. Although 98.6 percent of citizens have basic drinking water access, only 39.3 percent access safely managed water, with roughly 85 percent of households drinking E. coli-contaminated water. Authorities must urgently shift policy focus from basic infrastructure coverage to guaranteeing water purity and safe sanitation treatment.",
+   "examUse": "Useful for essays on public health management, WASH infrastructure, and achieving Sustainable Development Goals (SDG 6)."
+  },
+  {
+   "title": "Why we should prepare for the AI layoff trap",
+   "url": "https://www.thedailystar.net/opinion/views/news/why-we-should-prepare-the-ai-layoff-trap-4358561",
+   "source": "The Daily Star",
+   "summary": "Recent research highlights the AI Layoff Trap, where competing companies automate jobs to cut costs, unwittingly shrinking overall consumer purchasing power. In a competitive market, firms face a classic Prisoner's Dilemma where individual rational choices to reduce payroll lead to collective economic damage. Economists suggest that targeted automation taxes, similar to carbon taxes, could help fund economic transition costs and prevent excessive employment loss.",
+   "examUse": "Useful for focus writing on artificial intelligence, technological unemployment, labor market resilience, and industrial policy."
+  }
+ ],
+ "news": [
+  {
+   "title": "BB offers dollar to banks to settle pvt import LCs",
+   "url": "https://thefinancialexpress.com.bd/economy/bb-offers-dollar-to-banks-to-settle-pvt-import-lcs",
+   "source": "The Financial Express",
+   "summary": "Bangladesh Bank has relaxed its foreign currency sales policy, allowing commercial banks to buy dollars directly from central bank reserves to settle private import letters of credit. The policy shift aims to ease foreign exchange volatility and curb aggressive dollar procurement by commercial banks. Central bank dollar injections helped lower remittance exchange rates from Tk 125.80 to Tk 124.90 per dollar.",
+   "numbers": [
+    "$481 million in reserve sales since Dec 1",
+    "Tk 124.90 per dollar remittance rate"
+   ]
+  },
+  {
+   "title": "Tk 14.5b bailout for four bankrupt FIs’ depositors",
+   "url": "https://thefinancialexpress.com.bd/economy/tk-145b-bailout-for-four-bankrupt-fis-depositors",
+   "source": "The Financial Express",
+   "summary": "The Ministry of Finance approved a Tk 14.5 billion bailout from Bangladesh Bank's Bank Restructuring Fund to settle unpaid liabilities of four distressed non-bank financial institutions under liquidation. The package targets general depositors, provident funds, and employee welfare funds, subject to mandatory asset valuation and licence cancellation under the Bank Resolution Act 2026. Final fund release will depend on completing legal winding-up proceedings in court.",
+   "numbers": [
+    "Tk 14.5 billion bailout package",
+    "4 distressed financial institutions"
+   ]
+  },
+  {
+   "title": "Restructure, recapitalise viable banks and rapidly resolve non-viable ones",
+   "url": "https://thefinancialexpress.com.bd/economy/restructure-recapitalise-viable-banks-and-rapidly-resolve-non-viable-ones",
+   "source": "The Financial Express",
+   "summary": "Nobel laureate Michael Kremer advised Bangladesh to address banking instability, energy shortages, and weak revenue collection to unlock private investment and support job creation. He noted that default loan ratios reached 33-34 percent in late September 2026, restricting credit flow to productive businesses. Kremer recommended independent asset-quality reviews to recapitalise recoverable lenders while swiftly resolving non-viable financial institutions.",
+   "numbers": [
+    "33-34% NPL ratio in Sept 2026",
+    "2 million annual entrants to workforce"
+   ]
+  },
+  {
+   "title": "External financing of ADP being slashed by Tk 350b",
+   "url": "https://thefinancialexpress.com.bd/economy/external-financing-of-adp-being-slashed-by-tk-350b",
+   "source": "The Financial Express",
+   "summary": "The Economic Relations Division proposed a 31.8 percent cut in foreign project assistance under the current Annual Development Programme, reducing the allocation to Tk 750 billion. The decision stems from slow implementation rates, as government agencies spent only 5.52 percent of their foreign project aid during the July-October period. Actual foreign aid disbursements also dropped by 47.4 percent year-on-year during the same timeframe.",
+   "numbers": [
+    "Tk 350 billion proposed ADP reduction",
+    "5.52% foreign project aid spent in 4 months"
+   ]
+  },
+  {
+   "title": "Lower tariffs can boost revenue, GDP growth: Muktadir",
+   "url": "https://thefinancialexpress.com.bd/economy/lower-tariffs-can-boost-revenue-gdp-growth-muktadir",
+   "source": "The Financial Express",
+   "summary": "Commerce Minister Khandakar Abdul Muktadir stated that rationalising high tariff structures can boost GDP growth by 0.5 percentage points by increasing consumption and imports. Citing economic principles, he noted that excessive duties inflate prices and depress business activity, whereas lower tariffs improve domestic productivity. Research showed that Bangladesh's overall protection rate reaches 28.1 percent when regulatory and supplementary duties are added.",
+   "numbers": [
+    "0.5 percentage point potential GDP growth boost",
+    "28.1% average overall protection rate"
+   ]
+  },
+  {
+   "title": "Import LC payments jump 41% in November on costly fuel",
+   "url": "",
+   "source": "The Business Standard",
+   "summary": "Import letter of credit payments rose 40.75 percent year-on-year to $7.91 billion in November, exceeding combined export and remittance inflows by nearly $1 billion. High international energy prices pushed up government expenditure on petroleum imports by state corporations. Conversely, private investment indicator capital machinery imports declined by 5 percent, signaling continued caution among private investors.",
+   "numbers": [
+    "$7.91 billion in November LC settlements",
+    "40.75% year-on-year import payment growth"
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "term": "Riparian",
+   "meaning": "Relating to or situated on the banks of a river",
+   "bangla": "নদীর তীরবর্তী বা নদীসংক্রান্ত",
+   "example": "As a low riparian country, Bangladesh relies heavily on equitable river sharing arrangements."
+  },
+  {
+   "term": "Complacency",
+   "meaning": "A feeling of uncritical satisfaction with oneself or one's achievements",
+   "bangla": "আত্মতুষ্টি বা অসচেতনতা",
+   "example": "High basic water access figures should not lead to complacency regarding water safety."
+  },
+  {
+   "term": "Obsolete",
+   "meaning": "No longer produced or used; out of date",
+   "bangla": "অপ্রচলিত বা সেকেলে",
+   "example": "Rapid automation can render traditional workforce skills obsolete very quickly."
+  },
+  {
+   "term": "Bailout",
+   "meaning": "Financial assistance given to a failing institution to prevent collapse",
+   "bangla": "আর্থিক উদ্ধার প্যাকেজ",
+   "example": "The government approved a bailout package to protect depositors of liquidated institutions."
+  },
+  {
+   "term": "Liquidation",
+   "meaning": "The process of closing a business and converting assets to cash to pay debts",
+   "bangla": "প্রতিষ্ঠানের অবসায়ন প্রক্রিয়া",
+   "example": "The central bank initiated liquidation proceedings for insolvent financial companies."
+  },
+  {
+   "term": "Recapitalise",
+   "meaning": "To provide fresh capital to restructure a company's financial base",
+   "bangla": "পুনঃমূলধন প্রদান করা",
+   "example": "Regulators decided to recapitalise viable commercial banks after independent audits."
+  },
+  {
+   "term": "Foot-dragging",
+   "meaning": "Slow action or deliberate delay in taking progress forward",
+   "bangla": "অহেতুক বিলম্ব করা",
+   "example": "Bureaucratic foot-dragging contributed to low implementation rates in foreign-funded projects."
+  },
+  {
+   "term": "Disbursement",
+   "meaning": "The release or payment of money from a designated fund",
+   "bangla": "অর্থ ছাড় বা অর্থ বণ্টন",
+   "example": "Slow disbursement of project loans hampered development expenditure targets."
+  },
+  {
+   "term": "Negotiated deal",
+   "meaning": "A transaction arranged directly between parties outside an open public market",
+   "bangla": "দ্বিপক্ষীয় আলোচনার মাধ্যমে সম্পন্ন লেনদেন",
+   "example": "Regulators raised minimum thresholds for block trade transactions to curb manipulation in negotiated deals."
+  }
+ ],
+ "focus": {
+  "topic": "Restructuring Bangladesh's Banking Sector to Restore Financial Stability and Growth",
+  "ideas": [
+   "Elevated non-performing loans, reaching 33-34 percent, weaken public confidence and restrict private credit.",
+   "Independent asset-quality reviews are critical for identifying viable institutions and determining balance sheet repair needs.",
+   "Regulatory forbearance and repeated loan rescheduling delay recovery by masking real financial losses.",
+   "Viable banks require recapitalisation and stronger legal tools for asset recovery, while non-viable lenders must be resolved under the Bank Resolution Act.",
+   "Eliminating political interference and establishing strict corporate governance are necessary to rebuild financial intermediation."
+  ],
+  "openings": [
+   "A robust and transparent banking system forms the essential backbone of sustainable economic expansion and investment growth.",
+   "Addressing the systemic vulnerabilities of high non-performing loans and weak governance is an urgent priority for restoring stability to Bangladesh's financial sector."
+  ]
+ },
+ "translations": [
+  {
+   "bn": "বাংলাদেশ ব্যাংক বেসরকারি খাতের আমদানি দায় পরিশোধের জন্য বাণিজ্যিক ব্যাংকগুলোর কাছে ডলার বিক্রির নীতিমালা শিথিল করেছে।",
+   "en": "Bangladesh Bank has relaxed its policy on selling dollars to commercial banks to settle private sector import obligations."
+  },
+  {
+   "bn": "অকার্যকর ব্যাংকগুলোকে দ্রুত অবসায়ন করা এবং সম্ভাবনাময় ব্যাংকগুলোতে পুনঃমূলধন যোগান দেওয়া অত্যন্ত জরুরি।",
+   "en": "It is essential to rapidly resolve non-viable banks and recapitalise viable ones."
+  },
+  {
+   "bn": "শুল্ক হার যৌক্তিক মাত্রায় কমিয়ে আনলে আমদানি ও ভোগ বৃদ্ধির মাধ্যমে সরকারি রাজস্ব ত্বরান্বিত হতে পারে।",
+   "en": "Reducing tariff rates to reasonable levels can accelerate government revenue by boosting imports and consumption."
+  }
+ ],
+ "facts": [
+  "Bangladesh Bank sold $481 million from foreign exchange reserves between December 1 and December 10, 2026.",
+  "The non-performing loan ratio in Bangladesh's banking sector reached 33-34 percent at the end of September 2026.",
+  "Bangladesh recorded 22,400 deaths from unsafe water and sanitation in 2023, ranking eighth highest globally according to WHO.",
+  "The Economic Relations Division proposed reducing foreign project aid in the FY2026-27 ADP by 31.8 percent to Tk 750 billion.",
+  "BSEC increased the minimum transaction threshold for capital market block trades from Tk 0.5 million to Tk 5 million."
+ ],
+ "date": "2026-12-13",
+ "model": "gemini-3.5-flash",
+ "notes": []
+}
