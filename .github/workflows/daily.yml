@@ -34,7 +34,13 @@ jobs:
         run: |
           TODAY=$(TZ=Asia/Dhaka date +%F)
           echo "today=$TODAY" >> "$GITHUB_OUTPUT"
-          if [ -f "docs/briefs/$TODAY.json" ] && [ "${{ inputs.force }}" != "true" ]; then
+          HOUR=$(TZ=Asia/Dhaka date +%-H)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$HOUR" -lt 7 ]; then
+            # GitHub sometimes starts scheduled runs many hours late. A run after
+            # midnight would make today's brief from yesterday's papers, so wait.
+            echo "Late scheduled run at $HOUR:xx Dhaka time, skipping until morning."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          elif [ -f "docs/briefs/$TODAY.json" ] && [ "${{ inputs.force }}" != "true" ]; then
             echo "Brief for $TODAY already exists, skipping."
             echo "skip=true" >> "$GITHUB_OUTPUT"
           else

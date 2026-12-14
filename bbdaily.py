@@ -173,8 +173,31 @@ def score(item):
     return sum(k in t for k in PRIORITY)
 
 
-def collect():
+RECENT_DAYS = 3  # skip articles already used in this many earlier briefs
+
+
+def recent_urls(today, days=RECENT_DAYS):
+    """URLs used in the last few saved briefs, so the same stories are not repeated."""
+    used = set()
+    try:
+        names = sorted(f for f in os.listdir(SAVE_DIR)
+                       if re.fullmatch(r"\d{4}-\d{2}-\d{2}\.json", f) and f[:-5] < today)
+    except FileNotFoundError:
+        return used
+    for f in names[-days:]:
+        try:
+            with open(os.path.join(SAVE_DIR, f), encoding="utf-8") as fh:
+                b = json.load(fh)
+        except Exception:
+            continue
+        for sec in ("editorials", "news"):
+            used.update(it.get("url") for it in b.get(sec) or [] if it.get("url"))
+    return used
+
+
+def collect(today=None):
     found, notes = {"editorial": [], "news": []}, []
+    used = recent_urls(today or datetime.now(DHAKA).strftime("%Y-%m-%d"))
     deadline = time.time() + COLLECT_BUDGET
     for kind, sources in SOURCES.items():
         for name, page_url, pattern, limit in sources:
@@ -187,6 +210,11 @@ def collect():
                 links = list_links(page_url, fetch(page_url), pattern, limit)
                 if not links:
                     raise ValueError("no matching links (site layout may have changed)")
+                fresh = [it for it in links if it["url"] not in used]
+                if fresh:  # prefer stories not used in recent briefs
+                    links = fresh
+                else:
+                    log("  only already-used stories found here")
                 if kind == "news":
                     links.sort(key=score, reverse=True)
                 for it in links[:limit]:
@@ -441,7 +469,7 @@ def main():
         sys.exit("Missing setting: GEMINI_API_KEY. Add it under Settings > Secrets and variables > Actions.")
 
     log(f"Making the brief for {date} (Dhaka date)")
-    found, notes = collect()
+    found, notes = collect(date)
     log(f"Found {len(found['editorial'])} opinion pieces and {len(found['news'])} news items")
     if not found["editorial"] and not found["news"]:
         notify("⚠️ BB Exam Daily: no news could be collected today. The newspaper sites "
