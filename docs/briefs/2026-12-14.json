@@ -1,0 +1,183 @@
+{
+ "headline": "Bangladesh Bank steps in to supply dollars for private import settlements while non-performing loans continue to overburden the financial sector.",
+ "keyFigures": [
+  {
+   "value": "32.78%",
+   "label": "Banking sector NPL ratio, June 2026"
+  },
+  {
+   "value": "Tk 2.4 trillion",
+   "label": "Revised ADP target size"
+  },
+  {
+   "value": "$4.5 billion",
+   "label": "Annual post-LDC climate adaptation financing gap"
+  },
+  {
+   "value": "40.75%",
+   "label": "YoY increase in import LC payments, Nov"
+  },
+  {
+   "value": "50.36%",
+   "label": "NPL share held by top 5 banks"
+  }
+ ],
+ "editorials": [
+  {
+   "title": "Ganges treaty is crucial for both countries",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/ganges-treaty-crucial-both-countries-4359036",
+   "source": "The Daily Star",
+   "summary": "The 30-year Ganges Water Sharing Treaty expired on December 12 without an immediate renewal commitment, raising serious concerns for Bangladesh. Approximately 37 percent of Bangladesh's land area and 26 districts depend on the river for agriculture and ecosystem health. As the lower riparian nation, Bangladesh faces heightened ecological risks, including severe water shortages and increased salinity, unless a new treaty guarantees minimum water flow during dry months.",
+   "examUse": "Focus writing on transboundary river management, water diplomacy, and bilateral trade/diplomatic relations between Bangladesh and India."
+  },
+  {
+   "title": "Prioritise safe water, not just access",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/prioritise-safe-water-not-just-access-4358521",
+   "source": "The Daily Star",
+   "summary": "According to a World Health Organization report, unsafe water and inadequate sanitation caused nearly 22,400 preventable deaths in Bangladesh in 2023. Although 98.6 percent of citizens have access to basic drinking water sources, only 39.3 percent enjoy safely managed water free from contamination. Authorities must shift focus from expanding infrastructure coverage to enforcing strict water quality standards and safe waste management.",
+   "examUse": "Essays on SDG achievement in Bangladesh, public health infrastructure, and environmental health governance."
+  }
+ ],
+ "news": [
+  {
+   "title": "BB offers dollar to banks to settle pvt import LCs",
+   "url": "https://thefinancialexpress.com.bd/economy/bb-offers-dollar-to-banks-to-settle-pvt-import-lcs",
+   "source": "The Financial Express",
+   "summary": "Bangladesh Bank has relaxed its rules to sell US dollars from foreign reserves to commercial banks struggling to pay private-sector import LCs. This regulatory move aims to curb aggressive market bidding for foreign currency and reduce high remittance exchange rates. Central bank interventions have already helped push the average dollar exchange rate down to Tk125.",
+   "numbers": [
+    "$481 million sold by BB since Dec 1",
+    "Tk124.90/$ remittance rate on Dec 10"
+   ]
+  },
+  {
+   "title": "Govt may downsize ADP to Tk 2.4t as budget up for cuts",
+   "url": "https://thefinancialexpress.com.bd/bangladesh/govt-may-downsize-adp-to-tk-24t-as-budget-up-for-cuts",
+   "source": "The Financial Express",
+   "summary": "The government is set to trim the Annual Development Programme (ADP) by 20 percent, lowering the outlay from Tk 3.0 trillion to Tk 2.4 trillion. Slow project implementation by government agencies led to the cut, as only 6.53 percent of the development budget was spent during the July-October period. The revision involves cuts from both domestic funds and external project assistance.",
+   "numbers": [
+    "Tk 2.4 trillion proposed RADP size",
+    "6.53% ADP implementation rate (July-Oct)"
+   ]
+  },
+  {
+   "title": "Five banks hold over half of Bangladesh's defaulted loans",
+   "url": "https://www.tbsnews.net/economy/banking/five-banks-hold-over-half-bangladeshs-defaulted-loans-1632086",
+   "source": "The Business Standard",
+   "summary": "A central bank report reveals that five commercial banks accounted for 50.36 percent of all non-performing loans (NPLs) in Bangladesh at the end of June 2026. The total banking sector NPL ratio reached 32.78 percent, while total provision shortfalls expanded to Tk 2.22 trillion. Furthermore, 21 out of 61 banks failed to maintain the mandatory 10 percent capital adequacy ratio.",
+   "numbers": [
+    "50.36% NPL share in top 5 banks",
+    "32.78% sector NPL ratio",
+    "Tk 2.22 trillion provision shortfall"
+   ]
+  },
+  {
+   "title": "Tk 14.5b bailout for four bankrupt FIs’ depositors",
+   "url": "https://thefinancialexpress.com.bd/economy/tk-145b-bailout-for-four-bankrupt-fis-depositors",
+   "source": "The Financial Express",
+   "summary": "The government has given in-principle approval for a Tk 14.5-billion bailout package to settle unpaid deposits in four distressed non-bank financial institutions undergoing liquidation. Financed through Bangladesh Bank's Bank Restructuring Fund, the release of funds remains subject to asset valuation, license cancellation, and High Court winding-up orders under the Bank Resolution Act 2026.",
+   "numbers": [
+    "Tk 14.5 billion bailout fund",
+    "4 non-bank financial institutions"
+   ]
+  },
+  {
+   "title": "Import LC payments jump 41% in November on costly fuel",
+   "url": "https://www.tbsnews.net/economy/banking/import-lc-payments-jump-41-november-costly-fuel-1627711",
+   "source": "The Business Standard",
+   "summary": "Import letter of credit payments surged by 40.75 percent year-on-year to $7.91 billion in November, exceeding total remittance and export earnings by nearly $1 billion. The spike was mainly driven by heavy government expenditure on fuel and petroleum imports. However, capital machinery imports fell by 5 percent, highlighting continued weakness in private-sector investment.",
+   "numbers": [
+    "$7.91 billion import LCs settled in Nov",
+    "40.75% YoY surge in import payments",
+    "122.40% rise in POL payments (July-Oct)"
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "term": "Encroachment",
+   "meaning": "intrusion on a person's territory, rights, or natural resource",
+   "bangla": "জবরদখল",
+   "example": "Unchecked river encroachment threatens the natural drainage system of the city."
+  },
+  {
+   "term": "Precarious",
+   "meaning": "not securely held or in a dangerous position",
+   "bangla": "ঝুঁকিপূর্ণ / অনিশ্চিত",
+   "example": "The coastal economy remains in a precarious situation due to rising sea levels."
+  },
+  {
+   "term": "Downsize",
+   "meaning": "make something smaller in size or budget",
+   "bangla": "আকার হ্রাস করা",
+   "example": "The ministry decided to downsize the development budget due to slow progress."
+  },
+  {
+   "term": "Volatility",
+   "meaning": "liability to change rapidly and unpredictably",
+   "bangla": "অস্থিরতা",
+   "example": "Central bank dollar sales helped reduce volatility in the foreign exchange market."
+  },
+  {
+   "term": "Bailout",
+   "meaning": "an act of giving financial assistance to a failing enterprise or economy",
+   "bangla": "অর্থনৈতিক উদ্ধার প্যাকেজ",
+   "example": "The central bank prepared a bailout package to compensate the affected depositors."
+  },
+  {
+   "term": "Non-performing",
+   "meaning": "failing to generate expected income or interest payments",
+   "bangla": "খেলাপি",
+   "example": "High non-performing loans weaken the lending capacity of commercial banks."
+  },
+  {
+   "term": "Siltation",
+   "meaning": "the process by which water channels become clogged with mud or sediment",
+   "bangla": "পলি ভরাট",
+   "example": "River siltation has reduced the depth of major water courses in the delta."
+  },
+  {
+   "term": "Liquidation",
+   "meaning": "the process of closing a business and converting its assets into cash",
+   "bangla": "অবসায়ন / বিলুপ্তি",
+   "example": "The insolvent financial institution entered court-ordered liquidation."
+  }
+ ],
+ "focus": {
+  "topic": "Addressing High Non-Performing Loans and Banking Vulnerabilities in Bangladesh",
+  "ideas": [
+   "High concentration of bad loans in a few commercial banks poses systemic risks to the entire financial system.",
+   "Independent asset-quality reviews are necessary to uncover hidden default loans and enforce honest reporting.",
+   "The implementation of the Bank Resolution Act 2026 helps restructure viable banks while liquidating non-viable institutions.",
+   "Repeated loan rescheduling and concessions must end to prevent deep structural losses in bank capital.",
+   "Collateral-free credit models focused on young micro-entrepreneurs can help diversify bank portfolios away from risky corporate loans."
+  ],
+  "openings": [
+   "A sound banking sector serves as the primary engine of sustainable economic growth, yet rising non-performing loans threaten to undermine financial stability in Bangladesh.",
+   "Restoring discipline in the financial system requires aggressive regulatory intervention, structural legal frameworks, and an end to repeated regulatory concessions."
+  ]
+ },
+ "translations": [
+  {
+   "bn": "খেলাপি ঋণের উচ্চ হার কমানোর জন্য ব্যাংকিং খাতে জরুরি সংস্কার প্রয়োজন।",
+   "en": "Urgent reforms are required in the banking sector to reduce the high rate of non-performing loans."
+  },
+  {
+   "bn": "বৈদেশিক মুদ্রার বাজারে অস্থিরতা কমাতে কেন্দ্রীয় ব্যাংক বাণিজ্যিক ব্যাংকগুলোর কাছে ডলার বিক্রি করছে।",
+   "en": "The central bank is selling dollars to commercial banks to curb volatility in the foreign exchange market."
+  },
+  {
+   "bn": "উন্নয়ন প্রকল্পের ধীরগতির বাস্তবায়নের কারণে সরকার বার্ষিক উন্নয়ন কর্মসূচির বাজেট ছাঁটাই করার সিদ্ধান্ত নিয়েছে।",
+   "en": "The government has decided to trim the Annual Development Programme budget due to the slow execution of development projects."
+  }
+ ],
+ "facts": [
+  "The 30-year Ganges Water Sharing Treaty expired on December 12.",
+  "Bangladesh Bank sold $481 million between December 1 and December 10 to stabilize the foreign exchange market.",
+  "The government plans to downsize the Annual Development Programme by Tk 600 billion to Tk 2.4 trillion.",
+  "Five commercial banks accounted for 50.36% of Bangladesh's total defaulted loans at the end of June 2026.",
+  "BSEC increased the minimum transaction value for block trades from Tk 0.5 million to Tk 5 million."
+ ],
+ "date": "2026-12-14",
+ "model": "gemini-3.5-flash",
+ "notes": []
+}
