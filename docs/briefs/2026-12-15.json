@@ -1,0 +1,189 @@
+{
+ "headline": "Bangladesh Bank relaxes loan restrictions for six state-owned banks while Bangladesh initiates crucial free-trade agreement talks with the European Union in Brussels.",
+ "keyFigures": [
+  {
+   "value": "$7.91 billion",
+   "label": "Import LC Payments in November"
+  },
+  {
+   "value": "3.25%",
+   "label": "CSE Cash Dividend for FY26"
+  },
+  {
+   "value": "Tk 1.895 lakh crore",
+   "label": "Sustainable Financing in Q3 2026"
+  },
+  {
+   "value": "$4.5 billion",
+   "label": "Annual Post-LDC Climate Adaptation Financing Gap"
+  },
+  {
+   "value": "11.29%",
+   "label": "DSEX Growth in Q2 2026"
+  }
+ ],
+ "editorials": [
+  {
+   "title": "Proper support key for creative economy",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/proper-support-key-creative-economy-4360116",
+   "source": "The Daily Star",
+   "summary": "The government aims to expand the creative sector's share of national GDP to 1.5 percent while generating five lakh new jobs. To achieve this, plan initiatives include establishing regional creative hubs around Shilpakala Academy branches to offer training, funding, and market connectivity. Achieving sustainable livelihoods requires moving beyond traditional festivals towards comprehensive intellectual property rights and safeguards against artificial intelligence disruption.",
+   "examUse": "Focus writing on creative economy, economic diversification, and employment generation in Bangladesh."
+  },
+  {
+   "title": "Keep 999 lines free for those in genuine need",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/keep-999-lines-free-those-genuine-need-4361031",
+   "source": "The Daily Star",
+   "summary": "Bangladesh's national emergency hotline 999 has handled over 7.66 crore calls since its inception in late 2017, but less than 4 percent represented genuine emergency calls. Nuisance, blank, and prank calls account for 55 percent of total volume, severely overloading operators and delaying urgent responses to fire or safety critical incidents. Authorities must enhance infrastructure capacity while enforcing strict legal penalties for deliberate abuse.",
+   "examUse": "Essay on public administrative efficiency, digital emergency services, and civic responsibility."
+  },
+  {
+   "title": "Bangladesh needs a national biobank for better healthcare research",
+   "url": "https://www.thedailystar.net/opinion/views/news/bangladesh-needs-national-biobank-better-healthcare-research-4361061",
+   "source": "The Daily Star",
+   "summary": "Despite non-communicable diseases causing 71 percent of domestic deaths, Bangladesh lacks a centralized national biobank to preserve genetic samples paired with health records. Most medical research on citizens relies on external data sets or fragmented, temporary university projects that expire when project funding terminates. Establishing a secure, standardized biological repository is essential to develop population-specific treatment strategies and advance long-term medical research.",
+   "examUse": "Essay on medical research infrastructure and public health management in Bangladesh."
+  }
+ ],
+ "news": [
+  {
+   "title": "BB relaxes restrictions on loan disbursement for six state-run banks",
+   "url": "https://thefinancialexpress.com.bd/trade/bb-relaxes-restrictions-on-loan-disbursement-for-six-state-run-banks",
+   "source": "The Financial Express",
+   "summary": "Bangladesh Bank has eased Memorandum of Understanding restrictions on six state-owned commercial banks to expand credit flow across the domestic economy. Board members at Sonali, Janata, Agrani, Rupali, BDBL, and BASIC banks can now approve large-scale loans, participate in syndications, and acquire loans from other institutions while conducting due diligence.",
+   "numbers": [
+    "6 state-owned banks affected",
+    "10% paid-up capital threshold for large loans relaxed"
+   ]
+  },
+  {
+   "title": "Bangladesh begins FTA talks with EU today",
+   "url": "https://thefinancialexpress.com.bd/economy/bangladesh-begins-fta-talks-with-eu-today",
+   "source": "The Financial Express",
+   "summary": "A seven-member Bangladeshi delegation has begun four days of exploratory free-trade agreement talks with European Union officials in Brussels. The initiative aims to secure long-term duty-free market access for domestic exports ahead of the nation's scheduled LDC graduation in November 2029.",
+   "numbers": [
+    "4 days of talks",
+    "21.5% of BD goods trade with EU in 2025",
+    "Nov 24, 2029 LDC graduation date"
+   ]
+  },
+  {
+   "title": "UK launches TRANSFORM to support financial sector reforms in Bangladesh",
+   "url": "",
+   "source": "The Business Standard",
+   "summary": "The United Kingdom has inaugurated a five-year project named TRANSFORM to modernize financial sector institutions and regulatory frameworks in Bangladesh. Implemented by Adam Smith International, the project will help Bangladesh Bank enhance credit infrastructure and expand access to formal finance for small businesses and women.",
+   "numbers": [
+    "5-year project duration (2026-2031)"
+   ]
+  },
+  {
+   "title": "BB warns banks against buying dollars at inflated rates",
+   "url": "https://www.tbsnews.net/economy/bb-warns-banks-against-buying-dollars-inflated-rates-1632346",
+   "source": "The Business Standard",
+   "summary": "Bangladesh Bank warned commercial banks against purchasing foreign exchange at inflated exchange rates to prevent artificial market volatility. The central bank recently released $60 million into the interbank market to stabilize rates below Tk 125 while encouraging lenders to reduce interest rates to support exporters.",
+   "numbers": [
+    "$60 million sold from reserves",
+    "Tk 125 dollar rate threshold"
+   ]
+  },
+  {
+   "title": "Import LC payments jump 41% in November on costly fuel",
+   "url": "https://www.tbsnews.net/economy/banking/import-lc-payments-jump-41-november-costly-fuel-1627711",
+   "source": "The Business Standard",
+   "summary": "Commercial bank settlements for import letters of credit increased by 40.75 percent year-on-year in November, totaling $7.91 billion. The rise was primarily driven by higher state agency expenditures on petroleum and energy imports, exceeding monthly combined export earnings and remittances by nearly $1 billion.",
+   "numbers": [
+    "$7.91 billion LC settlements",
+    "40.75% YoY jump",
+    "122.40% rise in POL payments (July-Oct)"
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "term": "Inundated",
+   "meaning": "Overwhelmed with a large amount of something",
+   "bangla": "প্লাবিত বা উপচে পড়া",
+   "example": "The emergency hotline was inundated with non-urgent phone calls."
+  },
+  {
+   "term": "Remediation",
+   "meaning": "The action of correcting or remedying a fault or safety issue",
+   "bangla": "প্রতিকার বা ত্রুটি সংশোধন",
+   "example": "Garment factories must complete safety remediation within established timelines."
+  },
+  {
+   "term": "Syndicated",
+   "meaning": "Financed by a group of financial institutions combined together",
+   "bangla": "কনসোর্টিয়াম বা যৌথ অর্থায়নকৃত",
+   "example": "The state-owned bank joined a syndicated loan project to build new infrastructure."
+  },
+  {
+   "term": "Collateral",
+   "meaning": "An asset pledged as security for the repayment of a loan",
+   "bangla": "জামানত",
+   "example": "Young entrepreneurs can access bank loans of up to two million Taka without collateral."
+  },
+  {
+   "term": "Escalation",
+   "meaning": "A step-by-step enforcement increase or expansion of action",
+   "bangla": "ধাপে ধাপে বৃদ্ধি বা কঠোরতা বৃদ্ধি",
+   "example": "Failing to fix factory safety non-compliance leads to escalation under the council rules."
+  },
+  {
+   "term": "Mitigation",
+   "meaning": "The act of reducing the severity or seriousness of something",
+   "bangla": "প্রশমন বা ক্ষতিকর প্রভাব হ্রাসকরণ",
+   "example": "Developing countries need grant support to fund climate change mitigation plans."
+  },
+  {
+   "term": "Usance",
+   "meaning": "The period allowed for the payment of an international bill of exchange",
+   "bangla": "বৈদেশিক বাণিজ্যে দেনা পরিশোধের নির্দিষ্ট মেয়াদ",
+   "example": "Central bank officials cautioned lenders against improper delay of usance payables."
+  },
+  {
+   "term": "Repository",
+   "meaning": "A central place where data or biological items are stored and managed",
+   "bangla": "সংরক্ষণাগার",
+   "example": "A national biobank acts as a secure repository for biological tissue samples."
+  }
+ ],
+ "focus": {
+  "topic": "Relaxation of Credit Controls on State-Owned Commercial Banks: Balancing Growth and Governance",
+  "ideas": [
+   "Central bank decision to ease MoU restrictions aims to revive credit flow and channel funds into productive economic sectors.",
+   "State banks gain operational autonomy in approving large loans, debt restructuring, and syndicated financing.",
+   "Easing restrictions on high-NPL branches risks escalating non-performing loan burdens if governance remains weak.",
+   "Thorough due diligence and strict central bank oversight are essential to protect public deposit funds.",
+   "Credit expansion must target viable private enterprises and SMEs rather than politically connected non-viable borrowers."
+  ],
+  "openings": [
+   "To stimulate economic activity, Bangladesh Bank's decision to relax credit disbursement limits on six state-owned commercial banks marks a strategic shift toward financial flexibility.",
+   "While expanding credit autonomy for public lenders can boost industrial growth, it simultaneously presents severe governance challenges regarding asset quality and non-performing loan management."
+  ]
+ },
+ "translations": [
+  {
+   "bn": "বাংলাদেশ ও ইউরোপীয় ইউনিয়নের মধ্যে মুক্ত বাণিজ্য চুক্তি সংক্রান্ত প্রাথমিক আলোচনা ব্রাসেলসে শুরু হয়েছে।",
+   "en": "Exploratory talks on a free-trade agreement between Bangladesh and the European Union have begun in Brussels."
+  },
+  {
+   "bn": "ঋণের প্রবাহ বাড়াতে বাংলাদেশ ব্যাংক ছয়টি রাষ্ট্রায়ত্ত ব্যাংকের ওপর আরোপিত কতিপয় শর্ত শিথিল করেছে।",
+   "en": "Bangladesh Bank has relaxed certain restrictions on six state-owned banks to increase the flow of credit into the economy."
+  },
+  {
+   "bn": "জ্বালানি আমদানির উচ্চ ব্যয়ের কারণে নভেম্বর মাসে আমদানি ঋণপত্র পরিশোধের পরিমাণ প্রায় ৪১ শতাংশ বেড়েছে।",
+   "en": "Import letter of credit payments surged by nearly 41 percent in November due to high fuel import costs."
+  }
+ ],
+ "facts": [
+  "Bangladesh Bank relaxed MoU restrictions for six state-owned commercial banks for the 2025–2027 period.",
+  "Bangladesh began four-day exploratory FTA talks with the European Union in Brussels on December 15, 2026.",
+  "The UK launched a five-year project named TRANSFORM (2026-2031) to assist Bangladesh Bank with financial sector reforms.",
+  "Import LC payments in November reached $7.91 billion, exceeding monthly combined export earnings and remittances by nearly $1 billion.",
+  "Chittagong Stock Exchange approved a 3.25 percent cash dividend for its shareholders for FY26."
+ ],
+ "date": "2026-12-15",
+ "model": "gemini-3.5-flash",
+ "notes": []
+}
