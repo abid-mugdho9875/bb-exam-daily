@@ -246,6 +246,8 @@ PROMPT = """You prepare a daily study brief for a student in Bangladesh preparin
 Bangladesh Bank job exam (Assistant Director / Officer, written and MCQ). The student
 wants to improve written English (focus writing, essays, Bangla-English translation)
 and to know important banking and economy news. Use simple, clear English.
+Vocabulary is a big part of the exam (synonyms, antonyms, idioms, one-word
+substitution, sentence completion), so the vocabulary part matters a lot.
 
 Today is {date}. Below are today's articles. Use ONLY facts found in them. Never invent
 numbers. Paraphrase in your own words; never copy sentences. Use the exact URLs given.
@@ -260,12 +262,34 @@ Return ONLY a JSON object with this shape:
             "numbers": ["short key number with label"]}}],   (4-6, from NEWS; prefer Bangladesh Bank,
             monetary policy, inflation, reserves, exchange rate, remittance, trade, banking problems,
             budget and revenue, IMF/WB/ADB, LDC graduation, capital market, big projects)
- "vocab": [{{"term": "", "meaning": "simple English", "bangla": "Bangla meaning in Bangla script",
-             "example": "short example sentence of your own"}}],   (8-10)
+ "vocab": [{{"term": "", "pos": "noun / verb / adjective / adverb", "meaning": "simple English",
+             "bangla": "Bangla meaning in Bangla script",
+             "synonyms": ["2-3"], "antonyms": ["1-2, or empty if none"],
+             "example": "short example sentence of your own about today's news",
+             "from": "title of the article the word appears in"}}],
+     (exactly 10; words that really appear in today's articles; useful, exam-level words, not
+      basic ones; most exam-useful first; do NOT use any word from RECENT WORDS)
+ "idioms": [{{"phrase": "", "meaning": "simple English", "bangla": "Bangla meaning in Bangla script",
+              "example": "short example sentence of your own"}}],
+     (3 idioms or phrasal verbs often asked in Bangladesh job exams; tie the example to today's
+      news if you can; do NOT repeat any from RECENT WORDS)
+ "oneWord": [{{"clue": "a group of words, e.g. 'a person who lends money at very high interest'",
+               "word": "usurer"}}],   (3 one-word substitutions, banking/economy themed if possible)
+ "vocabQuiz": [{{"q": "question", "options": ["A", "B", "C", "D"], "answer": 0,
+                 "explain": "one short line"}}],
+     (6 MCQs in Bangladesh Bank exam style: synonym, antonym, fill in the blank, idiom meaning.
+      4 about today's vocab/idioms and 2 about REVIEW WORDS (if any are given).
+      "answer" is the 0-based index of the correct option. Vary the position of the answer.)
  "focus": {{"topic": "", "ideas": ["4-5 bullet ideas"], "openings": ["2 strong opening sentences"]}},
  "translations": [{{"bn": "Bangla sentence in Bangla script", "en": "model English translation"}}],   (3)
  "facts": ["5 one-line facts for MCQ"]
 }}
+
+RECENT WORDS (already taught, do not reuse):
+{recent_words}
+
+REVIEW WORDS (taught on earlier days, quiz 2 of them):
+{review_words}
 
 EDITORIALS:
 {editorials}
@@ -273,6 +297,64 @@ EDITORIALS:
 NEWS:
 {news}
 """
+
+
+VOCAB_LOOKBACK = 14            # days of earlier words Gemini must not repeat
+REVIEW_GAPS = (1, 3, 7)        # spaced review: words come back 1, 3 and 7 days later
+REVIEW_PER_DAY = 3             # top words taken from each of those days
+
+
+def load_brief(date):
+    try:
+        with open(os.path.join(SAVE_DIR, f"{date}.json"), encoding="utf-8") as fh:
+            return json.load(fh)
+    except Exception:
+        return None
+
+
+def recent_terms(today, days=VOCAB_LOOKBACK):
+    """Words and idioms taught in the last few days, so Gemini picks new ones."""
+    d0 = datetime.strptime(today, "%Y-%m-%d")
+    out = []
+    for n in range(1, days + 1):
+        b = load_brief((d0 - timedelta(days=n)).strftime("%Y-%m-%d")) or {}
+        out += [v.get("term") for v in b.get("vocab") or [] if v.get("term")]
+        out += [v.get("phrase") for v in b.get("idioms") or [] if v.get("phrase")]
+    return list(dict.fromkeys(out))
+
+
+def review_words(today):
+    """Top words from the briefs 1, 3 and 7 days ago, for spaced review."""
+    d0 = datetime.strptime(today, "%Y-%m-%d")
+    out, seen = [], set()
+    for gap in REVIEW_GAPS:
+        day = (d0 - timedelta(days=gap)).strftime("%Y-%m-%d")
+        b = load_brief(day) or {}
+        for v in (b.get("vocab") or [])[:REVIEW_PER_DAY]:
+            if v.get("term") and v["term"].lower() not in seen:
+                seen.add(v["term"].lower())
+                out.append({"term": v["term"], "meaning": v.get("meaning", ""),
+                            "bangla": v.get("bangla", ""), "example": v.get("example", ""),
+                            "date": day, "gap": gap})
+    return out
+
+
+def clean_vocab(brief):
+    """Keep only well-formed vocabulary items and quiz questions."""
+    brief["vocab"] = [v for v in brief.get("vocab") or [] if isinstance(v, dict) and v.get("term")]
+    brief["idioms"] = [v for v in brief.get("idioms") or [] if isinstance(v, dict) and v.get("phrase")]
+    brief["oneWord"] = [v for v in brief.get("oneWord") or []
+                        if isinstance(v, dict) and v.get("clue") and v.get("word")]
+    quiz = []
+    for q in brief.get("vocabQuiz") or []:
+        if not isinstance(q, dict):
+            continue
+        opts, ans = q.get("options"), q.get("answer")
+        if (q.get("q") and isinstance(opts, list) and len(opts) >= 2
+                and isinstance(ans, int) and 0 <= ans < len(opts)):
+            quiz.append(q)
+    brief["vocabQuiz"] = quiz
+    return brief
 
 
 def block(items):
@@ -353,9 +435,37 @@ def to_messages(b, date, notes):
         parts.append(f"<b>{e(it.get('title'))}</b> ({e(it.get('source'))})\n{e(it.get('summary'))}"
                      + (f"\n{nums}" if nums else "") + link(it))
 
-    parts.append("<b>3. Vocabulary &amp; phrases</b>\n" + "\n\n".join(
-        f"<b>{e(v.get('term'))}</b>: {e(v.get('meaning'))}\n{e(v.get('bangla'))}\n<i>{e(v.get('example'))}</i>"
-        for v in b.get("vocab") or []))
+    def word(v):
+        head = f"<b>{e(v.get('term'))}</b>" + (f" <i>({e(v.get('pos'))})</i>" if v.get("pos") else "")
+        extra = []
+        if v.get("synonyms"):
+            extra.append("Syn: " + e(", ".join(v["synonyms"])))
+        if v.get("antonyms"):
+            extra.append("Ant: " + e(", ".join(v["antonyms"])))
+        return (f"{head}: {e(v.get('meaning'))}\n{e(v.get('bangla'))}"
+                + (f"\n{' · '.join(extra)}" if extra else "")
+                + f"\n<i>{e(v.get('example'))}</i>")
+
+    parts.append("<b>3. Vocabulary</b>\n" + "\n\n".join(word(v) for v in b.get("vocab") or []))
+    if b.get("idioms"):
+        parts.append("<b>Idioms &amp; phrases</b>\n" + "\n\n".join(
+            f"<b>{e(v.get('phrase'))}</b>: {e(v.get('meaning'))}\n{e(v.get('bangla'))}\n<i>{e(v.get('example'))}</i>"
+            for v in b["idioms"]))
+    if b.get("oneWord"):
+        parts.append("<b>One-word substitution</b>\n" + "\n".join(
+            f"• {e(v.get('clue'))}: <tg-spoiler>{e(v.get('word'))}</tg-spoiler>" for v in b["oneWord"]))
+    if b.get("review"):
+        parts.append("<b>Review: words from earlier days</b>\n" + "\n".join(
+            f"• <b>{e(v.get('term'))}</b>: <tg-spoiler>{e(v.get('meaning'))} ({e(v.get('bangla'))})</tg-spoiler>"
+            for v in b["review"]))
+    quiz = b.get("vocabQuiz") or []
+    if quiz:
+        letters = "ABCDEFGH"
+        parts.append("<b>Vocabulary quiz</b>\n" + "\n\n".join(
+            f"{i + 1}. {e(q.get('q'))}\n"
+            + "\n".join(f"   {letters[j]}) {e(o)}" for j, o in enumerate(q.get("options") or []))
+            + f"\n<tg-spoiler>Answer: {letters[q['answer']]}. {e(q.get('explain'))}</tg-spoiler>"
+            for i, q in enumerate(quiz)))
 
     f = b.get("focus") or {}
     parts.append(f"<b>4. Focus writing</b>\n<b>{e(f.get('topic'))}</b>\n"
@@ -476,7 +586,12 @@ def main():
                "may be down or may have changed. It will try again at the next backup time.")
         sys.exit(1)
 
-    prompt = PROMPT.format(date=date, editorials=block(found["editorial"]), news=block(found["news"]))
+    review = review_words(date)
+    recent = recent_terms(date)
+    prompt = PROMPT.format(
+        date=date, editorials=block(found["editorial"]), news=block(found["news"]),
+        recent_words=", ".join(recent) or "(none)",
+        review_words="\n".join(f"- {r['term']}: {r['meaning']}" for r in review) or "(none)")
     try:
         brief, model = gemini(prompt)
     except Exception as err:
@@ -486,8 +601,8 @@ def main():
         raise
 
     known = {it["url"] for k in found for it in found[k]}
-    brief = clean(brief, known)
-    brief.update({"date": date, "model": model, "notes": notes})
+    brief = clean_vocab(clean(brief, known))
+    brief.update({"date": date, "model": model, "notes": notes, "review": review})
     save(brief, date)
     log(f"Saved {SAVE_DIR}/{date}.json")
     if telegram_on():

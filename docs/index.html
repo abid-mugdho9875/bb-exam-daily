@@ -69,6 +69,26 @@ a{color:inherit}
 .vc.open .hint{display:none}
 .vc .bn{color:var(--bnc);font-size:17px;font-weight:600}
 .hint{font-size:13px;color:var(--soft)}
+.vc .pos{font:500 13px Inter,sans-serif;color:var(--soft);margin-left:6px}
+.vc .sa{font-size:14px;margin-top:6px}
+.vc .sa span{color:var(--soft)}
+.vc .from{font-size:12px;color:var(--soft);margin-top:6px}
+.sub{font-size:19px;margin:28px 0 12px}
+.idl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}
+.idl .card b{font:700 17px Archivo,sans-serif;display:block;margin-bottom:4px}
+.ow{list-style:none;margin:0;padding:0}
+.ow li{padding:10px 0;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.ow button,.rv button{border:1px dashed var(--line);background:transparent;color:inherit;border-radius:6px;padding:6px 10px;font:600 15px Inter,sans-serif;cursor:pointer;min-height:36px}
+.rv{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:10px}
+.rv .card{padding:14px}
+.rv .when{font-size:12px;color:var(--soft)}
+.qz{display:grid;gap:12px}
+.qz .opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:8px;margin-top:8px}
+.qz .opts button{border:1px solid var(--line);background:var(--bg);color:inherit;border-radius:8px;padding:10px;font:500 15px Inter,sans-serif;cursor:pointer;text-align:left;min-height:44px}
+.qz .opts button.ok{background:var(--green2);border-color:var(--bnc);font-weight:700}
+.qz .opts button.no{border-color:var(--red);color:var(--red)}
+.qz .ex{font-size:14px;color:var(--soft);margin-top:8px}
+.score{font:700 17px Archivo,sans-serif;margin-top:12px}
 .focus{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px}
 .focus h3{font-size:clamp(22px,2.6vw,28px);margin-bottom:12px}
 .focus ul{margin:0;padding-left:20px}
@@ -165,7 +185,16 @@ function render(id,d){
   const meta=it=>[esc(it.source),esc(it.date),link(it.url,'Read original')].filter(Boolean).join(' · ');
   const ed=(d.editorials||[]).map(e=>`<article class="card"><h3>${esc(e.title)}</h3><p>${esc(e.summary)}</p><div class="use"><b>Exam use:</b> ${esc(e.examUse)}</div><p class="src" style="margin-top:10px">${meta(e)}</p></article>`).join('');
   const nw=(d.news||[]).map(n=>`<article class="card"><h3>${esc(n.title)}</h3><p>${esc(n.summary)}</p>${(n.numbers||[]).length?`<div class="nums">${n.numbers.map(x=>`<span>${esc(x)}</span>`).join('')}</div>`:''}<p class="src">${meta(n)}</p></article>`).join('');
-  const vc=(d.vocab||[]).map(v=>`<button class="vc" type="button"><b>${esc(v.term)}</b><span class="hint">Tap to see meaning</span><div class="back"><div class="m">${esc(v.meaning)}</div><div class="bn">${esc(v.bangla)}</div><div style="margin-top:6px;font-size:15px"><i>${esc(v.example)}</i></div></div></button>`).join('');
+  const list=a=>(a||[]).filter(Boolean).map(esc).join(', ');
+  const vc=(d.vocab||[]).map(v=>`<button class="vc" type="button"><b>${esc(v.term)}${v.pos?`<span class="pos">${esc(v.pos)}</span>`:''}</b><span class="hint">Tap to see meaning</span><div class="back"><div class="m">${esc(v.meaning)}</div><div class="bn">${esc(v.bangla)}</div>${(v.synonyms||[]).length?`<div class="sa"><span>Synonyms:</span> ${list(v.synonyms)}</div>`:''}${(v.antonyms||[]).length?`<div class="sa"><span>Antonyms:</span> ${list(v.antonyms)}</div>`:''}<div style="margin-top:6px;font-size:15px"><i>${esc(v.example)}</i></div>${v.from?`<div class="from">From: ${esc(v.from)}</div>`:''}</div></button>`).join('');
+  const idi=(d.idioms||[]).map(v=>`<div class="card"><b>${esc(v.phrase)}</b><div>${esc(v.meaning)}</div><div class="bn" style="color:var(--bnc);font-weight:600">${esc(v.bangla)}</div><div style="margin-top:6px;font-size:15px"><i>${esc(v.example)}</i></div></div>`).join('');
+  const ow=(d.oneWord||[]).map(v=>`<li><span>${esc(v.clue)}</span><button type="button" data-reveal="${esc(v.word)}">Show word</button></li>`).join('');
+  const rv=(d.review||[]).map(v=>`<div class="card"><b style="font:700 17px Archivo,sans-serif">${esc(v.term)}</b> <span class="when">${v.date&&isDate(v.date)?'from '+esc(fmt(v.date)):''}</span><div style="margin-top:6px"><button type="button" data-reveal="${esc([v.meaning,v.bangla].filter(Boolean).join(' · '))}">Remember it? Tap to check</button></div></div>`).join('');
+  const qz=(d.vocabQuiz||[]).map((q,i)=>`<div class="card" data-q="${i}" data-a="${Number(q.answer)}"><div><b>${i+1}.</b> ${esc(q.q)}</div><div class="opts">${(q.options||[]).map((o,j)=>`<button type="button" data-o="${j}">${'ABCDEFGH'[j]}) ${esc(o)}</button>`).join('')}</div><div class="ex" hidden>${esc(q.explain)}</div></div>`).join('');
+  const vocabSec=(idi?`<h3 class="sub">Idioms &amp; phrases</h3><div class="idl">${idi}</div>`:'')
+    +(ow?`<h3 class="sub">One-word substitution</h3><ul class="ow">${ow}</ul>`:'')
+    +(rv?`<h3 class="sub">Review: words from earlier days</h3><div class="rv">${rv}</div>`:'')
+    +(qz?`<h3 class="sub">Quick vocabulary quiz</h3><div class="qz">${qz}</div><div class="score" id="score" hidden></div>`:'');
   const f=d.focus||{};
   const tr=(d.translations||[]).map((t,i)=>`<div class="card"><div class="bn">${i+1}. ${esc(t.bn)}</div><textarea id="tr-${esc(id)}-${i}" aria-label="Your translation ${i+1}" placeholder="Write your English translation here"></textarea><button class="btn ghost" type="button" data-ans="${i}">Show model answer</button><div class="ans" id="ans-${i}" hidden>${esc(t.en)}</div></div>`).join('');
   const fc=(d.facts||[]).map(x=>`<li><span>${esc(x)}</span></li>`).join('');
@@ -174,12 +203,21 @@ function render(id,d){
   $('#main').innerHTML=`
   <section class="band sec"><div class="wrap"><div class="sh"><span class="n">1</span><h2>Editorial notes</h2></div><div class="grid">${ed}</div></div></section>
   <section class="band sec"><div class="wrap"><div class="sh"><span class="n">2</span><h2>Banking &amp; economy news</h2></div><div class="grid">${nw}</div>${notes}</div></section>
-  <section class="band sec"><div class="wrap"><div class="sh"><span class="n">3</span><h2>Vocabulary &amp; phrases</h2></div><div class="vocab">${vc}</div></div></section>
+  <section class="band sec"><div class="wrap"><div class="sh"><span class="n">3</span><h2>Vocabulary</h2></div><div class="vocab">${vc}</div>${vocabSec}</div></section>
   <section class="band sec"><div class="wrap"><div class="sh"><span class="n">4</span><h2>Focus writing</h2></div><div class="focus"><div><h3>${esc(f.topic)}</h3><ul>${(f.ideas||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div><div><p class="note">Model openings</p>${(f.openings||[]).map(x=>`<blockquote>${esc(x)}</blockquote>`).join('')}</div></div></div></section>
   <section class="band sec"><div class="wrap"><div class="sh"><span class="n">5</span><h2>Translation practice</h2></div><div class="tr">${tr}</div><p class="note">Your answers are saved only on this device.</p></div></section>
   <section class="band sec"><div class="wrap"><div class="sh"><span class="n">6</span><h2>Quick facts for MCQ</h2></div><ol class="facts">${fc}</ol></div></section>
   <section class="band sec"><div class="wrap done"><button class="btn" id="markRead" type="button">${isRead?'✓ Marked as studied':'Mark this day as studied'}</button></div></section>`;
   document.querySelectorAll('.vc').forEach(c=>c.onclick=()=>c.classList.toggle('open'));
+  document.querySelectorAll('[data-reveal]').forEach(b=>b.onclick=()=>{b.textContent=b.dataset.reveal;b.style.borderStyle='solid'});
+  const qs=[...document.querySelectorAll('.qz [data-q]')];let right=0,done=0;
+  qs.forEach(c=>c.querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{
+    if(c.dataset.done)return;c.dataset.done=1;done++;
+    const a=+c.dataset.a,o=+b.dataset.o;if(o===a)right++;else b.classList.add('no');
+    const ok=c.querySelector(`[data-o="${a}"]`);if(ok)ok.classList.add('ok');
+    c.querySelector('.ex').hidden=false;
+    const sc=$('#score');sc.hidden=false;sc.textContent=done===qs.length?`Score: ${right} / ${qs.length}`:`${right} right so far, ${qs.length-done} to go`;
+  }));
   document.querySelectorAll('[data-ans]').forEach(b=>b.onclick=()=>{const a=document.getElementById('ans-'+b.dataset.ans);a.hidden=!a.hidden;b.textContent=a.hidden?'Show model answer':'Hide model answer'});
   document.querySelectorAll('textarea').forEach(t=>{try{t.value=localStorage.getItem(t.id)||''}catch(e){}t.oninput=()=>{try{localStorage.setItem(t.id,t.value)}catch(e){}}});
   $('#markRead').onclick=()=>{let r=getRead();r=r.includes(id)?r.filter(x=>x!==id):[...r,id];setRead(r);renderDates();render(id,d)};
