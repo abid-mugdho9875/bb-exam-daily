@@ -1,0 +1,167 @@
+{
+ "headline": "Bangladesh's banking sector faces significant profitability challenges, while the central bank implements new measures to stabilize the foreign exchange market.",
+ "keyFigures": [
+  {
+   "value": "8.31%",
+   "label": "Average inflation, Q1"
+  },
+  {
+   "value": "Tk 10,700 crore",
+   "label": "Banking sector net loss, H1 2026"
+  },
+  {
+   "value": "Tk 126.50",
+   "label": "Maximum dollar selling rate for money changers"
+  },
+  {
+   "value": "4.14%",
+   "label": "GDP growth, FY2025-26"
+  },
+  {
+   "value": "Tk 23.50 billion",
+   "label": "Estimated cost of Bhola-Barishal gas pipeline"
+  }
+ ],
+ "editorials": [
+  {
+   "title": "Time to recommit to the ideals of 1971",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/time-recommit-the-ideals-1971-4361856",
+   "source": "The Daily Star",
+   "summary": "Victory Day serves as a reminder that the promises of 1971 regarding justice, equality, and dignity remain largely unfulfilled. Despite socioeconomic progress, the nation continues to struggle with weak institutions, persistent inequality, and political intolerance. True progress requires a renewed commitment to democratic values and an inclusive society that prioritizes national interest over narrow political gains.",
+   "examUse": "Essay on 'The Spirit of Liberation War' or 'Challenges of Democracy in Bangladesh'"
+  },
+  {
+   "title": "Urban healthcare must be accessible to all",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/urban-healthcare-must-be-accessible-all-4358391",
+   "source": "The Daily Star",
+   "summary": "Rapid urbanization has outpaced the development of primary healthcare, leaving a large portion of the city population, especially slum-dwellers, without essential services. Current fragmented systems and lack of coordination between city corporations and the health ministry hinder effective delivery. A comprehensive, well-funded urban health strategy is essential to address the rising burden of chronic diseases.",
+   "examUse": "Focus writing on 'Urbanization and Public Health' or 'Sustainable Development Goals'"
+  }
+ ],
+ "news": [
+  {
+   "title": "BB bars bundling of payments for imported goods and services",
+   "url": "https://thefinancialexpress.com.bd/trade/bb-bars-bundling-of-payments-for-imported-goods-services",
+   "source": "The Financial Express",
+   "summary": "Bangladesh Bank has prohibited the consolidation of service fees with the value of imported goods to prevent tax evasion. Importers must now declare and settle service-related payments separately from goods, except for government-approved turnkey contracts.",
+   "numbers": [
+    "Separate payment procedures"
+   ]
+  },
+  {
+   "title": "BB caps open-market dollar selling rate at Tk 126.50",
+   "url": "https://thefinancialexpress.com.bd/economy/bb-caps-open-market-dollar-selling-rate-at-tk-12650",
+   "source": "The Financial Express",
+   "summary": "To curb volatility, the central bank has set strict buying and selling rate limits for money changers. Money changers are now required to link their rates to the daily weighted average cash buying rate of authorized dealer banks.",
+   "numbers": [
+    "Tk 126.50 max selling rate"
+   ]
+  },
+  {
+   "title": "Banks lose Tk 10,700cr in H1 as default loans put depositors at risk",
+   "url": "",
+   "source": "The Business Standard",
+   "summary": "The banking sector reported a net loss of over Tk 10,700 crore in the first half of 2026 due to high volumes of non-performing loans. This capital erosion has significantly reduced banks' capacity to extend credit and threatens depositor security.",
+   "numbers": [
+    "Tk 10,700 crore loss"
+   ]
+  },
+  {
+   "title": "International tender being floated to build grid-linking pipeline",
+   "url": "https://thefinancialexpress.com.bd/trade/international-tender-being-floated-to-build-grid-linking-pipeline",
+   "source": "The Financial Express",
+   "summary": "The government is initiating the Bhola-Barishal gas transmission project to utilize domestic gas reserves. This 96-kilometer pipeline aims to reduce the country's dependence on expensive imported LNG.",
+   "numbers": [
+    "2.047 Tcf gas reserves"
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "term": "Revisionism",
+   "meaning": "The act of reinterpreting or changing historical facts to suit a new narrative.",
+   "bangla": "ইতিহাস বিকৃতি",
+   "example": "We must guard against historical revisionism to preserve the truth of our independence."
+  },
+  {
+   "term": "Concessional",
+   "meaning": "Offered at a lower price or with special benefits.",
+   "bangla": "ছাড়কৃত বা বিশেষ সুবিধা",
+   "example": "The government granted a concessional duty rate to support local manufacturers."
+  },
+  {
+   "term": "Volatility",
+   "meaning": "The tendency of prices or markets to change rapidly and unpredictably.",
+   "bangla": "অস্থিরতা",
+   "example": "The central bank intervened to reduce the volatility of the dollar exchange rate."
+  },
+  {
+   "term": "Bundling",
+   "meaning": "Combining several items or services into a single package or price.",
+   "bangla": "একীভূতকরণ",
+   "example": "The central bank banned the bundling of service charges with import costs."
+  },
+  {
+   "term": "Liquidity",
+   "meaning": "The availability of liquid assets (cash) to meet financial obligations.",
+   "bangla": "তারল্য",
+   "example": "Banks are struggling to maintain foreign currency liquidity."
+  },
+  {
+   "term": "Provisioning",
+   "meaning": "Setting aside funds to cover potential losses from bad loans.",
+   "bangla": "সঞ্চিতি রাখা",
+   "example": "Banks must maintain adequate provisioning to protect against loan defaults."
+  },
+  {
+   "term": "Retrospective",
+   "meaning": "Taking effect from a date in the past.",
+   "bangla": "অতীতের তারিখ থেকে কার্যকর",
+   "example": "The tax benefit was applied with retrospective effect from June."
+  },
+  {
+   "term": "Diversification",
+   "meaning": "The process of expanding into new areas or products to reduce risk.",
+   "bangla": "বৈচিত্র্যকরণ",
+   "example": "The garment industry needs diversification to move beyond cotton products."
+  }
+ ],
+ "focus": {
+  "topic": "The Role of Banking Sector Reforms in Economic Stability",
+  "ideas": [
+   "Addressing the high volume of non-performing loans to restore profitability.",
+   "Strengthening capital bases to meet international standards and protect depositors.",
+   "Implementing technology-driven centralized processing to improve operational efficiency.",
+   "Ensuring strict compliance with foreign exchange regulations to stabilize the currency market.",
+   "Promoting transparency in dividend declarations to boost investor confidence."
+  ],
+  "openings": [
+   "A robust banking sector is the backbone of a developing economy, yet recent financial data reveals systemic vulnerabilities that demand urgent policy intervention.",
+   "To achieve sustainable economic growth, Bangladesh must prioritize deep-seated structural reforms within its banking industry to mitigate risks and enhance institutional accountability."
+  ]
+ },
+ "translations": [
+  {
+   "bn": "বাংলাদেশ ব্যাংক মানি চেঞ্জারদের ডলার বিক্রির সর্বোচ্চ হার ১২৬.৫০ টাকা নির্ধারণ করেছে।",
+   "en": "Bangladesh Bank has fixed the maximum selling rate of the US dollar for money changers at Tk 126.50."
+  },
+  {
+   "bn": "ব্যাংকিং খাতে খেলাপি ঋণের কারণে আমানতকারীরা ঝুঁকির মুখে পড়েছেন।",
+   "en": "Depositors are facing risks due to the high volume of default loans in the banking sector."
+  },
+  {
+   "bn": "সরকার ভোলা-বরিশাল গ্যাস পাইপলাইন নির্মাণের জন্য আন্তর্জাতিক দরপত্র আহ্বান করতে যাচ্ছে।",
+   "en": "The government is set to float an international tender for the construction of the Bhola-Barishal gas pipeline."
+  }
+ ],
+ "facts": [
+  "The Bhola-Barishal gas transmission pipeline project is estimated to cost Tk 23.50 billion.",
+  "The DSEX index reached its highest level since August 23, 2026, closing at 5,684 on Tuesday.",
+  "Bangladesh Bank has barred banks with paid-up capital below Tk 20 billion from declaring cash dividends.",
+  "The banking sector incurred a net loss of over Tk 10,700 crore in the first half of 2026.",
+  "Non-cotton products accounted for 58.4% of global apparel exports in 2025."
+ ],
+ "date": "2026-12-16",
+ "model": "gemini-3.1-flash-lite",
+ "notes": []
+}
