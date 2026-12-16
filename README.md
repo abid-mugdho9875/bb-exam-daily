@@ -16,6 +16,14 @@ Website: https://abid-mugdho9875.github.io/bb-exam-daily/
 | `docs/index.html` | The website |
 | `docs/briefs/` | One file per day, plus `index.json` (the list of all days). Old days are never deleted |
 
+## Vocabulary section
+
+Each brief has a vocabulary part: 10 words taken from that day's articles (meaning, Bangla,
+synonyms, antonyms, example), 3 idioms or phrases, 3 one-word substitutions, and a 6-question
+quiz. Words come back for review 1, 3 and 7 days after they were taught, and words from the
+last 14 days are not taught again. The settings are `VOCAB_LOOKBACK`, `REVIEW_GAPS` and
+`REVIEW_PER_DAY` near the top of the prompt in `bbdaily.py`.
+
 ## One-time setup
 
 1. **Secrets:** Settings > Secrets and variables > Actions > New repository secret
