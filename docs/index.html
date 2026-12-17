@@ -126,6 +126,33 @@ mark.hl-r{background:rgba(239,68,68,.38)}
 .mkf{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
 .mkf button{border:1px solid var(--line);background:transparent;color:inherit;border-radius:999px;padding:6px 12px;font:600 14px Inter,sans-serif;cursor:pointer;min-height:36px}
 .mkf button[aria-pressed=true]{background:var(--green2);border-color:var(--bnc)}
+/* word meaning: double-tap a word; saved words kept on this device */
+#main,.lead{touch-action:manipulation}
+.pen .def{width:auto;border-radius:999px;padding:0 14px;background:var(--green);border-color:var(--green);color:#fff;font:600 14px Inter,sans-serif}
+.dict{position:fixed;z-index:30;width:min(360px,calc(100vw - 24px));max-height:min(60vh,440px);overflow:auto;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 32px rgba(0,0,0,.22);padding:14px 16px 12px;-webkit-user-select:text;user-select:text}
+.dict .x{position:absolute;top:6px;right:6px;width:36px;height:36px;border:0;background:transparent;color:var(--soft);font:600 18px Inter,sans-serif;cursor:pointer;border-radius:50%}
+.dict h3{font-size:21px;padding-right:34px}
+.dict .ph{font-size:14px;color:var(--soft);margin-left:6px;font-family:Inter,sans-serif;font-weight:400;letter-spacing:0}
+.dict .bb{background:var(--green2);border-radius:8px;padding:8px 10px;margin:10px 0 0;font-size:15px}
+.dict .bb .bn{color:var(--bnc);font-weight:600;font-size:17px}
+.dict .ps{font:600 13px Inter,sans-serif;color:var(--red);margin:10px 0 2px;text-transform:lowercase}
+.dict ol{margin:0;padding-left:20px;font-size:15px}
+.dict li{margin-bottom:4px}
+.dict li i{display:block;color:var(--soft);font-size:14px}
+.dict .sy{font-size:14px;margin-top:6px}
+.dict .sy span{color:var(--soft)}
+.dict .st{font-size:15px;color:var(--soft);margin-top:10px}
+.dict .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+.dict .row .btn{margin:0;min-height:40px;padding:8px 14px}
+.dict .row a{font-size:14px;color:var(--soft)}
+@media(max-width:640px){.dict{left:12px!important;right:12px;top:auto!important;bottom:calc(92px + env(safe-area-inset-bottom,0px));width:auto}}
+.mw{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:10px}
+.mw .card{padding:14px;position:relative}
+.mw .card b{font:700 17px Archivo,sans-serif;display:block;padding-right:36px}
+.mw .when{font-size:12px;color:var(--soft)}
+.mw .card>button.rm{position:absolute;top:8px;right:8px;width:32px;height:32px;border:1px solid var(--line);border-radius:50%;background:transparent;color:var(--soft);cursor:pointer;font:600 14px Inter,sans-serif}
+.mw .reveal{border:1px dashed var(--line);background:transparent;color:inherit;border-radius:6px;padding:6px 10px;font:500 15px Inter,sans-serif;cursor:pointer;min-height:36px;margin-top:6px;text-align:left;width:100%}
+.mw .reveal.on{border-style:solid}
 @media(max-width:760px){.focus{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
@@ -155,9 +182,11 @@ mark.hl-r{background:rgba(239,68,68,.38)}
   <button type="button" data-c="y" aria-label="Yellow marker" title="Yellow"></button>
   <button type="button" data-c="r" aria-label="Red marker" title="Red"></button>
   <button type="button" data-c="x" aria-label="Remove mark" title="Remove mark">✕</button>
+  <button type="button" class="def" id="penDef" hidden>Meaning</button>
 </div>
+<div class="dict" id="dict" role="dialog" aria-label="Word meaning" hidden></div>
 
-<footer class="band sec"><div class="wrap">Select any text and tap green, yellow or red to mark it; tap a mark to remove it. Marks are saved only on this device. A new brief is added every morning between 8 and 10 AM (Dhaka time). Every earlier day stays here: tap a date above to open it. Summaries are written by AI from The Daily Star, The Financial Express and The Business Standard; check important numbers in the original articles.</div></footer>
+<footer class="band sec"><div class="wrap">Select any text and tap green, yellow or red to mark it; tap a mark to remove it. Double-tap (or double-click) any English word to see its meaning, and save it to "My words" for review. Marks and saved words are kept only on this device. Word meanings come from the free Dictionary API (dictionaryapi.dev). A new brief is added every morning between 8 and 10 AM (Dhaka time). Every earlier day stays here: tap a date above to open it. Summaries are written by AI from The Daily Star, The Financial Express and The Business Standard; check important numbers in the original articles.</div></footer>
 
 <script>
 {
@@ -236,6 +265,7 @@ function render(id,d){
   <section class="band sec"><div class="wrap"><div class="sh"><span class="n">5</span><h2>Translation practice</h2></div><div class="tr">${tr}</div><p class="note">Your answers are saved only on this device.</p></div></section>
   <section class="band sec"><div class="wrap"><div class="sh"><span class="n">6</span><h2>Quick facts for MCQ</h2></div><ol class="facts">${fc}</ol></div></section>
   <section class="band sec" id="marksSec" hidden><div class="wrap"><div class="sh"><span class="n">7</span><h2>Your marks</h2></div><div class="mkf" id="mkf"></div><ul class="mk" id="mk"></ul><button class="btn ghost" type="button" id="mkClear">Clear all marks for this day</button></div></section>
+  <section class="band sec" id="wordsSec" hidden><div class="wrap"><div class="sh"><span class="n">★</span><h2>My words</h2></div><p class="note" id="mwNote"></p><div class="mw" id="mw"></div></div></section>
   <section class="band sec"><div class="wrap done"><button class="btn" id="markRead" type="button">${isRead?'✓ Marked as studied':'Mark this day as studied'}</button></div></section>`;
   document.querySelectorAll('.vc').forEach(c=>{const t=()=>{if(hasSel())return;c.setAttribute('aria-expanded',c.classList.toggle('open'))};c.onclick=e=>{if(!e.target.closest('mark.hl'))t()};c.onkeydown=e=>{if(e.target===c&&(e.key==='Enter'||e.key===' ')){e.preventDefault();t()}}});
   document.querySelectorAll('[data-reveal]').forEach(b=>b.onclick=()=>{b.textContent=b.dataset.reveal;b.style.borderStyle='solid'});
@@ -250,6 +280,7 @@ function render(id,d){
   document.querySelectorAll('[data-ans]').forEach(b=>b.onclick=()=>{const a=document.getElementById('ans-'+b.dataset.ans);a.hidden=!a.hidden;b.textContent=a.hidden?'Show model answer':'Hide model answer'});
   document.querySelectorAll('textarea').forEach(t=>{try{t.value=localStorage.getItem(t.id)||''}catch(e){}t.oninput=()=>{try{localStorage.setItem(t.id,t.value)}catch(e){}}});
   marks.load(id);
+  words.render();
   $('#markRead').onclick=()=>{let r=getRead();r=r.includes(id)?r.filter(x=>x!==id):[...r,id];setRead(r);renderDates();render(id,d)};
 }
 
@@ -324,7 +355,7 @@ const marks=(()=>{
     const cb=$('#mkClear');clearArm=0;cb.textContent='Clear all marks for this day';
     cb.onclick=()=>{if(!clearArm){clearArm=1;cb.textContent='Tap again to clear all marks';return}list=[];save();paintAll()};
   }
-  function show(){pen.hidden=false}
+  function show(){pen.hidden=false;$('#penDef').hidden=true}
   function hide(){pen.hidden=true;picked=null}
   document.addEventListener('selectionchange',()=>{
     const s=getSelection();
@@ -332,18 +363,164 @@ const marks=(()=>{
     const r=s.getRangeAt(0);
     if(!spans(r).length){hide();lastRange=null;return}
     lastRange=r.cloneRange();picked=null;show();
+    $('#penDef').hidden=!words.single(String(s));
   });
   // keep the selection when pressing a colour
   pen.addEventListener('pointerdown',e=>e.preventDefault());
   pen.addEventListener('mousedown',e=>e.preventDefault());
-  pen.querySelectorAll('button').forEach(b=>b.onclick=()=>apply(b.dataset.c));
+  pen.querySelectorAll('button[data-c]').forEach(b=>b.onclick=()=>apply(b.dataset.c));
   document.addEventListener('click',e=>{
     const mk=e.target.closest&&e.target.closest('#main mark.hl');
     if(mk&&!hasSel()){e.stopPropagation();const k=+mk.dataset.k,s=+mk.dataset.s;picked=list.find(m=>m.k===k&&m.s===s)||null;if(picked){lastRange=null;show()}return}
     if(!e.target.closest('#pen')&&!hasSel())hide();
   },true);
   document.addEventListener('keydown',e=>{if(e.key==='Escape')hide()});
+  $('#penDef').onclick=()=>{const r=lastRange,w=r&&words.single(r.toString());if(w)words.open(w,r.getBoundingClientRect())};
   return{load(id){day=id;try{list=JSON.parse(localStorage.getItem(store())||'[]')}catch(e){list=[]}if(!Array.isArray(list))list=[];filter='all';hide();paintAll()}};
+})();
+
+/* ---------- word meaning + my words ---------- */
+const words=(()=>{
+  const KEY='bbdaily-mywords',API='https://api.dictionaryapi.dev/api/v2/entries/en/';
+  const box=$('#dict'),memo=new Map();
+  let curWord=null,lastTap=null,swallow=0;
+  const get=()=>{try{const a=JSON.parse(localStorage.getItem(KEY)||'[]');return Array.isArray(a)?a:[]}catch(e){return[]}};
+  const put=a=>{try{localStorage.setItem(KEY,JSON.stringify(a))}catch(e){}};
+  // one English word (letters, inner ' or -), 2 to 30 letters
+  const single=t=>{const w=String(t||'').trim().replace(/['’]s$/i,'').replace(/^[^A-Za-z]+|[^A-Za-z]+$/g,'');return /^[A-Za-z]+(?:['’-][A-Za-z]+)*$/.test(w)&&w.length>1&&w.length<=30?w.replace('’',"'"):null};
+  // the word under a screen point
+  function wordAt(x,y){
+    let node,off;
+    if(document.caretPositionFromPoint){const p=document.caretPositionFromPoint(x,y);if(p){node=p.offsetNode;off=p.offset}}
+    else if(document.caretRangeFromPoint){const r=document.caretRangeFromPoint(x,y);if(r){node=r.startContainer;off=r.startOffset}}
+    if(!node||node.nodeType!==3)return null;
+    const t=node.data,ok=c=>/[A-Za-z'’-]/.test(c||'');
+    let s=off,e=off;while(s>0&&ok(t[s-1]))s--;while(e<t.length&&ok(t[e]))e++;
+    if(e<=s)return null;
+    const r=document.createRange();r.setStart(node,s);r.setEnd(node,e);
+    const b=r.getBoundingClientRect();if(x<b.left-4||x>b.right+4||y<b.top-4||y>b.bottom+4)return null;
+    const w=single(t.slice(s,e));return w?{w,rect:b}:null;
+  }
+  // the brief's own meaning, if this word was taught on a loaded day
+  function fromBrief(w){
+    const lw=w.toLowerCase();
+    for(const id of Object.keys(cache).sort().reverse()){
+      const v=(cache[id].vocab||[]).find(v=>String(v.term||'').toLowerCase()===lw);
+      if(v)return{...v,day:id};
+    }
+    return null;
+  }
+  function stems(w){
+    const l=w.toLowerCase(),out=[l];
+    const add=x=>{if(x.length>2&&!out.includes(x))out.push(x)};
+    if(l.endsWith('ies'))add(l.slice(0,-3)+'y');
+    if(l.endsWith('es'))add(l.slice(0,-2));
+    if(l.endsWith('s')&&!l.endsWith('ss'))add(l.slice(0,-1));
+    if(l.endsWith('ied'))add(l.slice(0,-3)+'y');
+    if(l.endsWith('ed')){add(l.slice(0,-2));add(l.slice(0,-1))}
+    if(l.endsWith('ing')){add(l.slice(0,-3));add(l.slice(0,-3)+'e')}
+    if(l.endsWith('ly'))add(l.slice(0,-2));
+    return out.slice(0,4);
+  }
+  async function fetchDef(w){
+    const k=w.toLowerCase();if(memo.has(k))return memo.get(k);
+    const job=(async()=>{
+      for(const s of stems(w)){
+        const r=await fetch(API+encodeURIComponent(s));
+        if(r.status===404)continue;
+        if(!r.ok)throw new Error('http');
+        const j=await r.json();if(Array.isArray(j)&&j.length)return j;
+      }
+      return null;
+    })();
+    memo.set(k,job);job.catch(()=>memo.delete(k));
+    return job;
+  }
+  function simplify(j){
+    const head=j[0].word||'',ph=(j.find(e=>e.phonetic)||{}).phonetic||((j[0].phonetics||[]).find(p=>p.text)||{}).text||'';
+    const groups=[],syn=new Set(),ant=new Set();let n=0;
+    j.forEach(e=>(e.meanings||[]).forEach(m=>{
+      (m.synonyms||[]).forEach(x=>syn.add(x));(m.antonyms||[]).forEach(x=>ant.add(x));
+      if(n>=4)return;
+      let g=groups.find(g=>g.pos===m.partOfSpeech);if(!g){g={pos:m.partOfSpeech||'',defs:[]};groups.push(g)}
+      (m.definitions||[]).forEach(d=>{if(n<4&&g.defs.length<2&&d.definition){g.defs.push({d:d.definition,ex:d.example||''});n++}(d.synonyms||[]).forEach(x=>syn.add(x))});
+    }));
+    return{head,ph,groups:groups.filter(g=>g.defs.length),syn:[...syn].slice(0,6),ant:[...ant].slice(0,4)};
+  }
+  function place(rect){
+    if(innerWidth<=640){box.style.left='';box.style.top='';return}
+    if(!rect)return;
+    const w=box.offsetWidth,h=box.offsetHeight;
+    let left=Math.min(Math.max(12,rect.left+rect.width/2-w/2),innerWidth-w-12);
+    let top=rect.bottom+10;if(top+h>innerHeight-90)top=Math.max(12,rect.top-h-10);
+    box.style.left=left+'px';box.style.top=top+'px';
+  }
+  function saveBtn(w){const has=get().some(x=>x.w.toLowerCase()===w.toLowerCase());return`<button class="btn${has?' ghost':''}" type="button" id="dictSave">${has?'✓ Saved to My words':'+ Save to My words'}</button>`}
+  function paint(w,brief,st,rect){
+    const tr=`https://translate.google.com/?sl=en&tl=bn&op=translate&text=${encodeURIComponent(w)}`;
+    let body='';
+    if(brief)body+=`<div class="bb"><div>${esc(brief.meaning)}</div>${brief.bangla?`<div class="bn">${esc(brief.bangla)}</div>`:''}<div class="src">From your brief of ${esc(fmt(brief.day))}</div></div>`;
+    if(st==='load')body+=`<p class="st">Looking up the meaning…</p>`;
+    else if(st==='none')body+=brief?'':`<p class="st">No dictionary meaning found for this word. Try the Bangla link below.</p>`;
+    else if(st==='err')body+=`<p class="st">The dictionary could not be reached. Check your connection and try again.</p>`;
+    else if(st){
+      body+=st.groups.map(g=>`<div class="ps">${esc(g.pos)}</div><ol>${g.defs.map(d=>`<li>${esc(d.d)}${d.ex?`<i>“${esc(d.ex)}”</i>`:''}</li>`).join('')}</ol>`).join('');
+      if(st.syn.length)body+=`<div class="sy"><span>Synonyms:</span> ${st.syn.map(esc).join(', ')}</div>`;
+      if(st.ant.length)body+=`<div class="sy"><span>Antonyms:</span> ${st.ant.map(esc).join(', ')}</div>`;
+    }
+    const head=st&&st.head&&st.head.toLowerCase()!==w.toLowerCase()?`${esc(w)} <span class="ph">→ ${esc(st.head)}</span>`:esc(w);
+    box.innerHTML=`<button class="x" type="button" aria-label="Close">✕</button><h3>${head}${st&&st.ph?`<span class="ph">${esc(st.ph)}</span>`:''}</h3>${body}<div class="row">${saveBtn(w)}<a href="${tr}" target="_blank" rel="noopener">Bangla on Google Translate ↗</a></div>`;
+    box.hidden=false;place(rect);
+    box.querySelector('.x').onclick=close;
+    $('#dictSave').onclick=()=>{
+      const a=get(),i=a.findIndex(x=>x.w.toLowerCase()===w.toLowerCase());
+      if(i>=0)a.splice(i,1);
+      else{
+        const g=st&&st.groups&&st.groups[0];
+        a.unshift({w,pos:brief?brief.pos||'':g?g.pos:'',m:brief?brief.meaning:g?g.defs[0].d:'',bn:brief?brief.bangla||'':'',d:new Date().toISOString().slice(0,10),day:cur});
+      }
+      put(a);paint(w,brief,st,null);render();
+    };
+  }
+  async function open(w,rect){
+    curWord=w;const brief=fromBrief(w);
+    paint(w,brief,'load',rect);
+    let st;
+    try{const j=await fetchDef(w);st=j?simplify(j):'none';if(st!=='none'&&!st.groups.length)st='none'}catch(e){st='err'}
+    if(curWord!==w||box.hidden)return;
+    paint(w,brief,st,rect);
+  }
+  function close(){box.hidden=true;curWord=null}
+  function render(){
+    const sec=$('#wordsSec');if(!sec)return;
+    const a=get();sec.hidden=!a.length;if(!a.length)return;
+    $('#mwNote').textContent=`${a.length} saved word${a.length===1?'':'s'}. Tap a card to check the meaning. Saved on this device only.`;
+    $('#mw').innerHTML=a.map((x,i)=>`<div class="card"><b>${esc(x.w)}${x.pos?` <span class="pos" style="font:500 13px Inter,sans-serif;color:var(--soft)">${esc(x.pos)}</span>`:''}</b><span class="when">${x.d&&isDate(x.d)?'saved '+esc(fmt(x.d)):''}</span><button class="rm" type="button" data-rm="${i}" aria-label="Remove ${esc(x.w)}" title="Remove">✕</button><button class="reveal" type="button" data-i="${i}">Remember it? Tap to check</button></div>`).join('');
+    $('#mw').querySelectorAll('.reveal').forEach(b=>b.onclick=()=>{
+      const x=a[+b.dataset.i];
+      if(b.classList.toggle('on'))b.innerHTML=`${esc(x.m||'No meaning saved')}${x.bn?`<div class="bn" style="color:var(--bnc);font-weight:600">${esc(x.bn)}</div>`:''}`;
+      else b.textContent='Remember it? Tap to check';
+    });
+    $('#mw').querySelectorAll('[data-rm]').forEach(b=>b.onclick=()=>{const x=a[+b.dataset.rm];put(get().filter(y=>y.w.toLowerCase()!==x.w.toLowerCase()));render()});
+  }
+  const skip=el=>!el.closest||!el.closest('#main,#lead')||el.closest('button:not(.vc),a,input,textarea,select,label,#dict,#pen,.mw,#marksSec,.dates');
+  // double-tap / double-click on a word
+  document.addEventListener('pointerup',e=>{
+    if(e.button!==0||skip(e.target)){lastTap=null;return}
+    const now=Date.now();
+    if(lastTap&&now-lastTap.t<400&&Math.hypot(e.clientX-lastTap.x,e.clientY-lastTap.y)<30){
+      lastTap=null;const hit=wordAt(e.clientX,e.clientY);
+      if(hit){swallow=now;open(hit.w,hit.rect)}
+      return;
+    }
+    lastTap={t:now,x:e.clientX,y:e.clientY};
+  });
+  // the second click of a double-tap should not toggle cards or remove marks
+  document.addEventListener('click',e=>{if(swallow&&Date.now()-swallow<500&&!e.target.closest('#dict,#pen')){swallow=0;e.stopPropagation();e.preventDefault();return}
+    if(!box.hidden&&!e.target.closest('#dict,#pen'))close();},true);
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!box.hidden)close()});
+  addEventListener('hashchange',close);
+  return{single,open,render};
 })();
 
 function route(){const h=location.hash.slice(1);show(days.includes(h)?h:days[0])}
