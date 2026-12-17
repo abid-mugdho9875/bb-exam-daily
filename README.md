@@ -30,6 +30,16 @@ On the website, select any text and tap green, yellow or red to mark it. Tap a m
 its colour or remove it (✕). Each day's marks are listed under "Your marks" at the bottom of
 that day, where you can filter by colour. Marks are saved only in the browser on that device.
 
+## Word meanings and My words
+
+Double-tap (phone) or double-click (laptop) any English word in a brief to see its meaning in
+a small popup. If the word was taught in a brief, its Bangla meaning from that brief is shown
+first. The English meaning comes from the free Dictionary API (https://dictionaryapi.dev), and
+there is a link to Google Translate for Bangla. Selecting a single word also shows a "Meaning"
+button next to the marker colours. Tap "Save to My words" to keep a word; saved words are listed
+under "My words" at the bottom of every day, where you can test yourself or remove them.
+They are saved only in the browser on that device.
+
 ## One-time setup
 
 1. **Secrets:** Settings > Secrets and variables > Actions > New repository secret
