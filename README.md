@@ -24,6 +24,12 @@ quiz. Words come back for review 1, 3 and 7 days after they were taught, and wor
 last 14 days are not taught again. The settings are `VOCAB_LOOKBACK`, `REVIEW_GAPS` and
 `REVIEW_PER_DAY` near the top of the prompt in `bbdaily.py`.
 
+## Marker
+
+On the website, select any text and tap green, yellow or red to mark it. Tap a mark to change
+its colour or remove it (✕). Each day's marks are listed under "Your marks" at the bottom of
+that day, where you can filter by colour. Marks are saved only in the browser on that device.
+
 ## One-time setup
 
 1. **Secrets:** Settings > Secrets and variables > Actions > New repository secret
