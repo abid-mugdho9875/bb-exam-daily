@@ -1,0 +1,438 @@
+{
+ "headline": "Bangladesh's economic recovery remains sluggish as private investment declines and banking sector losses mount despite external stability.",
+ "keyFigures": [
+  {
+   "value": "8.31%",
+   "label": "Average inflation, Q1 FY27"
+  },
+  {
+   "value": "3.5%",
+   "label": "ADB GDP growth forecast, FY27"
+  },
+  {
+   "value": "Tk 10,700cr",
+   "label": "Banking sector net loss, H1 2026"
+  },
+  {
+   "value": "$36.02bn",
+   "label": "Gross forex reserves, Sept 2026"
+  },
+  {
+   "value": "4.09%",
+   "label": "Private sector credit growth, Sept 2026"
+  }
+ ],
+ "editorials": [
+  {
+   "title": "Cutting Sundarbans' protection is unwise",
+   "url": "",
+   "source": "The Daily Star",
+   "summary": "The government's decision to remove sanctuary status from 21,300 hectares of the Sundarbans lacks scientific justification and threatens biodiversity. While the move aims to boost tourism and livelihoods, it risks ecological damage that could harm local communities in the long run. Authorities should prioritize conservation and sustainable resource management over opening protected areas to commercial activity.",
+   "examUse": "Essays on environmental policy, climate change, or sustainable development."
+  },
+  {
+   "title": "Ease restrictions on 4 banks only with strict oversight",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/ease-restrictions-4-banks-only-strict-oversight-4361861",
+   "source": "The Daily Star",
+   "summary": "Bangladesh Bank's decision to relax lending rules for four state-owned banks with massive defaulted loans risks worsening financial instability. Allowing post-facto board approvals for loans undermines accountability and could encourage further irregularities. The central bank must ensure strict, transparent oversight and hold management accountable to restore confidence in the banking sector.",
+   "examUse": "Focus writing on banking sector reform, financial governance, or non-performing loans."
+  }
+ ],
+ "news": [
+  {
+   "title": "BB sells $97m more to stabilise forex mkt",
+   "url": "",
+   "source": "The Business Standard",
+   "summary": "The central bank continues to intervene in the foreign exchange market to keep the Taka stable against the US dollar. It also directed money changers to strictly adhere to established pricing caps to prevent market violations.",
+   "numbers": [
+    "$97m injected",
+    "Tk 124.21 per dollar"
+   ]
+  },
+  {
+   "title": "Eight divisions get Tk 166b rural development projects",
+   "url": "https://thefinancialexpress.com.bd/economy/eight-divisions-get-tk-166b-rural-development-projects",
+   "source": "The Financial Express",
+   "summary": "The government approved eight rural infrastructure projects across all divisions, fully funded by domestic resources. The projects aim to address infrastructure gaps and improve connectivity over the next five years.",
+   "numbers": [
+    "Tk 165.78bn cost"
+   ]
+  },
+  {
+   "title": "Banks lose Tk10,700cr in H1 as default loans put depositors at risk",
+   "url": "https://www.tbsnews.net/economy/banking/banks-lose-tk10700cr-h1-default-loans-put-depositors-risk-1634481",
+   "source": "The Business Standard",
+   "summary": "The banking sector reported significant losses in the first half of 2026 due to poor asset quality and high volumes of non-performing loans. These losses are eroding capital and limiting the ability of banks to extend credit.",
+   "numbers": [
+    "Tk 10,700cr loss"
+   ]
+  },
+  {
+   "title": "Rooftop solar dominates BB’s green refinance scheme",
+   "url": "https://thefinancialexpress.com.bd/trade/rooftop-solar-dominates-bbs-green-refinance-scheme",
+   "source": "The Financial Express",
+   "summary": "Net-metering rooftop solar installations accounted for nearly 98% of the financing disbursed under the central bank's green refinance scheme in the third quarter of 2026.",
+   "numbers": [
+    "98% of financing"
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "term": "Entrenched",
+   "pos": "adjective",
+   "meaning": "firmly established and difficult to change",
+   "bangla": "সুপ্রতিষ্ঠিত",
+   "synonyms": [
+    "ingrained",
+    "deep-rooted"
+   ],
+   "antonyms": [
+    "superficial"
+   ],
+   "example": "The economic slowdown has become entrenched, making recovery difficult.",
+   "from": "Delayed reforms keep Bangladesh trapped in slow growth"
+  },
+  {
+   "term": "Discretion",
+   "pos": "noun",
+   "meaning": "the freedom to decide what should be done in a particular situation",
+   "bangla": "বিবেচনাধীন ক্ষমতা",
+   "synonyms": [
+    "autonomy",
+    "judgment"
+   ],
+   "antonyms": [
+    "restriction"
+   ],
+   "example": "The central bank granted banks more discretion over large loan approvals.",
+   "from": "Ease restrictions on 4 banks only with strict oversight"
+  },
+  {
+   "term": "Precarious",
+   "pos": "adjective",
+   "meaning": "not securely held or in position; dangerously likely to fall or collapse",
+   "bangla": "ঝুঁকিপূর্ণ",
+   "synonyms": [
+    "insecure",
+    "uncertain"
+   ],
+   "antonyms": [
+    "stable"
+   ],
+   "example": "Bangladesh's water security is in a precarious state without a new treaty.",
+   "from": "Ganges treaty is crucial for both countries"
+  },
+  {
+   "term": "Staggering",
+   "pos": "adjective",
+   "meaning": "deeply shocking; astonishing",
+   "bangla": "বিস্ময়কর",
+   "synonyms": [
+    "astounding",
+    "overwhelming"
+   ],
+   "antonyms": [
+    "insignificant"
+   ],
+   "example": "The banks are struggling with a staggering burden of defaulted loans.",
+   "from": "Ease restrictions on 4 banks only with strict oversight"
+  },
+  {
+   "term": "Sluggish",
+   "pos": "adjective",
+   "meaning": "lacking energy or alertness; slow-moving",
+   "bangla": "মন্থর",
+   "synonyms": [
+    "lethargic",
+    "slow"
+   ],
+   "antonyms": [
+    "active"
+   ],
+   "example": "Domestic economic momentum remains sluggish due to low private investment.",
+   "from": "Economy shows external stability amid sluggish domestic momentum"
+  },
+  {
+   "term": "Complementary",
+   "pos": "adjective",
+   "meaning": "combining in such a way as to enhance or emphasize the qualities of each other",
+   "bangla": "পরিপূরক",
+   "synonyms": [
+    "compatible",
+    "mutually beneficial"
+   ],
+   "antonyms": [
+    "conflicting"
+   ],
+   "example": "Conservation and local livelihood protection should be complementary.",
+   "from": "Cutting Sundarbans' protection is unwise"
+  },
+  {
+   "term": "Imperative",
+   "pos": "adjective",
+   "meaning": "of vital importance; crucial",
+   "bangla": "অপরিহার্য",
+   "synonyms": [
+    "essential",
+    "urgent"
+   ],
+   "antonyms": [
+    "optional"
+   ],
+   "example": "It is imperative that both countries work together on water sharing.",
+   "from": "Ganges treaty is crucial for both countries"
+  },
+  {
+   "term": "Resilience",
+   "pos": "noun",
+   "meaning": "the capacity to recover quickly from difficulties",
+   "bangla": "সহনশীলতা",
+   "synonyms": [
+    "toughness",
+    "adaptability"
+   ],
+   "antonyms": [
+    "vulnerability"
+   ],
+   "example": "The economy showed resilience in the external sector despite domestic challenges.",
+   "from": "External buffers remain steady, but tax shortfall and weak credit weigh on economy"
+  },
+  {
+   "term": "Indiscriminate",
+   "pos": "adjective",
+   "meaning": "done at random or without careful judgment",
+   "bangla": "নির্বিচার",
+   "synonyms": [
+    "haphazard",
+    "unselective"
+   ],
+   "antonyms": [
+    "systematic"
+   ],
+   "example": "The government must prevent the indiscriminate extraction of forest resources.",
+   "from": "Cutting Sundarbans' protection is unwise"
+  },
+  {
+   "term": "Divergent",
+   "pos": "adjective",
+   "meaning": "tending to be different or develop in different directions",
+   "bangla": "ভিন্নমুখী",
+   "synonyms": [
+    "differing",
+    "disparate"
+   ],
+   "antonyms": [
+    "convergent"
+   ],
+   "example": "The two banking segments showed divergent performance in remittance collection.",
+   "from": "Remittances through Islamic banks fall 31%, conventional lenders gain ground"
+  }
+ ],
+ "idioms": [
+  {
+   "phrase": "In the same boat",
+   "meaning": "in the same difficult situation as others",
+   "bangla": "একই পরিস্থিতিতে থাকা",
+   "example": "Both Bangladesh and India are in the same boat regarding climate change impacts on the Ganges."
+  },
+  {
+   "phrase": "At the cost of",
+   "meaning": "resulting in the loss of something",
+   "bangla": "মূল্য দিয়ে",
+   "example": "The government should not pursue economic relief at the cost of the Sundarbans' ecosystem."
+  },
+  {
+   "phrase": "Gain ground",
+   "meaning": "to make progress or become more popular/successful",
+   "bangla": "অগ্রগতি লাভ করা",
+   "example": "Conventional banks have started to gain ground in the remittance market."
+  }
+ ],
+ "oneWord": [
+  {
+   "clue": "a person who is an expert in the study of the production, distribution, and consumption of goods and services",
+   "word": "economist"
+  },
+  {
+   "clue": "the official list or record of people who are entitled to vote or participate in an event",
+   "word": "register"
+  },
+  {
+   "clue": "a person who is legally responsible for the management of a company's affairs",
+   "word": "director"
+  }
+ ],
+ "vocabQuiz": [
+  {
+   "q": "What is the synonym of 'Entrenched'?",
+   "options": [
+    "Superficial",
+    "Ingrained",
+    "Temporary",
+    "Flexible"
+   ],
+   "answer": 1,
+   "explain": "Entrenched means firmly established or ingrained."
+  },
+  {
+   "q": "Which word is an antonym of 'Resilience'?",
+   "options": [
+    "Toughness",
+    "Adaptability",
+    "Vulnerability",
+    "Strength"
+   ],
+   "answer": 2,
+   "explain": "Resilience is the ability to recover, while vulnerability is the state of being easily harmed."
+  },
+  {
+   "q": "The word 'Precarious' means:",
+   "options": [
+    "Stable",
+    "Secure",
+    "Uncertain",
+    "Permanent"
+   ],
+   "answer": 2,
+   "explain": "Precarious means insecure or dangerously uncertain."
+  },
+  {
+   "q": "What does the idiom 'Gain ground' mean?",
+   "options": [
+    "To lose money",
+    "To make progress",
+    "To stop working",
+    "To hide something"
+   ],
+   "answer": 1,
+   "explain": "Gain ground means to make progress or advance."
+  },
+  {
+   "q": "What is the meaning of 'Dilapidated' (Review Word)?",
+   "options": [
+    "New and modern",
+    "In a state of ruin",
+    "Very expensive",
+    "Highly efficient"
+   ],
+   "answer": 1,
+   "explain": "Dilapidated refers to something in a state of severe disrepair."
+  },
+  {
+   "q": "What is the meaning of 'Proviso' (Review Word)?",
+   "options": [
+    "A condition",
+    "A profit",
+    "A penalty",
+    "A promotion"
+   ],
+   "answer": 0,
+   "explain": "A proviso is a condition or qualification attached to an agreement."
+  }
+ ],
+ "focus": {
+  "topic": "The Challenges of Sustaining Economic Growth in Bangladesh",
+  "ideas": [
+   "The decline in private investment and its impact on long-term productive capacity.",
+   "The necessity of banking sector reforms to address non-performing loans and restore confidence.",
+   "The role of trade diversification and skilled negotiation in post-LDC graduation.",
+   "Balancing industrial expansion with environmental conservation, specifically regarding the Sundarbans.",
+   "The impact of high inflation and fiscal shortfalls on domestic economic momentum."
+  ],
+  "openings": [
+   "As Bangladesh approaches its LDC graduation, the economy faces a critical juncture where structural reforms are no longer optional but essential for sustained growth.",
+   "Despite maintaining external stability through remittance and export growth, the domestic economy remains trapped in a cycle of sluggish investment and institutional weaknesses."
+  ]
+ },
+ "translations": [
+  {
+   "bn": "ব্যাংকিং খাতে খেলাপি ঋণের উচ্চ হার আমানতকারীদের জন্য ঝুঁকি তৈরি করছে।",
+   "en": "The high rate of non-performing loans in the banking sector is creating risks for depositors."
+  },
+  {
+   "bn": "সরকার সুন্দরবনের একটি অংশের সুরক্ষাকবচ তুলে নেওয়ার সিদ্ধান্ত নিয়েছে।",
+   "en": "The government has decided to lift the protection status from a section of the Sundarbans."
+  },
+  {
+   "bn": "বৈদেশিক মুদ্রার বাজার স্থিতিশীল রাখতে বাংলাদেশ ব্যাংক ডলার বিক্রি অব্যাহত রেখেছে।",
+   "en": "Bangladesh Bank continues to sell dollars to stabilize the foreign exchange market."
+  }
+ ],
+ "facts": [
+  "Bangladesh Bank sold $97 million in an auction to stabilize the foreign exchange market.",
+  "The banking sector reported a net loss of over Tk 10,700 crore in the first half of 2026.",
+  "The government approved eight rural infrastructure projects costing Tk 165.78 billion.",
+  "Private sector credit growth slowed to a record low of 4.09% in September 2026.",
+  "Net-metering rooftop solar accounted for nearly 98% of financing under the green refinance scheme."
+ ],
+ "date": "2026-12-17",
+ "model": "gemini-3.1-flash-lite",
+ "notes": [],
+ "review": [
+  {
+   "term": "Revisionism",
+   "meaning": "The act of reinterpreting or changing historical facts to suit a new narrative.",
+   "bangla": "ইতিহাস বিকৃতি",
+   "example": "We must guard against historical revisionism to preserve the truth of our independence.",
+   "date": "2026-12-16",
+   "gap": 1
+  },
+  {
+   "term": "Concessional",
+   "meaning": "Offered at a lower price or with special benefits.",
+   "bangla": "ছাড়কৃত বা বিশেষ সুবিধা",
+   "example": "The government granted a concessional duty rate to support local manufacturers.",
+   "date": "2026-12-16",
+   "gap": 1
+  },
+  {
+   "term": "Volatility",
+   "meaning": "The tendency of prices or markets to change rapidly and unpredictably.",
+   "bangla": "অস্থিরতা",
+   "example": "The central bank intervened to reduce the volatility of the dollar exchange rate.",
+   "date": "2026-12-16",
+   "gap": 1
+  },
+  {
+   "term": "Encroachment",
+   "meaning": "Illegal intrusion on another person's or public property",
+   "bangla": "জবরদখল / অনধিকার প্রবেশ",
+   "example": "Unchecked encroachment has caused many natural canals to dry up entirely.",
+   "date": "2026-12-14",
+   "gap": 3
+  },
+  {
+   "term": "Dilapidated",
+   "meaning": "In a state of severe disrepair or ruin due to age or neglect",
+   "bangla": "জরাজীর্ণ",
+   "example": "The prisoners were temporarily moved out of the dilapidated building.",
+   "date": "2026-12-14",
+   "gap": 3
+  },
+  {
+   "term": "Proviso",
+   "meaning": "A condition or qualification attached to an agreement",
+   "bangla": "শর্ত বা বিধিনিষেধ",
+   "example": "The bilateral talks proceeded with the proviso that high-level approvals were secured.",
+   "date": "2026-12-14",
+   "gap": 3
+  },
+  {
+   "term": "Overhaul",
+   "meaning": "To completely examine and repair or reform a system or institution.",
+   "bangla": "সংস্কার বা সম্পূর্ণ পরিবর্তন",
+   "example": "The government needs to overhaul the regulatory framework to restore confidence in the financial sector.",
+   "date": "2026-12-10",
+   "gap": 7
+  },
+  {
+   "term": "Extradition",
+   "meaning": "The formal surrender of an accused or convicted individual to another jurisdiction.",
+   "bangla": "প্রত্যর্পণ",
+   "example": "The foreign ministry filed an official request for the extradition of the accused offender.",
+   "date": "2026-12-10",
+   "gap": 7
+  }
+ ]
+}
