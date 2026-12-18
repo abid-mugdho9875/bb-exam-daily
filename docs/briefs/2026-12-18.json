@@ -1,0 +1,443 @@
+{
+ "headline": "Bangladesh's economy shows external stability through strong remittance and export growth, despite persistent sluggishness in domestic investment and banking sector challenges.",
+ "keyFigures": [
+  {
+   "value": "8.31%",
+   "label": "Average headline inflation, Q1 FY27"
+  },
+  {
+   "value": "32.78%",
+   "label": "Non-performing loan ratio, June 2026"
+  },
+  {
+   "value": "$795.19m",
+   "label": "New ADB loan commitments"
+  },
+  {
+   "value": "Tk1.04 lakh",
+   "label": "Per capita bank credit"
+  },
+  {
+   "value": "4.09%",
+   "label": "Private sector credit growth, September 2026"
+  }
+ ],
+ "editorials": [
+  {
+   "title": "Prison overcrowding has become a human rights issue",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/prison-overcrowding-has-become-human-rights-issue-4363606",
+   "source": "The Daily Star",
+   "summary": "Bangladesh's 75 prisons are severely overcrowded, holding nearly triple their capacity with 1,19,000 inmates. A significant majority of these prisoners are awaiting trial, leading to dire conditions and inadequate medical care. The government must expedite judicial processes and improve prison infrastructure to uphold human dignity.",
+   "examUse": "Essay on Human Rights, Judicial Reform, or Social Justice."
+  },
+  {
+   "title": "Don’t destroy Bangladesh’s football",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/dont-destroy-bangladeshs-football-4363356",
+   "source": "The Daily Star",
+   "summary": "Widespread match-fixing allegations have severely damaged the credibility of domestic football. The Bangladesh Football Federation has shown unacceptable delays in addressing these reports and penalizing involved parties. Structural reforms and whistleblower protections are essential to save the sport from corruption.",
+   "examUse": "Focus writing on Governance, Corruption, or Sports Management."
+  }
+ ],
+ "news": [
+  {
+   "title": "BB sells $97m more to stabilise forex mkt",
+   "url": "https://thefinancialexpress.com.bd/economy/bb-sells-97m-more-to-stabilise-forex-mkt",
+   "source": "The Financial Express",
+   "summary": "Bangladesh Bank continues to intervene in the foreign exchange market to manage the taka's value against the dollar. The central bank has sold approximately $1.30 billion in the current fiscal year to maintain stability.",
+   "numbers": [
+    "$97m sold",
+    "Tk124.21 per dollar"
+   ]
+  },
+  {
+   "title": "Five banks hold over half of Bangladesh's defaulted loans",
+   "url": "https://www.tbsnews.net/economy/banking/five-banks-hold-over-half-bangladeshs-defaulted-loans-1632086",
+   "source": "The Business Standard",
+   "summary": "A small group of lenders accounts for the majority of the banking sector's non-performing loans. The sector's capital adequacy ratio has weakened, with many banks failing to meet the minimum regulatory requirements.",
+   "numbers": [
+    "50.36% NPL concentration",
+    "Negative 3.80% CRAR"
+   ]
+  },
+  {
+   "title": "ADB commits $795.19m for four projects",
+   "url": "https://thefinancialexpress.com.bd/trade/adb-commits-79519m-for-four-projects",
+   "source": "The Financial Express",
+   "summary": "The Asian Development Bank has signed loan agreements to support education, agriculture, water supply, and railway modernization. These projects aim to improve infrastructure and service delivery across the country.",
+   "numbers": [
+    "$795.19m total loan"
+   ]
+  },
+  {
+   "title": "Banks directed not to include service charges in import costs",
+   "url": "https://www.tbsnews.net/economy/banking/banks-directed-not-include-service-charges-import-costs-1634056",
+   "source": "The Business Standard",
+   "summary": "Bangladesh Bank has mandated that service fees like consultancy must be declared separately from the price of imported goods. This move aims to prevent tax evasion and ensure accurate reporting of foreign exchange transactions.",
+   "numbers": [
+    "New circular issued"
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "term": "Imperative",
+   "pos": "adjective",
+   "meaning": "Crucial or essential",
+   "bangla": "অপরিহার্য",
+   "synonyms": [
+    "Vital",
+    "Crucial"
+   ],
+   "antonyms": [
+    "Optional"
+   ],
+   "example": "It is imperative that the central bank ensures transparency in foreign exchange auctions.",
+   "from": "BSEC rolls out reforms; tangible results yet to show"
+  },
+  {
+   "term": "Dwindling",
+   "pos": "adjective",
+   "meaning": "Gradually diminishing in size or amount",
+   "bangla": "হ্রাসমান",
+   "synonyms": [
+    "Shrinking",
+    "Declining"
+   ],
+   "antonyms": [
+    "Growing"
+   ],
+   "example": "The country is seeking new gas exploration to address dwindling local reserves.",
+   "from": "US multinational Chevron's partnership with BAPEX likely"
+  },
+  {
+   "term": "Discrepancy",
+   "pos": "noun",
+   "meaning": "A lack of compatibility or similarity between two facts",
+   "bangla": "অসামঞ্জস্য",
+   "synonyms": [
+    "Inconsistency",
+    "Divergence"
+   ],
+   "antonyms": [
+    "Consistency"
+   ],
+   "example": "There was a clear discrepancy between the reported fuel consumption and the actual distance covered by the buses.",
+   "from": "BRTC must stop wasting public money"
+  },
+  {
+   "term": "Subdued",
+   "pos": "adjective",
+   "meaning": "Quiet and rather reflective or depressed; lacking intensity",
+   "bangla": "মন্থর / নিস্তেজ",
+   "synonyms": [
+    "Muted",
+    "Restrained"
+   ],
+   "antonyms": [
+    "Vibrant"
+   ],
+   "example": "Domestic economic momentum remained subdued despite improvements in the external sector.",
+   "from": "Economy shows external stability amid sluggish domestic momentum: MCCI"
+  },
+  {
+   "term": "Embezzlement",
+   "pos": "noun",
+   "meaning": "Theft or misappropriation of funds placed in one's trust",
+   "bangla": "তহবিল তছরুপ",
+   "synonyms": [
+    "Misappropriation",
+    "Theft"
+   ],
+   "antonyms": [],
+   "example": "Many investor complaints remain unresolved due to the embezzlement of client funds by brokerage firms.",
+   "from": "More than half of investor complaints left hanging"
+  },
+  {
+   "term": "Proactive",
+   "pos": "adjective",
+   "meaning": "Creating or controlling a situation rather than just responding to it",
+   "bangla": "উদ্যোগী",
+   "synonyms": [
+    "Enterprising",
+    "Initiative-taking"
+   ],
+   "antonyms": [
+    "Reactive"
+   ],
+   "example": "Embassies should be proactive in monitoring the legal cases of migrant workers abroad.",
+   "from": "Bangladesh must learn from others to protect its migrant workers' interests abroad"
+  },
+  {
+   "term": "Conducive",
+   "pos": "adjective",
+   "meaning": "Making a certain situation or outcome likely or possible",
+   "bangla": "সহায়ক",
+   "synonyms": [
+    "Favorable",
+    "Beneficial"
+   ],
+   "antonyms": [
+    "Unfavorable"
+   ],
+   "example": "The regulator aims to create an environment conducive to long-term investment.",
+   "from": "BSEC rolls out reforms; tangible results yet to show"
+  },
+  {
+   "term": "Stipulated",
+   "pos": "verb",
+   "meaning": "Demanded or specified as part of an agreement",
+   "bangla": "সুনির্দিষ্ট করা",
+   "synonyms": [
+    "Specified",
+    "Prescribed"
+   ],
+   "antonyms": [],
+   "example": "The bank must follow the stipulated procedures for foreign currency transactions.",
+   "from": "Banks directed not to include service charges in import costs"
+  },
+  {
+   "term": "Appreciation",
+   "pos": "noun",
+   "meaning": "An increase in the value of an asset or currency",
+   "bangla": "মূল্যবৃদ্ধি",
+   "synonyms": [
+    "Gain",
+    "Rise"
+   ],
+   "antonyms": [
+    "Depreciation"
+   ],
+   "example": "The Taka showed a slight appreciation against the US dollar in the first quarter.",
+   "from": "Economy shows external stability amid sluggish domestic momentum: MCCI"
+  },
+  {
+   "term": "Viable",
+   "pos": "adjective",
+   "meaning": "Capable of working successfully; feasible",
+   "bangla": "কার্যকর / টেকসই",
+   "synonyms": [
+    "Feasible",
+    "Workable"
+   ],
+   "antonyms": [
+    "Unfeasible"
+   ],
+   "example": "Foreign loans should only be taken for economically viable projects.",
+   "from": "Per capita bank credit at Tk1.04 lakh nationally: BB governor"
+  }
+ ],
+ "idioms": [
+  {
+   "phrase": "Leave hanging",
+   "meaning": "To leave something unresolved or unfinished",
+   "bangla": "ঝুলিয়ে রাখা",
+   "example": "The authorities left the investor complaints hanging for months without a resolution."
+  },
+  {
+   "phrase": "Gain ground",
+   "meaning": "To make progress or become more popular",
+   "bangla": "অগ্রগতি লাভ করা",
+   "example": "Conventional banks have started to gain ground in the remittance market as Islamic banks face challenges."
+  },
+  {
+   "phrase": "At the cost of",
+   "meaning": "Resulting in the loss of something",
+   "bangla": "মূল্য দিয়ে / বিনিময়ে",
+   "example": "The company increased its short-term profits at the cost of long-term sustainability."
+  }
+ ],
+ "oneWord": [
+  {
+   "clue": "A person who is authorized to conduct legal or financial business on behalf of another",
+   "word": "Proxy"
+  },
+  {
+   "clue": "The action of making amends for a wrong or injury",
+   "word": "Redress"
+  },
+  {
+   "clue": "An official investigation into the reasons for a death",
+   "word": "Inquest"
+  }
+ ],
+ "vocabQuiz": [
+  {
+   "q": "Which word is a synonym for 'Imperative'?",
+   "options": [
+    "Optional",
+    "Crucial",
+    "Trivial",
+    "Negligible"
+   ],
+   "answer": 1,
+   "explain": "Imperative means absolutely necessary or crucial."
+  },
+  {
+   "q": "What does the idiom 'Leave hanging' mean?",
+   "options": [
+    "To finish quickly",
+    "To resolve immediately",
+    "To leave unresolved",
+    "To ignore completely"
+   ],
+   "answer": 2,
+   "explain": "To leave hanging means to leave a matter in an unfinished or unresolved state."
+  },
+  {
+   "q": "Choose the correct antonym for 'Subdued'.",
+   "options": [
+    "Muted",
+    "Quiet",
+    "Vibrant",
+    "Restrained"
+   ],
+   "answer": 2,
+   "explain": "Subdued implies low intensity, while vibrant implies high intensity."
+  },
+  {
+   "q": "Which term best describes 'Theft of funds placed in trust'?",
+   "options": [
+    "Embezzlement",
+    "Investment",
+    "Remittance",
+    "Audit"
+   ],
+   "answer": 0,
+   "explain": "Embezzlement is the misappropriation of funds."
+  },
+  {
+   "q": "Review: What is the meaning of 'Liquidity'?",
+   "options": [
+    "High debt",
+    "Availability of cash",
+    "Market crash",
+    "Fixed assets"
+   ],
+   "answer": 1,
+   "explain": "Liquidity refers to how easily assets can be converted into cash."
+  },
+  {
+   "q": "Review: What does 'Precarious' mean?",
+   "options": [
+    "Secure",
+    "Stable",
+    "Unstable or dangerous",
+    "Planned"
+   ],
+   "answer": 2,
+   "explain": "Precarious describes a situation that is not securely held or is likely to collapse."
+  }
+ ],
+ "focus": {
+  "topic": "The necessity of diversifying Bangladesh's banking loan portfolio",
+  "ideas": [
+   "Current over-concentration in corporate lending limits economic inclusivity.",
+   "Banks are failing to act as credit intermediaries, preferring safe treasury investments.",
+   "SME and retail loans are essential for grassroots job creation and purchasing power.",
+   "Central bank pressure for time-bound action plans is a necessary regulatory intervention.",
+   "Lack of skilled manpower and perceived risks currently hinder banks from expanding SME financing."
+  ],
+  "openings": [
+   "The heavy concentration of bank credit in the corporate sector has long stifled the growth of small and medium enterprises in Bangladesh.",
+   "For a bank-driven economy to thrive, it is imperative that financial institutions shift their focus from risk-averse corporate lending to more inclusive retail and SME financing."
+  ]
+ },
+ "translations": [
+  {
+   "bn": "বাংলাদেশ ব্যাংক বৈদেশিক মুদ্রার বাজার স্থিতিশীল রাখতে বাণিজ্যিক ব্যাংকগুলোর কাছে ডলার বিক্রি অব্যাহত রেখেছে।",
+   "en": "Bangladesh Bank continues to sell dollars to commercial banks to keep the foreign exchange market stable."
+  },
+  {
+   "bn": "ব্যাংকিং খাতে খেলাপি ঋণের উচ্চ হার আর্থিক স্থিতিশীলতার জন্য একটি বড় হুমকি।",
+   "en": "The high rate of non-performing loans in the banking sector is a major threat to financial stability."
+  },
+  {
+   "bn": "সরকারকে অবশ্যই কারাগারের ভিড় কমাতে এবং বন্দিদের মানবিক অধিকার নিশ্চিত করতে দ্রুত পদক্ষেপ নিতে হবে।",
+   "en": "The government must take immediate steps to reduce prison overcrowding and ensure the human rights of inmates."
+  }
+ ],
+ "facts": [
+  "Bangladesh's headline inflation eased to 8.31% in the first quarter of FY27.",
+  "The central bank sold $1.30 billion from reserves in the current fiscal year to stabilize the forex market.",
+  "Five banks hold over 50% of the total non-performing loans in the banking sector.",
+  "The per capita bank credit in Bangladesh is approximately Tk1.04 lakh.",
+  "Private sector credit growth in September 2026 was recorded at 4.09%."
+ ],
+ "date": "2026-12-18",
+ "model": "gemini-3.1-flash-lite",
+ "notes": [],
+ "review": [
+  {
+   "term": "Entrenched",
+   "meaning": "firmly established and difficult to change",
+   "bangla": "সুপ্রতিষ্ঠিত",
+   "example": "The economic slowdown has become entrenched, making recovery difficult.",
+   "date": "2026-12-17",
+   "gap": 1
+  },
+  {
+   "term": "Discretion",
+   "meaning": "the freedom to decide what should be done in a particular situation",
+   "bangla": "বিবেচনাধীন ক্ষমতা",
+   "example": "The central bank granted banks more discretion over large loan approvals.",
+   "date": "2026-12-17",
+   "gap": 1
+  },
+  {
+   "term": "Precarious",
+   "meaning": "not securely held or in position; dangerously likely to fall or collapse",
+   "bangla": "ঝুঁকিপূর্ণ",
+   "example": "Bangladesh's water security is in a precarious state without a new treaty.",
+   "date": "2026-12-17",
+   "gap": 1
+  },
+  {
+   "term": "Inundated",
+   "meaning": "Overwhelmed with a large amount of something",
+   "bangla": "প্লাবিত বা উপচে পড়া",
+   "example": "The emergency hotline was inundated with non-urgent phone calls.",
+   "date": "2026-12-15",
+   "gap": 3
+  },
+  {
+   "term": "Remediation",
+   "meaning": "The action of correcting or remedying a fault or safety issue",
+   "bangla": "প্রতিকার বা ত্রুটি সংশোধন",
+   "example": "Garment factories must complete safety remediation within established timelines.",
+   "date": "2026-12-15",
+   "gap": 3
+  },
+  {
+   "term": "Syndicated",
+   "meaning": "Financed by a group of financial institutions combined together",
+   "bangla": "কনসোর্টিয়াম বা যৌথ অর্থায়নকৃত",
+   "example": "The state-owned bank joined a syndicated loan project to build new infrastructure.",
+   "date": "2026-12-15",
+   "gap": 3
+  },
+  {
+   "term": "Bailout",
+   "meaning": "Financial assistance to a failing business to prevent collapse",
+   "bangla": "আর্থিক উদ্ধার",
+   "example": "The government announced a bailout for the struggling financial institutions.",
+   "date": "2026-12-11",
+   "gap": 7
+  },
+  {
+   "term": "Liquidity",
+   "meaning": "The availability of liquid assets (cash) to a market or company",
+   "bangla": "তারল্য",
+   "example": "The central bank injected cash to improve market liquidity.",
+   "date": "2026-12-11",
+   "gap": 7
+  },
+  {
+   "term": "Volatility",
+   "meaning": "Frequent and unpredictable changes in price or value",
+   "bangla": "অস্থিরতা",
+   "example": "The foreign exchange market is experiencing high volatility.",
+   "date": "2026-12-11",
+   "gap": 7
+  }
+ ]
+}
