@@ -1,0 +1,439 @@
+{
+ "headline": "Bangladesh Bank intensifies regulatory oversight as the banking sector faces governance challenges and regional credit disparities.",
+ "keyFigures": [
+  {
+   "value": "Tk 1.04 lakh",
+   "label": "National per capita bank credit"
+  },
+  {
+   "value": "Tk 7.35 lakh",
+   "label": "Per capita bank credit in Dhaka"
+  },
+  {
+   "value": "$795.19 million",
+   "label": "ADB loan agreements signed"
+  },
+  {
+   "value": "Tk 62 crore",
+   "label": "Joypurhat Sugar Mills loss"
+  },
+  {
+   "value": "30.68%",
+   "label": "Remittance decline in Islamic banks"
+  }
+ ],
+ "editorials": [
+  {
+   "title": "BRTC must stop wasting public money",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/brtc-must-stop-wasting-public-money-4362671",
+   "source": "The Daily Star",
+   "summary": "The Bangladesh Road Transport Corporation is suffering from severe financial mismanagement and corruption. Reports indicate that buses were sold without proper deposit records, and operating costs remain inflated due to poor leasing arrangements. The government must conduct an independent investigation and enforce accountability to stop the drain on public funds.",
+   "examUse": "Focus writing on public sector corruption and institutional reform."
+  },
+  {
+   "title": "Build on the success of Tottho Apa",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/build-the-success-tottho-apa-4364046",
+   "source": "The Daily Star",
+   "summary": "The Tottho Apa programme has successfully empowered disadvantaged women by providing access to essential services and training. While the government plans a major expansion, it must address operational inefficiencies and ensure financial accountability. Proper planning is necessary to ensure the programme reaches remote and underserved communities effectively.",
+   "examUse": "Essay topic on women's empowerment and government development projects."
+  }
+ ],
+ "news": [
+  {
+   "title": "BB dissolves Padma Bank’s board, appoints administrator",
+   "url": "https://www.tbsnews.net/economy/banking/cenbank-dissolves-padma-bank-board-appoints-administrator-1636846",
+   "source": "The Business Standard",
+   "summary": "Bangladesh Bank has dissolved the board of Padma Bank and appointed an administrator to restore governance and protect depositors. The move follows the bank's declaration as nonviable under the Bank Resolution Act 2026.",
+   "numbers": [
+    "1 administrator appointed"
+   ]
+  },
+  {
+   "title": "Dollar spot market goes dry as banks begin greenback swap",
+   "url": "https://thefinancialexpress.com.bd/trade/dollar-spot-market-goes-dry-as-banks-begin-greenback-swap",
+   "source": "The Financial Express",
+   "summary": "Commercial banks are increasingly using currency swaps instead of spot market trading to avoid regulatory restrictions on exchange rates. This shift reflects banks' attempts to manage foreign currency obligations while avoiding losses from fixed-rate selling.",
+   "numbers": [
+    "$885 million swap volume in Dec"
+   ]
+  },
+  {
+   "title": "ADB, Bangladesh sign $795m loan deal",
+   "url": "https://www.tbsnews.net/economy/adb-bangladesh-sign-795m-loans-improve-education-agriculture-water-and-rail-services-1635836",
+   "source": "The Business Standard",
+   "summary": "The government signed four loan agreements with the ADB to boost education, agriculture, water sanitation, and railway infrastructure. The funding aims to create a more competitive and inclusive economy.",
+   "numbers": [
+    "$795.19 million total loan"
+   ]
+  },
+  {
+   "title": "People fret as regulatory inaction favours profiteering drugmakers",
+   "url": "",
+   "source": "The Financial Express",
+   "summary": "Public outrage has erupted following sharp price hikes for 1,200 medicines by 57 pharmaceutical companies. Critics argue that the lack of effective regulatory oversight has allowed for syndicated price increases.",
+   "numbers": [
+    "1,200 medicines affected"
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "term": "Nonviable",
+   "pos": "adjective",
+   "meaning": "Not capable of working successfully or surviving",
+   "bangla": "অকার্যকর",
+   "synonyms": [
+    "Infeasible",
+    "Impractical"
+   ],
+   "antonyms": [
+    "Viable"
+   ],
+   "example": "The central bank declared the struggling lender nonviable due to persistent financial irregularities.",
+   "from": "BB dissolves Padma Bank’s board, appoints administrator"
+  },
+  {
+   "term": "Disparity",
+   "pos": "noun",
+   "meaning": "A great difference or inequality",
+   "bangla": "বৈষম্য",
+   "synonyms": [
+    "Imbalance",
+    "Inequality"
+   ],
+   "antonyms": [
+    "Parity"
+   ],
+   "example": "There is a significant regional disparity in how bank credit is distributed across the country.",
+   "from": "Dhaka gets 52 times more bank credit per capita than Rajshahi"
+  },
+  {
+   "term": "Syndicated",
+   "pos": "adjective",
+   "meaning": "Organized as a group to control a market or activity",
+   "bangla": "সিন্ডিকেটভুক্ত",
+   "synonyms": [
+    "Coordinated",
+    "Collusive"
+   ],
+   "antonyms": [],
+   "example": "Consumers alleged that the sudden medicine price hikes were a syndicated move by manufacturers.",
+   "from": "People fret as regulatory inaction favours profiteering drugmakers"
+  },
+  {
+   "term": "Oversight",
+   "pos": "noun",
+   "meaning": "The action of overseeing or supervising something",
+   "bangla": "তদারকি",
+   "synonyms": [
+    "Supervision",
+    "Surveillance"
+   ],
+   "antonyms": [],
+   "example": "The parliamentary committee criticized the lack of financial oversight at the state-owned transport corporation.",
+   "from": "BRTC must stop wasting public money"
+  },
+  {
+   "term": "Inception",
+   "pos": "noun",
+   "meaning": "The establishment or starting point of an institution",
+   "bangla": "সূচনা",
+   "synonyms": [
+    "Beginning",
+    "Foundation"
+   ],
+   "antonyms": [
+    "Conclusion"
+   ],
+   "example": "The bank has faced financial distress since its inception in 2013.",
+   "from": "BB dissolves Padma Bank’s board, appoints administrator"
+  },
+  {
+   "term": "Prohibit",
+   "pos": "verb",
+   "meaning": "To formally forbid something by law or rule",
+   "bangla": "নিষিদ্ধ করা",
+   "synonyms": [
+    "Ban",
+    "Interdict"
+   ],
+   "antonyms": [
+    "Permit"
+   ],
+   "example": "The regulator did prohibit banks from selling dollars to importers handled by other institutions.",
+   "from": "Dollar spot market goes dry as banks begin greenback swap"
+  },
+  {
+   "term": "Abundance",
+   "pos": "noun",
+   "meaning": "A very large quantity of something",
+   "bangla": "প্রাচুর্য",
+   "synonyms": [
+    "Plenty",
+    "Profusion"
+   ],
+   "antonyms": [
+    "Scarcity"
+   ],
+   "example": "Despite the seasonal abundance of winter vegetables, prices remain stubbornly high for households.",
+   "from": "Winter abundance brings little relief as high vegetable prices squeeze Dhaka households"
+  },
+  {
+   "term": "Depreciation",
+   "pos": "noun",
+   "meaning": "A reduction in the value of an asset or currency",
+   "bangla": "অবমূল্যায়ন",
+   "synonyms": [
+    "Devaluation",
+    "Decline"
+   ],
+   "antonyms": [
+    "Appreciation"
+   ],
+   "example": "The taka's depreciation against the dollar has increased the burden of foreign debt.",
+   "from": "Per capita bank credit at Tk1.04 lakh nationally: BB governor"
+  },
+  {
+   "term": "Concise",
+   "pos": "adjective",
+   "meaning": "Giving a lot of information clearly and in a few words",
+   "bangla": "সংক্ষিপ্ত",
+   "synonyms": [
+    "Brief",
+    "Succinct"
+   ],
+   "antonyms": [
+    "Verbose"
+   ],
+   "example": "The central bank requested a concise action plan from banks regarding their loan portfolios.",
+   "from": "Cenbank pushes banks to expand SME and retail loans"
+  },
+  {
+   "term": "Incur",
+   "pos": "verb",
+   "meaning": "To become subject to something unwelcome as a result of one's own actions",
+   "bangla": "ঘটা বা বহন করা",
+   "synonyms": [
+    "Sustain",
+    "Experience"
+   ],
+   "antonyms": [],
+   "example": "Banks may incur substantial losses if they engage in outright trading of dollars on the spot market.",
+   "from": "Dollar spot market goes dry as banks begin greenback swap"
+  }
+ ],
+ "idioms": [
+  {
+   "phrase": "Speak truth to power",
+   "meaning": "To criticize those in authority",
+   "bangla": "ক্ষমতাবানদের সামনে সত্য বলা",
+   "example": "The newspaper has always aimed to speak truth to power, despite facing intimidation."
+  },
+  {
+   "phrase": "Gain ground",
+   "meaning": "To make progress or become more popular",
+   "bangla": "অগ্রগতি লাভ করা",
+   "example": "Conventional banks continue to gain ground in the remittance market as Islamic banks lose share."
+  },
+  {
+   "phrase": "Leave hanging",
+   "meaning": "To leave something unresolved or pending",
+   "bangla": "অমীমাংসিত রাখা",
+   "example": "More than half of the investor complaints were left hanging by the regulator."
+  }
+ ],
+ "oneWord": [
+  {
+   "clue": "A person who lends money at very high interest",
+   "word": "Usurer"
+  },
+  {
+   "clue": "The action of selling off a company's assets to pay debts",
+   "word": "Liquidation"
+  },
+  {
+   "clue": "A person who holds a position of authority in a bank",
+   "word": "Administrator"
+  }
+ ],
+ "vocabQuiz": [
+  {
+   "q": "What is the synonym of 'Nonviable'?",
+   "options": [
+    "Feasible",
+    "Impractical",
+    "Successful",
+    "Stable"
+   ],
+   "answer": 1,
+   "explain": "Nonviable means not capable of surviving or working successfully."
+  },
+  {
+   "q": "Which word is the antonym of 'Abundance'?",
+   "options": [
+    "Plenty",
+    "Profusion",
+    "Scarcity",
+    "Wealth"
+   ],
+   "answer": 2,
+   "explain": "Scarcity is the opposite of a large quantity or abundance."
+  },
+  {
+   "q": "Complete the sentence: The bank's financial position was so weak that the central bank had to ____ its board.",
+   "options": [
+    "Dissolve",
+    "Expand",
+    "Appreciate",
+    "Incur"
+   ],
+   "answer": 0,
+   "explain": "Dissolve is the correct term for ending an official board."
+  },
+  {
+   "q": "What does the idiom 'Speak truth to power' mean?",
+   "options": [
+    "To shout at people",
+    "To criticize authority",
+    "To remain silent",
+    "To lie to leaders"
+   ],
+   "answer": 1,
+   "explain": "It refers to speaking honestly to those in power."
+  },
+  {
+   "q": "What is the meaning of 'Dwindling' (Review Word)?",
+   "options": [
+    "Increasing",
+    "Diminishing",
+    "Stable",
+    "Expanding"
+   ],
+   "answer": 1,
+   "explain": "Dwindling means gradually becoming smaller or less."
+  },
+  {
+   "q": "What does 'Liquidation' (Review Word) mean?",
+   "options": [
+    "Closing a business",
+    "Expanding a loan",
+    "Hiring staff",
+    "Increasing profit"
+   ],
+   "answer": 0,
+   "explain": "Liquidation is the process of closing a business to pay debts."
+  }
+ ],
+ "focus": {
+  "topic": "The importance of financial governance in the banking sector",
+  "ideas": [
+   "The role of the Bank Resolution Act in managing failing institutions.",
+   "Why corporate credit concentration limits economic inclusivity.",
+   "The impact of regulatory inaction on market discipline.",
+   "Transparency as a tool to curb informal financial channels like hundi.",
+   "The necessity of SME and retail loan expansion for balanced growth."
+  ],
+  "openings": [
+   "Effective financial governance is the cornerstone of a stable and inclusive banking sector in Bangladesh.",
+   "Recent regulatory interventions in the banking industry highlight the urgent need for structural reforms to protect depositors and ensure long-term stability."
+  ]
+ },
+ "translations": [
+  {
+   "bn": "ব্যাংকিং খাতে সুশাসন নিশ্চিত করতে বাংলাদেশ ব্যাংক পদ্মা ব্যাংকের পরিচালনা পর্ষদ ভেঙে দিয়েছে।",
+   "en": "Bangladesh Bank has dissolved the board of directors of Padma Bank to ensure good governance in the banking sector."
+  },
+  {
+   "bn": "রাজশাহী ও ঢাকার মধ্যে ব্যাংক ঋণের বিশাল বৈষম্য আঞ্চলিক উন্নয়নের পথে একটি বড় বাধা।",
+   "en": "The massive disparity in bank credit between Rajshahi and Dhaka is a major obstacle to regional development."
+  },
+  {
+   "bn": "সরকার এবং এডিবি শিক্ষা ও কৃষি খাতের উন্নয়নে প্রায় ৭৯৫ মিলিয়ন ডলারের ঋণ চুক্তি স্বাক্ষর করেছে।",
+   "en": "The government and the ADB have signed loan agreements worth approximately $795 million to improve the education and agriculture sectors."
+  }
+ ],
+ "facts": [
+  "Bangladesh Bank has appointed an administrator to manage Padma Bank under the Bank Resolution Act 2026.",
+  "Per capita bank credit in Dhaka is 52 times higher than in Rajshahi.",
+  "The ADB signed $795.19 million in loans for education, agriculture, water, and rail projects.",
+  "Islamic banks saw a 30.68% year-on-year decline in remittance inflows in September 2026.",
+  "The national average per capita bank credit stands at approximately Tk 1.04 lakh."
+ ],
+ "date": "2026-12-19",
+ "model": "gemini-3.1-flash-lite",
+ "notes": [],
+ "review": [
+  {
+   "term": "Imperative",
+   "meaning": "Crucial or essential",
+   "bangla": "অপরিহার্য",
+   "example": "It is imperative that the central bank ensures transparency in foreign exchange auctions.",
+   "date": "2026-12-18",
+   "gap": 1
+  },
+  {
+   "term": "Dwindling",
+   "meaning": "Gradually diminishing in size or amount",
+   "bangla": "হ্রাসমান",
+   "example": "The country is seeking new gas exploration to address dwindling local reserves.",
+   "date": "2026-12-18",
+   "gap": 1
+  },
+  {
+   "term": "Discrepancy",
+   "meaning": "A lack of compatibility or similarity between two facts",
+   "bangla": "অসামঞ্জস্য",
+   "example": "There was a clear discrepancy between the reported fuel consumption and the actual distance covered by the buses.",
+   "date": "2026-12-18",
+   "gap": 1
+  },
+  {
+   "term": "Revisionism",
+   "meaning": "The act of reinterpreting or changing historical facts to suit a new narrative.",
+   "bangla": "ইতিহাস বিকৃতি",
+   "example": "We must guard against historical revisionism to preserve the truth of our independence.",
+   "date": "2026-12-16",
+   "gap": 3
+  },
+  {
+   "term": "Concessional",
+   "meaning": "Offered at a lower price or with special benefits.",
+   "bangla": "ছাড়কৃত বা বিশেষ সুবিধা",
+   "example": "The government granted a concessional duty rate to support local manufacturers.",
+   "date": "2026-12-16",
+   "gap": 3
+  },
+  {
+   "term": "Volatility",
+   "meaning": "The tendency of prices or markets to change rapidly and unpredictably.",
+   "bangla": "অস্থিরতা",
+   "example": "The central bank intervened to reduce the volatility of the dollar exchange rate.",
+   "date": "2026-12-16",
+   "gap": 3
+  },
+  {
+   "term": "Liquidation",
+   "meaning": "The process of closing a business and selling its assets to pay off debts.",
+   "bangla": "বিলোপসাধন",
+   "example": "The High Court initiated liquidation proceedings for the insolvent non-bank financial institution.",
+   "date": "2026-12-12",
+   "gap": 7
+  },
+  {
+   "term": "Restructuring",
+   "meaning": "Reorganising the operational or financial structure of an institution.",
+   "bangla": "পুনর্গঠন",
+   "example": "The government created a special fund for financial sector restructuring.",
+   "date": "2026-12-12",
+   "gap": 7
+  },
+  {
+   "term": "Liquidity",
+   "meaning": "The availability of cash or liquid assets within a financial market.",
+   "bangla": "তারল্য",
+   "example": "Central bank dollar injections provided immediate liquidity to commercial lenders.",
+   "date": "2026-12-12",
+   "gap": 7
+  }
+ ]
+}
