@@ -1,0 +1,445 @@
+{
+ "headline": "Bangladesh's economic landscape faces challenges from regional credit imbalances, persistent foreign exchange pressure, and a cooling inflation rate.",
+ "keyFigures": [
+  {
+   "value": "7.97%",
+   "label": "Inflation, November"
+  },
+  {
+   "value": "Tk 124.75",
+   "label": "Exchange rate per dollar"
+  },
+  {
+   "value": "6.9%",
+   "label": "Remittance growth (FY27 YTD)"
+  },
+  {
+   "value": "Tk 1.04 lakh",
+   "label": "National per capita bank credit"
+  },
+  {
+   "value": "29.78%",
+   "label": "Bangladesh's share of EU denim market"
+  }
+ ],
+ "editorials": [
+  {
+   "title": "Cutting Sundarbans' protection is unwise",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/cutting-sundarbans-protection-unwise-4362516",
+   "source": "The Daily Star",
+   "summary": "The government's decision to remove sanctuary status from 21,300 hectares of the Sundarbans lacks scientific justification. While officials claim this will boost tourism and livelihoods, it risks irreversible ecological damage to a critical mangrove ecosystem. Conservation and sustainable development should be complementary, not mutually exclusive goals.",
+   "examUse": "Focus writing on environmental sustainability or government policy critique."
+  },
+  {
+   "title": "What do foreign investors need most from Bangladesh?",
+   "url": "https://www.thedailystar.net/opinion/views/news/what-do-foreign-investors-need-most-bangladesh-4364936",
+   "source": "The Daily Star",
+   "summary": "Foreign investors prioritize regulatory certainty and the ability to repatriate capital over mere tax concessions. Bureaucratic delays remain a primary hurdle, as evidenced by the gap between project registration and actual production. Bangladesh must improve institutional accountability to effectively attract and retain foreign direct investment.",
+   "examUse": "Essay on FDI, ease of doing business, or economic development."
+  }
+ ],
+ "news": [
+  {
+   "title": "Banks turn to dollar swaps instead of direct purchases",
+   "url": "https://thefinancialexpress.com.bd/trade/banks-turn-to-dollar-swaps-instead-of-direct-purchases",
+   "source": "The Financial Express",
+   "summary": "Commercial banks are increasingly using dollar swaps to manage foreign currency needs while avoiding higher spot market rates. This shift allows banks to maintain central bank-mandated exchange rate limits while navigating liquidity pressures.",
+   "numbers": [
+    "$123.5 million in swap transactions"
+   ]
+  },
+  {
+   "title": "Per capita bank credit at Tk1.04 lakh nationally: BB governor",
+   "url": "https://www.tbsnews.net/economy/capita-bank-credit-tk104-lakh-nationally-bb-governor-1635976",
+   "source": "The Business Standard",
+   "summary": "Bangladesh Bank Governor highlighted severe regional disparities in credit distribution, with Dhaka receiving significantly higher financing than other districts. He urged banks to move away from corporate-heavy lending to support inclusive growth.",
+   "numbers": [
+    "Tk 7.35 lakh per capita in Dhaka"
+   ]
+  },
+  {
+   "title": "Inflation eases, but rising health costs deepen household burden",
+   "url": "https://www.tbsnews.net/economy/inflation-eases-rising-health-costs-deepen-household-burden-1636976",
+   "source": "The Business Standard",
+   "summary": "Headline inflation dropped to a 52-month low in November, yet households remain under pressure due to rising healthcare expenses. The high cost of managing chronic diseases continues to erode purchasing power.",
+   "numbers": [
+    "4.38% health inflation in October"
+   ]
+  },
+  {
+   "title": "Cenbank pushes banks to expand SME and retail loans",
+   "url": "https://www.tbsnews.net/economy/banking/cenbank-pushes-banks-expand-sme-and-retail-loans-asks-time-bound-action-plan-1636386",
+   "source": "The Business Standard",
+   "summary": "Bangladesh Bank has ordered commercial banks to submit time-bound action plans to increase SME and retail lending. The regulator aims to reduce the banking sector's over-reliance on corporate loans and treasury bonds.",
+   "numbers": [
+    "4.09% private sector credit growth"
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "term": "Impunity",
+   "pos": "noun",
+   "meaning": "exemption from punishment or negative consequences",
+   "bangla": "শাস্তি থেকে মুক্তি",
+   "synonyms": [
+    "exemption",
+    "immunity"
+   ],
+   "antonyms": [
+    "liability"
+   ],
+   "example": "Cultural events are being attacked with impunity by local groups.",
+   "from": "Stop assaults on our cultural heritage"
+  },
+  {
+   "term": "Inception",
+   "pos": "noun",
+   "meaning": "the starting point or beginning of an institution or activity",
+   "bangla": "শুরু বা প্রারম্ভ",
+   "synonyms": [
+    "origin",
+    "commencement"
+   ],
+   "antonyms": [
+    "conclusion"
+   ],
+   "example": "Since its inception, the newspaper has advocated for democratic values.",
+   "from": "A hate crime against independent journalism and democracy"
+  },
+  {
+   "term": "Prohibit",
+   "pos": "verb",
+   "meaning": "to formally forbid something by law or rule",
+   "bangla": "নিষিদ্ধ করা",
+   "synonyms": [
+    "ban",
+    "veto"
+   ],
+   "antonyms": [
+    "allow"
+   ],
+   "example": "Police prohibited the music event citing noise complaints.",
+   "from": "Stop assaults on our cultural heritage"
+  },
+  {
+   "term": "Complementary",
+   "pos": "adjective",
+   "meaning": "combining in such a way as to enhance the qualities of each other",
+   "bangla": "পরিপূরক",
+   "synonyms": [
+    "compatible",
+    "mutually beneficial"
+   ],
+   "antonyms": [
+    "conflicting"
+   ],
+   "example": "Conservation and livelihood protection should be complementary.",
+   "from": "Cutting Sundarbans' protection is unwise"
+  },
+  {
+   "term": "Disparity",
+   "pos": "noun",
+   "meaning": "a great difference or inequality",
+   "bangla": "বৈষম্য",
+   "synonyms": [
+    "imbalance",
+    "inequality"
+   ],
+   "antonyms": [
+    "parity"
+   ],
+   "example": "There is a sharp regional disparity in bank credit access.",
+   "from": "Dhaka gets 52 times more bank credit per capita than Rajshahi"
+  },
+  {
+   "term": "Resilience",
+   "pos": "noun",
+   "meaning": "the capacity to recover quickly from difficulties",
+   "bangla": "সহনশীলতা",
+   "synonyms": [
+    "durability",
+    "toughness"
+   ],
+   "antonyms": [
+    "fragility"
+   ],
+   "example": "Denim exports showed greater resilience than other apparel sectors.",
+   "from": "Bangladeshi suppliers retain almost 30pc of EU denim market"
+  },
+  {
+   "term": "Stipulated",
+   "pos": "verb",
+   "meaning": "demanded or specified as part of an agreement",
+   "bangla": "শর্ত হিসেবে উল্লেখ করা",
+   "synonyms": [
+    "specified",
+    "required"
+   ],
+   "antonyms": [
+    "implied"
+   ],
+   "example": "The rules stipulated that money changers must follow the reference rate.",
+   "from": "Bangladesh Bank tells money changers to follow dollar pricing cap"
+  },
+  {
+   "term": "Incur",
+   "pos": "verb",
+   "meaning": "to become subject to something unwelcome as a result of one's own actions",
+   "bangla": "ঘটিয়ে ফেলা বা দায়গ্রস্ত হওয়া",
+   "synonyms": [
+    "sustain",
+    "acquire"
+   ],
+   "antonyms": [
+    "avoid"
+   ],
+   "example": "Banks must incur additional interest costs when using swap transactions.",
+   "from": "Banks turn to dollar swaps instead of direct purchases"
+  },
+  {
+   "term": "Indiscriminate",
+   "pos": "adjective",
+   "meaning": "done at random or without careful judgment",
+   "bangla": "নির্বিচার",
+   "synonyms": [
+    "random",
+    "thoughtless"
+   ],
+   "antonyms": [
+    "selective"
+   ],
+   "example": "The government is concerned about the indiscriminate extraction of forest resources.",
+   "from": "Cutting Sundarbans' protection is unwise"
+  },
+  {
+   "term": "Buoyant",
+   "pos": "adjective",
+   "meaning": "cheerful and optimistic; or able to stay afloat",
+   "bangla": "উৎফুল্ল বা চাঙ্গা",
+   "synonyms": [
+    "optimistic",
+    "lively"
+   ],
+   "antonyms": [
+    "depressed"
+   ],
+   "example": "Investor participation in the stock market remained buoyant this week.",
+   "from": "Textile, insurance stocks lead six-week rally"
+  }
+ ],
+ "idioms": [
+  {
+   "phrase": "Speak truth to power",
+   "meaning": "to criticize those in authority",
+   "bangla": "ক্ষমতাবানদের সত্য কথা বলা",
+   "example": "The newspaper has always strived to speak truth to power despite intimidation."
+  },
+  {
+   "phrase": "At the cost of",
+   "meaning": "resulting in the loss of something",
+   "bangla": "কোন কিছুর বিনিময়ে",
+   "example": "Economic relief for tourism may come at the cost of the forest's ecological balance."
+  },
+  {
+   "phrase": "Leave hanging",
+   "meaning": "to leave something unresolved or unfinished",
+   "bangla": "অমীমাংসিত রাখা",
+   "example": "More than half of the investor complaints were left hanging by the regulator."
+  }
+ ],
+ "oneWord": [
+  {
+   "clue": "a person who is sent to represent a country or organization",
+   "word": "Envoy"
+  },
+  {
+   "clue": "the action of damaging the good reputation of someone or something",
+   "word": "Denigration"
+  },
+  {
+   "clue": "a person who is forced to leave their country to escape war or persecution",
+   "word": "Refugee"
+  }
+ ],
+ "vocabQuiz": [
+  {
+   "q": "What is the synonym of 'Impunity'?",
+   "options": [
+    "Liability",
+    "Immunity",
+    "Penalty",
+    "Constraint"
+   ],
+   "answer": 1,
+   "explain": "Impunity means exemption from punishment."
+  },
+  {
+   "q": "Choose the correct meaning of 'At the cost of'.",
+   "options": [
+    "To gain profit",
+    "To lose something in the process",
+    "To save money",
+    "To increase value"
+   ],
+   "answer": 1,
+   "explain": "It means achieving something by sacrificing something else."
+  },
+  {
+   "q": "Which word is an antonym of 'Buoyant'?",
+   "options": [
+    "Optimistic",
+    "Lively",
+    "Depressed",
+    "Cheerful"
+   ],
+   "answer": 2,
+   "explain": "Buoyant means optimistic; depressed is the opposite."
+  },
+  {
+   "q": "Fill in the blank: The new policy is _____ to the existing regulations.",
+   "options": [
+    "Complementary",
+    "Indiscriminate",
+    "Obsolete",
+    "Precarious"
+   ],
+   "answer": 0,
+   "explain": "Complementary means enhancing or completing."
+  },
+  {
+   "q": "What is the meaning of 'Disparity'?",
+   "options": [
+    "Similarity",
+    "Inequality",
+    "Agreement",
+    "Unity"
+   ],
+   "answer": 1,
+   "explain": "Disparity refers to a great difference or inequality."
+  },
+  {
+   "q": "Choose the word that means 'no longer produced or used'.",
+   "options": [
+    "Inception",
+    "Obsolete",
+    "Resilient",
+    "Stipulated"
+   ],
+   "answer": 1,
+   "explain": "Obsolete means out of date."
+  }
+ ],
+ "focus": {
+  "topic": "The Need for Regulatory Accountability in Bangladesh's Financial Sector",
+  "ideas": [
+   "The gap between business registration and operational commencement.",
+   "The necessity of transparent foreign exchange auctions.",
+   "Addressing regional credit disparities to foster inclusive growth.",
+   "The role of insurance in protecting state-owned assets from political unrest.",
+   "Strengthening investor grievance mechanisms to restore market confidence."
+  ],
+  "openings": [
+   "Economic stability in Bangladesh depends not only on growth figures but on the integrity and transparency of its regulatory institutions.",
+   "To attract sustainable foreign investment, Bangladesh must bridge the wide chasm between policy promises and institutional implementation."
+  ]
+ },
+ "translations": [
+  {
+   "bn": "ব্যাংকগুলো এখন ডলারের উচ্চমূল্য এড়াতে সরাসরি কেনার পরিবর্তে সোয়াপ পদ্ধতির দিকে ঝুঁকছে।",
+   "en": "Banks are now turning to swap methods instead of direct purchases to avoid high dollar prices."
+  },
+  {
+   "bn": "মুদ্রাস্ফীতি কিছুটা কমলেও স্বাস্থ্যসেবার ক্রমবর্ধমান খরচ সাধারণ মানুষের ওপর চাপ সৃষ্টি করছে।",
+   "en": "Although inflation has eased slightly, rising healthcare costs are creating pressure on ordinary people."
+  },
+  {
+   "bn": "রাজশাহী ও ঢাকার মধ্যে ব্যাংক ঋণের প্রাপ্তিতে বিশাল বৈষম্য বিদ্যমান।",
+   "en": "There is a massive disparity in the availability of bank credit between Rajshahi and Dhaka."
+  }
+ ],
+ "facts": [
+  "Bangladesh's headline inflation fell to 7.97% in November, the lowest in 52 months.",
+  "The Dhaka Stock Exchange benchmark index DSEX closed at 5,650 points.",
+  "Bangladesh holds a 29.78% share of the EU denim market.",
+  "The government's outstanding debt is estimated at Tk 21–22 lakh crore.",
+  "Beximco Pharma has appointed two new independent directors to its board."
+ ],
+ "date": "2026-12-20",
+ "model": "gemini-3.1-flash-lite",
+ "notes": [],
+ "review": [
+  {
+   "term": "Nonviable",
+   "meaning": "Not capable of working successfully or surviving",
+   "bangla": "অকার্যকর",
+   "example": "The central bank declared the struggling lender nonviable due to persistent financial irregularities.",
+   "date": "2026-12-19",
+   "gap": 1
+  },
+  {
+   "term": "Disparity",
+   "meaning": "A great difference or inequality",
+   "bangla": "বৈষম্য",
+   "example": "There is a significant regional disparity in how bank credit is distributed across the country.",
+   "date": "2026-12-19",
+   "gap": 1
+  },
+  {
+   "term": "Syndicated",
+   "meaning": "Organized as a group to control a market or activity",
+   "bangla": "সিন্ডিকেটভুক্ত",
+   "example": "Consumers alleged that the sudden medicine price hikes were a syndicated move by manufacturers.",
+   "date": "2026-12-19",
+   "gap": 1
+  },
+  {
+   "term": "Entrenched",
+   "meaning": "firmly established and difficult to change",
+   "bangla": "সুপ্রতিষ্ঠিত",
+   "example": "The economic slowdown has become entrenched, making recovery difficult.",
+   "date": "2026-12-17",
+   "gap": 3
+  },
+  {
+   "term": "Discretion",
+   "meaning": "the freedom to decide what should be done in a particular situation",
+   "bangla": "বিবেচনাধীন ক্ষমতা",
+   "example": "The central bank granted banks more discretion over large loan approvals.",
+   "date": "2026-12-17",
+   "gap": 3
+  },
+  {
+   "term": "Precarious",
+   "meaning": "not securely held or in position; dangerously likely to fall or collapse",
+   "bangla": "ঝুঁকিপূর্ণ",
+   "example": "Bangladesh's water security is in a precarious state without a new treaty.",
+   "date": "2026-12-17",
+   "gap": 3
+  },
+  {
+   "term": "Riparian",
+   "meaning": "Relating to or situated on the banks of a river",
+   "bangla": "নদীর তীরবর্তী বা নদীসংক্রান্ত",
+   "example": "As a low riparian country, Bangladesh relies heavily on equitable river sharing arrangements.",
+   "date": "2026-12-13",
+   "gap": 7
+  },
+  {
+   "term": "Complacency",
+   "meaning": "A feeling of uncritical satisfaction with oneself or one's achievements",
+   "bangla": "আত্মতুষ্টি বা অসচেতনতা",
+   "example": "High basic water access figures should not lead to complacency regarding water safety.",
+   "date": "2026-12-13",
+   "gap": 7
+  },
+  {
+   "term": "Obsolete",
+   "meaning": "No longer produced or used; out of date",
+   "bangla": "অপ্রচলিত বা সেকেলে",
+   "example": "Rapid automation can render traditional workforce skills obsolete very quickly.",
+   "date": "2026-12-13",
+   "gap": 7
+  }
+ ]
+}
