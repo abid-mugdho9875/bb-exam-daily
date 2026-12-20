@@ -186,7 +186,7 @@ mark.hl-r{background:rgba(239,68,68,.38)}
 </div>
 <div class="dict" id="dict" role="dialog" aria-label="Word meaning" hidden></div>
 
-<footer class="band sec"><div class="wrap">Select any text and tap green, yellow or red to mark it; tap a mark to remove it. Double-tap (or double-click) any English word to see its meaning, and save it to "My words" for review. Marks and saved words are kept only on this device. Word meanings come from the free Dictionary API (dictionaryapi.dev). A new brief is added every morning between 8 and 10 AM (Dhaka time). Every earlier day stays here: tap a date above to open it. Summaries are written by AI from The Daily Star, The Financial Express and The Business Standard; check important numbers in the original articles.</div></footer>
+<footer class="band sec"><div class="wrap">Select any text and tap green, yellow or red to mark it; tap a mark to remove it. Double-tap (or double-click) any English word to see its meaning, or press and hold a word and tap Meaning, and save it to "My words" for review. Marks and saved words are kept only on this device. Word meanings come from the free Dictionary API (dictionaryapi.dev). A new brief is added every morning between 8 and 10 AM (Dhaka time). Every earlier day stays here: tap a date above to open it. Summaries are written by AI from The Daily Star, The Financial Express and The Business Standard; check important numbers in the original articles.</div></footer>
 
 <script>
 {
@@ -357,25 +357,50 @@ const marks=(()=>{
   }
   function show(){pen.hidden=false;$('#penDef').hidden=true}
   function hide(){pen.hidden=true;picked=null}
+  // Phones clear the selection as soon as a finger lands on a button, so keep the
+  // last selected range and only hide the marker bar a moment after it goes away.
+  let hideT=0,penAt=0,penFired=0;
   document.addEventListener('selectionchange',()=>{
     const s=getSelection();
-    if(!hasSel()){if(!picked)hide();lastRange=null;return}
+    clearTimeout(hideT);
+    if(!hasSel()){
+      if(picked)return;
+      hideT=setTimeout(()=>{if(hasSel()||picked||Date.now()-penAt<1000)return;hide();lastRange=null},400);
+      return;
+    }
     const r=s.getRangeAt(0);
     if(!spans(r).length){hide();lastRange=null;return}
     lastRange=r.cloneRange();picked=null;show();
     $('#penDef').hidden=!words.single(String(s));
   });
-  // keep the selection when pressing a colour
-  pen.addEventListener('pointerdown',e=>e.preventDefault());
+  // keep the selection when pressing a colour; on touch screens act on the finger
+  // lifting, because blocking touchstart (which keeps the selection) also stops the click
+  pen.addEventListener('pointerdown',e=>{penAt=Date.now();e.preventDefault()});
   pen.addEventListener('mousedown',e=>e.preventDefault());
-  pen.querySelectorAll('button[data-c]').forEach(b=>b.onclick=()=>apply(b.dataset.c));
+  pen.addEventListener('touchstart',e=>{penAt=Date.now();if(e.target.closest('button'))e.preventDefault()},{passive:false});
+  const penAct=b=>{if(b.dataset.c)apply(b.dataset.c);else if(b.id==='penDef')meaning()};
+  pen.addEventListener('pointerup',e=>{
+    if(e.pointerType==='mouse')return;
+    const b=e.target.closest('button');if(!b||b.hidden)return;
+    penFired=Date.now();penAct(b);
+  });
+  pen.addEventListener('click',e=>{
+    const b=e.target.closest('button');if(!b)return;
+    if(Date.now()-penFired<800)return; // already handled on pointerup
+    penAct(b);
+  });
+  function meaning(){
+    const r=lastRange,w=r&&words.single(r.toString());if(!w)return;
+    const rect=r.getBoundingClientRect();
+    getSelection().removeAllRanges();lastRange=null;hide();
+    words.open(w,rect);
+  }
   document.addEventListener('click',e=>{
     const mk=e.target.closest&&e.target.closest('#main mark.hl');
     if(mk&&!hasSel()){e.stopPropagation();const k=+mk.dataset.k,s=+mk.dataset.s;picked=list.find(m=>m.k===k&&m.s===s)||null;if(picked){lastRange=null;show()}return}
     if(!e.target.closest('#pen')&&!hasSel())hide();
   },true);
   document.addEventListener('keydown',e=>{if(e.key==='Escape')hide()});
-  $('#penDef').onclick=()=>{const r=lastRange,w=r&&words.single(r.toString());if(w)words.open(w,r.getBoundingClientRect())};
   return{load(id){day=id;try{list=JSON.parse(localStorage.getItem(store())||'[]')}catch(e){list=[]}if(!Array.isArray(list))list=[];filter='all';hide();paintAll()}};
 })();
 
