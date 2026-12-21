@@ -1,0 +1,436 @@
+{
+ "headline": "Bangladesh Bank has mandated a rebalancing of bank loan portfolios to reduce regional credit disparities and curb excessive corporate lending concentration.",
+ "keyFigures": [
+  {
+   "value": "33.8%",
+   "label": "Banking sector NPL ratio, Sept 2026"
+  },
+  {
+   "value": "Tk 30,000",
+   "label": "Target minimum per-capita bank loan per district"
+  },
+  {
+   "value": "6.9%",
+   "label": "Remittance growth in FY27"
+  },
+  {
+   "value": "Tk 126.50",
+   "label": "New cap on open-market dollar selling rate"
+  },
+  {
+   "value": "302",
+   "label": "Total LEED-certified factories in Bangladesh"
+  }
+ ],
+ "editorials": [
+  {
+   "title": "Our workforce must be future-ready",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/our-workforce-must-be-future-ready-4365551",
+   "source": "The Daily Star",
+   "summary": "The World Economic Forum predicts massive job shifts by 2032 due to AI and automation, threatening millions of RMG jobs in Bangladesh. Our current education system fails to equip graduates with necessary digital and analytical skills. To avoid a crisis, the government must prioritize vocational training and an employment-led growth strategy.",
+   "examUse": "Focus writing on 'The Future of Work in Bangladesh' or 'Challenges of AI in the RMG Sector'."
+  },
+  {
+   "title": "Protect farmers from fertiliser adulteration",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/protect-farmers-fertiliser-adulteration-4364931",
+   "source": "The Daily Star",
+   "summary": "Farmers are suffering due to the widespread sale of fake and adulterated fertilisers, which reduces crop yields and threatens food security. Despite laboratory detections, authorities have failed to remove these products from the market effectively. The government must enforce strict inspections and establish a compensation mechanism for affected farmers.",
+   "examUse": "Focus writing on 'Food Security and Agricultural Challenges in Bangladesh'."
+  }
+ ],
+ "news": [
+  {
+   "title": "BB sets banks' sector-specific credit portfolio ceilings",
+   "url": "https://thefinancialexpress.com.bd/trade/bb-sets-banks-sector-specific-credit-portfolio-ceilings",
+   "source": "The Financial Express",
+   "summary": "Bangladesh Bank has instructed banks to allocate 45% of loans to corporate, 35% to CMSMEs, and 20% to retail sectors by 2027. This move aims to reduce regional credit disparities.",
+   "numbers": [
+    "45% corporate",
+    "35% CMSME"
+   ]
+  },
+  {
+   "title": "No more double looting of public money through bank bailouts",
+   "url": "",
+   "source": "The Business Standard",
+   "summary": "The government plans to end the practice of using taxpayer money to bail out insolvent banks. Future assistance will be strictly conditional and transparent.",
+   "numbers": [
+    "Tk 10,700cr loss"
+   ]
+  },
+  {
+   "title": "BB caps open-market dollar selling rate at Tk 126.50",
+   "url": "https://thefinancialexpress.com.bd/economy/bb-caps-open-market-dollar-selling-rate-at-tk-12650",
+   "source": "The Financial Express",
+   "summary": "To curb volatility in the foreign exchange market, the central bank has set a maximum selling rate for money changers.",
+   "numbers": [
+    "Tk 126.50 cap"
+   ]
+  },
+  {
+   "title": "Multiple banks suspend digital services to address cyberattack risks",
+   "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+   "source": "The Business Standard",
+   "summary": "Several major banks have temporarily restricted digital banking services as a precautionary measure against global cyber threats.",
+   "numbers": [
+    "Tk 10 lakh stolen"
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "term": "Bifurcation",
+   "pos": "noun",
+   "meaning": "The division of something into two branches or parts",
+   "bangla": "দ্বিখণ্ডন",
+   "synonyms": [
+    "splitting",
+    "separation"
+   ],
+   "antonyms": [
+    "unification"
+   ],
+   "example": "The government is fast-tracking the bifurcation of the NBR into policy and administration wings.",
+   "from": "Govt bides time for NBR bifurcation legal process"
+  },
+  {
+   "term": "Insolvent",
+   "pos": "adjective",
+   "meaning": "Unable to pay one's debts",
+   "bangla": "দেউলিয়া",
+   "synonyms": [
+    "bankrupt",
+    "broke"
+   ],
+   "antonyms": [
+    "solvent"
+   ],
+   "example": "The government will no longer use public funds to bail out insolvent banks.",
+   "from": "No more double looting of public money through bank bailouts"
+  },
+  {
+   "term": "Misappropriated",
+   "pos": "verb",
+   "meaning": "Dishonestly or unfairly taken for one's own use",
+   "bangla": "আত্মসাৎকৃত",
+   "synonyms": [
+    "embezzled",
+    "stolen"
+   ],
+   "antonyms": [],
+   "example": "Funds were misappropriated through various loan irregularities in the banking sector.",
+   "from": "No more double looting of public money through bank bailouts"
+  },
+  {
+   "term": "Forbearance",
+   "pos": "noun",
+   "meaning": "Patient self-control or restraint, often used in banking to describe leniency",
+   "bangla": "সহনশীলতা",
+   "synonyms": [
+    "tolerance",
+    "leniency"
+   ],
+   "antonyms": [
+    "severity"
+   ],
+   "example": "Regulatory forbearance in the banking sector will cease permanently after December.",
+   "from": "No more double looting of public money through bank bailouts"
+  },
+  {
+   "term": "Quantifiable",
+   "pos": "adjective",
+   "meaning": "Able to be measured or counted",
+   "bangla": "পরিমাপযোগ্য",
+   "synonyms": [
+    "measurable",
+    "calculable"
+   ],
+   "antonyms": [],
+   "example": "The factory's green certification shows quantifiable progress in water conservation.",
+   "from": "Bangladesh’s green-certified factories are not as sustainable as they seem"
+  },
+  {
+   "term": "Adulterated",
+   "pos": "adjective",
+   "meaning": "Made impure by adding inferior substances",
+   "bangla": "ভেজাল",
+   "synonyms": [
+    "contaminated",
+    "impure"
+   ],
+   "antonyms": [
+    "pure"
+   ],
+   "example": "Farmers are being cheated by companies selling adulterated fertilisers.",
+   "from": "Protect farmers from fertiliser adulteration"
+  },
+  {
+   "term": "Stipulated",
+   "pos": "adjective",
+   "meaning": "Demanded or specified as part of an agreement",
+   "bangla": "শর্তাধীন",
+   "synonyms": [
+    "specified",
+    "prescribed"
+   ],
+   "antonyms": [],
+   "example": "Banks must meet the lending targets within the stipulated timeframe.",
+   "from": "BB sets banks' sector-specific credit portfolio ceilings"
+  },
+  {
+   "term": "Bullish",
+   "pos": "adjective",
+   "meaning": "Characterized by rising share prices and optimism",
+   "bangla": "ঊর্ধ্বমুখী প্রবণতা",
+   "synonyms": [
+    "optimistic",
+    "rising"
+   ],
+   "antonyms": [
+    "bearish"
+   ],
+   "example": "The stock market maintained a bullish sentiment due to expected policy rate cuts.",
+   "from": "Textile, insurance stocks lead six-week rally"
+  },
+  {
+   "term": "Collateral",
+   "pos": "noun",
+   "meaning": "Something pledged as security for repayment of a loan",
+   "bangla": "জামানত",
+   "synonyms": [
+    "security",
+    "guarantee"
+   ],
+   "antonyms": [],
+   "example": "The bank seized shares that were pledged as collateral against defaulted loans.",
+   "from": "DSE approves transfer of 8.2 lakh Navana CNG, Aftab Automobiles shares to City Bank"
+  },
+  {
+   "term": "Vested",
+   "pos": "adjective",
+   "meaning": "Secured in the possession of or assigned to a person",
+   "bangla": "স্বার্থসংশ্লিষ্ট",
+   "synonyms": [
+    "entrenched",
+    "established"
+   ],
+   "antonyms": [],
+   "example": "Legislative reforms aim to dismantle vested interests in the banking sector.",
+   "from": "No more double looting of public money through bank bailouts"
+  }
+ ],
+ "idioms": [
+  {
+   "phrase": "Bide one's time",
+   "meaning": "To wait patiently for the right opportunity",
+   "bangla": "উপযুক্ত সময়ের অপেক্ষা করা",
+   "example": "The government is biding its time before finalizing the NBR bifurcation process."
+  },
+  {
+   "phrase": "Eat into",
+   "meaning": "To gradually reduce or consume something",
+   "bangla": "ক্ষয় করা",
+   "example": "High non-performing loans continue to eat into the capital adequacy of many banks."
+  },
+  {
+   "phrase": "Buck the trend",
+   "meaning": "To resist or go against the general tendency",
+   "bangla": "প্রচলনের বিপরীতে যাওয়া",
+   "example": "While most stocks rose, two indices bucked the weekly trend and declined."
+  }
+ ],
+ "oneWord": [
+  {
+   "clue": "A person who lends money at very high interest",
+   "word": "usurer"
+  },
+  {
+   "clue": "A state of being unable to pay one's debts",
+   "word": "insolvency"
+  },
+  {
+   "clue": "A person who holds shares in a company",
+   "word": "shareholder"
+  }
+ ],
+ "vocabQuiz": [
+  {
+   "q": "Which word means 'unable to pay debts'?",
+   "options": [
+    "Insolvent",
+    "Bullish",
+    "Vested",
+    "Stipulated"
+   ],
+   "answer": 0,
+   "explain": "Insolvent refers to a person or institution that cannot pay its debts."
+  },
+  {
+   "q": "What is the meaning of 'bifurcation'?",
+   "options": [
+    "Combination",
+    "Division into two",
+    "Growth",
+    "Bankruptcy"
+   ],
+   "answer": 1,
+   "explain": "Bifurcation means splitting something into two distinct parts."
+  },
+  {
+   "q": "Identify the synonym of 'misappropriated'.",
+   "options": [
+    "Donated",
+    "Invested",
+    "Embezzled",
+    "Saved"
+   ],
+   "answer": 2,
+   "explain": "Misappropriated means to steal or embezzle funds."
+  },
+  {
+   "q": "Which idiom means 'to wait for the right moment'?",
+   "options": [
+    "Eat into",
+    "Buck the trend",
+    "Bide one's time",
+    "Hold the line"
+   ],
+   "answer": 2,
+   "explain": "Bide one's time means to wait patiently for an opportunity."
+  },
+  {
+   "q": "Review: What is the meaning of 'Impunity'?",
+   "options": [
+    "Punishment",
+    "Exemption from punishment",
+    "Legal action",
+    "Responsibility"
+   ],
+   "answer": 1,
+   "explain": "Impunity means being free from punishment."
+  },
+  {
+   "q": "Review: What is the meaning of 'Inception'?",
+   "options": [
+    "End",
+    "Middle",
+    "Beginning",
+    "Failure"
+   ],
+   "answer": 2,
+   "explain": "Inception refers to the starting point of something."
+  }
+ ],
+ "focus": {
+  "topic": "Reforming the Banking Sector in Bangladesh",
+  "ideas": [
+   "Ending the culture of state-funded bailouts for insolvent banks.",
+   "Implementing strict, transparent conditions for any future liquidity support.",
+   "Dismantling corporate and family dominance over financial institutions through legal reforms.",
+   "Improving capital adequacy and provisioning to protect depositor funds.",
+   "Strengthening the central bank's supervisory authority over state-owned banks."
+  ],
+  "openings": [
+   "The banking sector in Bangladesh is currently facing a critical juncture, characterized by high non-performing loans and weak governance that necessitates urgent, structural reform.",
+   "To restore public confidence and ensure long-term financial stability, the government must move beyond temporary fixes and address the root causes of systemic banking irregularities."
+  ]
+ },
+ "translations": [
+  {
+   "bn": "ব্যাংকিং খাতে সুশাসন নিশ্চিত করতে সরকার কঠোর সংস্কারের উদ্যোগ নিয়েছে।",
+   "en": "The government has initiated strict reforms to ensure good governance in the banking sector."
+  },
+  {
+   "bn": "কৃষকদের ভেজাল সার থেকে রক্ষা করতে নিয়মিত বাজার তদারকি প্রয়োজন।",
+   "en": "Regular market monitoring is necessary to protect farmers from adulterated fertilisers."
+  },
+  {
+   "bn": "বাংলাদেশ ব্যাংক ২০২৭ সালের মধ্যে ব্যাংকগুলোকে ঋণ পোর্টফোলিও পুনর্বিন্যাস করার পরামর্শ দিয়েছে।",
+   "en": "Bangladesh Bank has advised banks to restructure their loan portfolios by 2027."
+  }
+ ],
+ "facts": [
+  "The banking sector's NPL ratio reached 33.8% in September 2026.",
+  "Bangladesh Bank has set a target of 35% lending for CMSMEs by 2027.",
+  "The national average per capita bank credit is Tk 102,048.",
+  "There are 302 LEED-certified garment factories in Bangladesh as of November 2026.",
+  "The government plans to bifurcate the NBR into Revenue Policy and Revenue Management divisions."
+ ],
+ "date": "2026-12-21",
+ "model": "gemini-3.1-flash-lite",
+ "notes": [],
+ "review": [
+  {
+   "term": "Impunity",
+   "meaning": "exemption from punishment or negative consequences",
+   "bangla": "শাস্তি থেকে মুক্তি",
+   "example": "Cultural events are being attacked with impunity by local groups.",
+   "date": "2026-12-20",
+   "gap": 1
+  },
+  {
+   "term": "Inception",
+   "meaning": "the starting point or beginning of an institution or activity",
+   "bangla": "শুরু বা প্রারম্ভ",
+   "example": "Since its inception, the newspaper has advocated for democratic values.",
+   "date": "2026-12-20",
+   "gap": 1
+  },
+  {
+   "term": "Prohibit",
+   "meaning": "to formally forbid something by law or rule",
+   "bangla": "নিষিদ্ধ করা",
+   "example": "Police prohibited the music event citing noise complaints.",
+   "date": "2026-12-20",
+   "gap": 1
+  },
+  {
+   "term": "Imperative",
+   "meaning": "Crucial or essential",
+   "bangla": "অপরিহার্য",
+   "example": "It is imperative that the central bank ensures transparency in foreign exchange auctions.",
+   "date": "2026-12-18",
+   "gap": 3
+  },
+  {
+   "term": "Dwindling",
+   "meaning": "Gradually diminishing in size or amount",
+   "bangla": "হ্রাসমান",
+   "example": "The country is seeking new gas exploration to address dwindling local reserves.",
+   "date": "2026-12-18",
+   "gap": 3
+  },
+  {
+   "term": "Discrepancy",
+   "meaning": "A lack of compatibility or similarity between two facts",
+   "bangla": "অসামঞ্জস্য",
+   "example": "There was a clear discrepancy between the reported fuel consumption and the actual distance covered by the buses.",
+   "date": "2026-12-18",
+   "gap": 3
+  },
+  {
+   "term": "Encroachment",
+   "meaning": "Illegal intrusion on another person's or public property",
+   "bangla": "জবরদখল / অনধিকার প্রবেশ",
+   "example": "Unchecked encroachment has caused many natural canals to dry up entirely.",
+   "date": "2026-12-14",
+   "gap": 7
+  },
+  {
+   "term": "Dilapidated",
+   "meaning": "In a state of severe disrepair or ruin due to age or neglect",
+   "bangla": "জরাজীর্ণ",
+   "example": "The prisoners were temporarily moved out of the dilapidated building.",
+   "date": "2026-12-14",
+   "gap": 7
+  },
+  {
+   "term": "Proviso",
+   "meaning": "A condition or qualification attached to an agreement",
+   "bangla": "শর্ত বা বিধিনিষেধ",
+   "example": "The bilateral talks proceeded with the proviso that high-level approvals were secured.",
+   "date": "2026-12-14",
+   "gap": 7
+  }
+ ]
+}
