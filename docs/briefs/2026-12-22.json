@@ -1,0 +1,427 @@
+{
+ "headline": "Bangladesh's banking sector faces widespread digital service disruptions due to heightened cybersecurity concerns amid AI-driven threats.",
+ "keyFigures": [
+  {
+   "value": "9.65%",
+   "label": "ADP implementation, July-Nov"
+  },
+  {
+   "value": "Tk 28b",
+   "label": "Beximco Green Sukuk restructuring"
+  },
+  {
+   "value": "5.9%",
+   "label": "Remittance growth, July-Dec 20"
+  },
+  {
+   "value": "5.5 times",
+   "label": "MSCI Bangladesh P/E ratio"
+  },
+  {
+   "value": "35%",
+   "label": "Targeted bank lending to CMSMEs by 2027"
+  }
+ ],
+ "editorials": [
+  {
+   "title": "Are banks ready to counter cyberattacks?",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/are-banks-ready-counter-cyberattacks-4366231",
+   "source": "The Daily Star",
+   "summary": "Recent AI-powered cyber threats have forced many banks to suspend digital services, revealing significant gaps in cybersecurity preparedness. Despite the 2016 reserve heist, many institutions have failed to invest adequately in robust security systems or incident response plans. The Bangladesh Bank must now take a proactive role in monitoring and ensuring that banks regularly upgrade their digital infrastructure to protect depositors.",
+   "examUse": "Focus writing on 'Cybersecurity in the Banking Sector' or 'Digital Transformation and Risks'."
+  },
+  {
+   "title": "For inclusive development in Bangladesh, bank credits must flow beyond big cities",
+   "url": "https://www.thedailystar.net/opinion/views/macro-mirror/news/inclusive-development-bangladesh-bank-credits-must-flow-beyond-big-cities-4366546",
+   "source": "The Daily Star",
+   "summary": "Bank lending is heavily concentrated in Dhaka and Chattogram, creating regional disparities that hinder the growth of small enterprises. The Bangladesh Bank Governor has urged banks to increase per capita lending in rural areas to promote inclusive development. Addressing this imbalance is essential for supporting CMSMEs, which contribute significantly to the national GDP and employment.",
+   "examUse": "Essay on 'Inclusive Economic Development' or 'Financial Inclusion in Bangladesh'."
+  }
+ ],
+ "news": [
+  {
+   "title": "BSEC clears restructuring of Tk 28b Beximco Green Sukuk",
+   "url": "https://thefinancialexpress.com.bd/stock/bsec-clears-restructuring-of-tk-28b-beximco-green-sukuk-extends-tenure-to-2032",
+   "source": "The Financial Express",
+   "summary": "The BSEC has approved the restructuring of the Beximco Green Sukuk, extending its tenure to 2032 to avoid default. The company must now mortgage solar project lands to the Special Purpose Vehicle to protect investor interests.",
+   "numbers": [
+    "Tk 28b Sukuk"
+   ]
+  },
+  {
+   "title": "Banks resume digital banking services",
+   "url": "https://thefinancialexpress.com.bd/trade/banks-resume-digital-banking-services",
+   "source": "The Financial Express",
+   "summary": "Several banks have begun restoring digital services after temporary suspensions caused by cybersecurity alerts. While some operations are back to normal, others remain restricted as banks conduct security audits.",
+   "numbers": [
+    "16219 helpline"
+   ]
+  },
+  {
+   "title": "ADP implementation falls to record low of 9.65% for July-Nov",
+   "url": "https://www.tbsnews.net/economy/adp-implementation-falls-record-low-965-july-nov-1639241",
+   "source": "The Business Standard",
+   "summary": "The government's Annual Development Programme implementation rate dropped to a historic low of 9.65% in the first five months of the current fiscal year. This slow spending reflects challenges in project execution.",
+   "numbers": [
+    "9.65% rate"
+   ]
+  },
+  {
+   "title": "Governor asks banks to expand CMSME, retail lending",
+   "url": "https://www.tbsnews.net/economy/banking/governor-asks-banks-expand-cmsme-retail-lending-bridge-regional-credit-gap-1638741",
+   "source": "The Business Standard",
+   "summary": "The Bangladesh Bank Governor has advised banks to restructure their loan portfolios by 2027 to include more CMSME and retail lending. This move aims to reduce regional credit disparities.",
+   "numbers": [
+    "35% CMSME target"
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "term": "Syphoned",
+   "pos": "verb",
+   "meaning": "to illegally or secretly move money from one place to another",
+   "bangla": "সরিয়ে ফেলা",
+   "synonyms": [
+    "embezzled",
+    "diverted"
+   ],
+   "antonyms": [
+    "deposited"
+   ],
+   "example": "Hackers syphoned money from several customer accounts using AI-driven cyberattacks.",
+   "from": "Are banks ready to counter cyberattacks?"
+  },
+  {
+   "term": "Precautionary",
+   "pos": "adjective",
+   "meaning": "done to prevent something unpleasant or dangerous from happening",
+   "bangla": "সতর্কতামূলক",
+   "synonyms": [
+    "preventive",
+    "prophylactic"
+   ],
+   "antonyms": [
+    "reckless"
+   ],
+   "example": "Banks took precautionary measures by suspending digital services during the cyber alert.",
+   "from": "Banks resume digital banking services"
+  },
+  {
+   "term": "Interoperability",
+   "pos": "noun",
+   "meaning": "the ability of computer systems or software to exchange and make use of information",
+   "bangla": "আন্তঃকার্যক্ষমতা",
+   "synonyms": [
+    "compatibility",
+    "integration"
+   ],
+   "antonyms": [],
+   "example": "The shutdown of banking gateways severely affected the interoperability between banks and MFS providers.",
+   "from": "Banks reel from cyberattack threat"
+  },
+  {
+   "term": "Lucrative",
+   "pos": "adjective",
+   "meaning": "producing a great deal of profit",
+   "bangla": "লাভজনক",
+   "synonyms": [
+    "profitable",
+    "remunerative"
+   ],
+   "antonyms": [
+    "unprofitable"
+   ],
+   "example": "Falling oil prices could make the Bangladeshi equity market a lucrative destination for foreign investors.",
+   "from": "2027 holds promise for foreign investors in capital market: AFC"
+  },
+  {
+   "term": "Contagion",
+   "pos": "noun",
+   "meaning": "the spread of a harmful idea or practice from one person or place to another",
+   "bangla": "সংক্রমণ",
+   "synonyms": [
+    "spread",
+    "transmission"
+   ],
+   "antonyms": [],
+   "example": "The banking sector shutdown was an attempt to contain the contagion of cyber threats.",
+   "from": "Banks reel from cyberattack threat"
+  },
+  {
+   "term": "Vulnerability",
+   "pos": "noun",
+   "meaning": "the quality or state of being exposed to the possibility of being attacked or harmed",
+   "bangla": "দুর্বলতা",
+   "synonyms": [
+    "weakness",
+    "susceptibility"
+   ],
+   "antonyms": [
+    "invulnerability"
+   ],
+   "example": "Banks are conducting security audits to address any vulnerability in their digital software.",
+   "from": "Digital banking services suspended: What customers should do"
+  },
+  {
+   "term": "Repatriate",
+   "pos": "verb",
+   "meaning": "to send money or assets back to one's own country",
+   "bangla": "স্বদেশে ফেরত পাঠানো",
+   "synonyms": [
+    "remit",
+    "return"
+   ],
+   "antonyms": [],
+   "example": "Foreign investors consider the ease of ability to repatriate investment proceeds before entering a market.",
+   "from": "2027 holds promise for foreign investors in capital market: AFC"
+  },
+  {
+   "term": "Punitive",
+   "pos": "adjective",
+   "meaning": "intended as punishment",
+   "bangla": "শাস্তিমূলক",
+   "synonyms": [
+    "disciplinary",
+    "penal"
+   ],
+   "antonyms": [],
+   "example": "The central bank warned that failure to comply with KYC rules would invite punitive measures.",
+   "from": "Cenbank orders suspension of transactions in unverified KYC accounts"
+  },
+  {
+   "term": "Disbursement",
+   "pos": "noun",
+   "meaning": "the payment of money from a fund",
+   "bangla": "অর্থ প্রদান",
+   "synonyms": [
+    "expenditure",
+    "payment"
+   ],
+   "antonyms": [],
+   "example": "Expanding retail lending requires a wider network for the disbursement of small loans.",
+   "from": "Governor asks banks to expand CMSME, retail lending to bridge regional credit gap"
+  },
+  {
+   "term": "Confidentiality",
+   "pos": "noun",
+   "meaning": "the state of being kept secret or private",
+   "bangla": "গোপনীয়তা",
+   "synonyms": [
+    "secrecy",
+    "privacy"
+   ],
+   "antonyms": [
+    "disclosure"
+   ],
+   "example": "Sharing customer data with third-party agencies may compromise the confidentiality of financial information.",
+   "from": "Bangladesh Bank opens MFS customer, transaction data to NTMC"
+  }
+ ],
+ "idioms": [
+  {
+   "phrase": "At the eleventh hour",
+   "meaning": "at the last possible moment",
+   "bangla": "শেষ মুহূর্তে",
+   "example": "The banks suspended digital services at the eleventh hour to prevent a potential cyber catastrophe."
+  },
+  {
+   "phrase": "In the dark",
+   "meaning": "not informed about something",
+   "bangla": "অন্ধকারে রাখা",
+   "example": "Many customers remained in the dark about why their banking apps were suddenly inaccessible."
+  },
+  {
+   "phrase": "Call the shots",
+   "meaning": "to be the person who makes important decisions",
+   "bangla": "সিদ্ধান্ত গ্রহণকারী হওয়া",
+   "example": "The central bank calls the shots regarding the cybersecurity standards that all commercial banks must follow."
+  }
+ ],
+ "oneWord": [
+  {
+   "clue": "a person who is sent to represent another or a group",
+   "word": "delegate"
+  },
+  {
+   "clue": "a person who is legally responsible for managing money for someone else",
+   "word": "trustee"
+  },
+  {
+   "clue": "the act of making a false statement to deceive someone",
+   "word": "fraud"
+  }
+ ],
+ "vocabQuiz": [
+  {
+   "q": "Which word is a synonym for 'Syphoned'?",
+   "options": [
+    "Deposited",
+    "Embezzled",
+    "Invested",
+    "Accumulated"
+   ],
+   "answer": 1,
+   "explain": "Syphoned means to illegally take or move funds secretly."
+  },
+  {
+   "q": "What is the antonym of 'Lucrative'?",
+   "options": [
+    "Profitable",
+    "Gainful",
+    "Unprofitable",
+    "Rewarding"
+   ],
+   "answer": 2,
+   "explain": "Lucrative means profitable, so its opposite is unprofitable."
+  },
+  {
+   "q": "What does the idiom 'In the dark' mean?",
+   "options": [
+    "To be enlightened",
+    "To be well-informed",
+    "To be kept uninformed",
+    "To be in a bright room"
+   ],
+   "answer": 2,
+   "explain": "Being in the dark means lacking information."
+  },
+  {
+   "q": "Which word describes the ability of systems to work together?",
+   "options": [
+    "Interoperability",
+    "Vulnerability",
+    "Contagion",
+    "Disbursement"
+   ],
+   "answer": 0,
+   "explain": "Interoperability refers to the ability of systems to exchange data."
+  },
+  {
+   "q": "Review: What is the meaning of 'Insolvent'?",
+   "options": [
+    "Wealthy",
+    "Unable to pay debts",
+    "Highly profitable",
+    "Well-managed"
+   ],
+   "answer": 1,
+   "explain": "Insolvent means lacking the funds to pay one's debts."
+  },
+  {
+   "q": "Review: What is the meaning of 'Disparity'?",
+   "options": [
+    "Equality",
+    "Similarity",
+    "Inequality",
+    "Uniformity"
+   ],
+   "answer": 2,
+   "explain": "Disparity refers to a great difference or inequality."
+  }
+ ],
+ "focus": {
+  "topic": "Cybersecurity Challenges in Bangladesh's Banking Sector",
+  "ideas": [
+   "The shift toward digital banking has increased exposure to AI-driven cyber threats.",
+   "Many banks lack the infrastructure and skilled personnel to defend against sophisticated attacks.",
+   "The lack of transparency from banks during service disruptions erodes customer confidence.",
+   "Centralized oversight by the Bangladesh Bank is necessary to enforce uniform security standards.",
+   "Balancing digital convenience with robust security is the primary challenge for the future."
+  ],
+  "openings": [
+   "As Bangladesh accelerates its transition toward a cashless economy, the banking sector faces an unprecedented surge in AI-powered cyber threats.",
+   "The recent wave of digital service suspensions across major banks serves as a stark reminder of the fragile state of the country's financial cybersecurity infrastructure."
+  ]
+ },
+ "translations": [
+  {
+   "bn": "সাইবার নিরাপত্তার ঝুঁকির কারণে ব্যাংকগুলো ডিজিটাল সেবা সাময়িকভাবে স্থগিত করেছে।",
+   "en": "Banks have temporarily suspended digital services due to cybersecurity risks."
+  },
+  {
+   "bn": "আঞ্চলিক বৈষম্য কমাতে বাংলাদেশ ব্যাংক ব্যাংকগুলোকে ক্ষুদ্র ও মাঝারি শিল্পে ঋণ বাড়ানোর পরামর্শ দিয়েছে।",
+   "en": "Bangladesh Bank has advised banks to increase lending to small and medium enterprises to reduce regional disparities."
+  },
+  {
+   "bn": "বিনিয়োগকারীদের স্বার্থ রক্ষায় বিএসইসি সুকুক বন্ডের মেয়াদ ২০৩২ সাল পর্যন্ত বাড়িয়েছে।",
+   "en": "The BSEC has extended the tenure of the Sukuk bond until 2032 to protect the interests of investors."
+  }
+ ],
+ "facts": [
+  "The Bangladesh Bank Governor has advised banks to target 35% of their loan portfolios for CMSMEs by 2027.",
+  "The Annual Development Programme (ADP) implementation rate for July-November 2026 was 9.65%.",
+  "Beximco's Green Sukuk tenure has been extended until 2032 to prevent a potential default.",
+  "The MSCI Bangladesh Index's price-to-earnings ratio was reported at 5.5 times as of mid-December 2026.",
+  "The national average per capita bank credit currently stands at Tk 1,02,048."
+ ],
+ "date": "2026-12-22",
+ "model": "gemini-3.1-flash-lite",
+ "notes": [],
+ "review": [
+  {
+   "term": "Bifurcation",
+   "meaning": "The division of something into two branches or parts",
+   "bangla": "দ্বিখণ্ডন",
+   "example": "The government is fast-tracking the bifurcation of the NBR into policy and administration wings.",
+   "date": "2026-12-21",
+   "gap": 1
+  },
+  {
+   "term": "Insolvent",
+   "meaning": "Unable to pay one's debts",
+   "bangla": "দেউলিয়া",
+   "example": "The government will no longer use public funds to bail out insolvent banks.",
+   "date": "2026-12-21",
+   "gap": 1
+  },
+  {
+   "term": "Misappropriated",
+   "meaning": "Dishonestly or unfairly taken for one's own use",
+   "bangla": "আত্মসাৎকৃত",
+   "example": "Funds were misappropriated through various loan irregularities in the banking sector.",
+   "date": "2026-12-21",
+   "gap": 1
+  },
+  {
+   "term": "Nonviable",
+   "meaning": "Not capable of working successfully or surviving",
+   "bangla": "অকার্যকর",
+   "example": "The central bank declared the struggling lender nonviable due to persistent financial irregularities.",
+   "date": "2026-12-19",
+   "gap": 3
+  },
+  {
+   "term": "Disparity",
+   "meaning": "A great difference or inequality",
+   "bangla": "বৈষম্য",
+   "example": "There is a significant regional disparity in how bank credit is distributed across the country.",
+   "date": "2026-12-19",
+   "gap": 3
+  },
+  {
+   "term": "Syndicated",
+   "meaning": "Organized as a group to control a market or activity",
+   "bangla": "সিন্ডিকেটভুক্ত",
+   "example": "Consumers alleged that the sudden medicine price hikes were a syndicated move by manufacturers.",
+   "date": "2026-12-19",
+   "gap": 3
+  },
+  {
+   "term": "Inundated",
+   "meaning": "Overwhelmed with a large amount of something",
+   "bangla": "প্লাবিত বা উপচে পড়া",
+   "example": "The emergency hotline was inundated with non-urgent phone calls.",
+   "date": "2026-12-15",
+   "gap": 7
+  },
+  {
+   "term": "Remediation",
+   "meaning": "The action of correcting or remedying a fault or safety issue",
+   "bangla": "প্রতিকার বা ত্রুটি সংশোধন",
+   "example": "Garment factories must complete safety remediation within established timelines.",
+   "date": "2026-12-15",
+   "gap": 7
+  }
+ ]
+}
