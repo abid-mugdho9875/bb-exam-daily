@@ -1,0 +1,492 @@
+{
+ "headline": "Bangladesh Bank enhanced foreign currency exchange transparency and permitted merchant banks to operate NITA accounts, while cyber threats led lenders to suspend digital banking services, threatening revenue collection.",
+ "keyFigures": [
+  {
+   "value": "Tk 6.04 trillion",
+   "label": "NBR target revenue collection for current fiscal year"
+  },
+  {
+   "value": "$15,776 million",
+   "label": "Remittance earnings from July 2026 to Dec 14, 2026"
+  },
+  {
+   "value": "6.9%",
+   "label": "Year-on-year remittance growth in FY27 so far"
+  },
+  {
+   "value": "Tk 131.30",
+   "label": "Cash dollar exchange rate per USD in curb market"
+  },
+  {
+   "value": "Tk 22,000 crore",
+   "label": "PKSF allocation for skills and job creation"
+  }
+ ],
+ "editorials": [
+  {
+   "title": "Implement media reform now",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/implement-media-reform-now-4367096",
+   "source": "The Daily Star",
+   "summary": "Media owners, journalists, and civil society representatives have called for the immediate execution of the Media Reform Commission's recommendations. Data indicates that over 500 journalists faced harassment this year, while several media personnel remain jailed without trial. Experts emphasize that creating an independent media commission and ensuring ownership transparency are vital to safeguarding journalism from political and commercial interference.",
+   "examUse": "Focus writing on freedom of the press, institutional governance, and media reforms in Bangladesh."
+  },
+  {
+   "title": "What is holding up justice for Dipu Chandra Das?",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/what-holding-justice-dipu-chandra-das-4366531",
+   "source": "The Daily Star",
+   "summary": "Police have failed to submit a charge sheet a full year after an RMG worker was mob-lynched in Bhaluka, despite arresting 29 suspects and obtaining 12 confessional statements. Under Section 173(b) of the CrPC, investigations should be finalized within 60 working days. Unjustified administrative delays risk creating legal impunity and eroding public trust in equal justice for all citizens.",
+   "examUse": "Essay on mob violence, judicial accountability, human rights protection, and criminal justice reform."
+  },
+  {
+   "title": "We want neither violence nor bullets",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/we-want-neither-violence-nor-bullets-4365426",
+   "source": "The Daily Star",
+   "summary": "Recent clashes and road blockades in southern districts resulted in multiple casualties after security forces utilized live ammunition and tear gas. While violent disruptions by political agitators deserve firm legal action, the government must avoid excessive force that damages its moral authority. Maintaining public order requires proportionate crowd control, strict adherence to legal procedures, and administrative accountability.",
+   "examUse": "Focus writing on state law enforcement, public order maintenance, and constitutional rights."
+  }
+ ],
+ "news": [
+  {
+   "title": "BB allows merchant banks to conduct transactions thru NITAs",
+   "url": "https://thefinancialexpress.com.bd/economy/bb-allows-merchant-banks-to-conduct-transactions-thru-nitas",
+   "source": "The Financial Express",
+   "summary": "Bangladesh Bank has allowed locally licensed merchant banks to execute investment-related transactions via Non-Resident Investor’s Taka Accounts. Authorised dealer banks can now process transactions for non-resident clients who delegate portfolio management to local merchant banks. The policy modification aims to deepen capital market activity and encourage foreign portfolio investments.",
+   "numbers": [
+    "Part-K of FEFD-2 Circular No. 12 issued on Nov 12, 2026"
+   ]
+  },
+  {
+   "title": "BB to publish cash us dollar exchange rates on website",
+   "url": "https://thefinancialexpress.com.bd/economy/bb-to-publish-cash-us-dollar-exchange-rates-on-website",
+   "source": "The Financial Express",
+   "summary": "The central bank has started publishing daily cash US dollar selling rates on its official website to increase market transparency. The portal features selling rates from authorized dealer banks, indicative bank rates, and money changers' rates announced by MCAB. Customers are advised to contact Bangladesh Bank's designated hotline if institutions refuse to sell foreign currency at the declared rates.",
+   "numbers": [
+    "16236 central bank hotline"
+   ]
+  },
+  {
+   "title": "Collection of revenue at risk as cyber fears disrupt digital banking",
+   "url": "https://thefinancialexpress.com.bd/bangladesh/collection-of-revenue-at-risk-as-cyber-fears-disrupt-digital-banking",
+   "source": "The Financial Express",
+   "summary": "Revenue mobilization by the National Board of Revenue faces potential disruption following the suspension of digital banking channels across 14 financial institutions due to cyberattack threats. Taxpayers are experiencing difficulties depositing income tax, customs duties, and VAT through the mandatory automated challan system. Extended disruptions could also hamper customs clearances for imported industrial raw materials at ports.",
+   "numbers": [
+    "Tk 16.55 billion daily revenue collection required",
+    "Tk 6.04 trillion annual revenue target"
+   ]
+  },
+  {
+   "title": "Open market dollar crosses Tk131 as BB curb squeezes cash supply",
+   "url": "https://www.tbsnews.net/economy/banking/open-market-dollar-crosses-tk131-bb-curb-squeezes-cash-supply-1640591",
+   "source": "The Business Standard",
+   "summary": "Central bank instructions making customs declarations mandatory for all cash deposits into Resident Foreign Currency Deposit accounts have curtailed physical dollar inflows into banks. The resulting cash dollar shortage pushed curb market exchange rates above Tk131.30 per dollar compared to bank LC rates around Tk125. Central bank officials stated the rule aims to curb domestic dollar diverting, while bankers highlight rising market gaps.",
+   "numbers": [
+    "Tk131.30 curb market cash dollar rate",
+    "Tk124.95-Tk124.99 bank LC dollar rate",
+    "$30,000 unapproved medical expense limit"
+   ]
+  },
+  {
+   "title": "DSE targets fourfold increase in daily turnover to Tk3,000cr in five years",
+   "url": "https://www.tbsnews.net/economy/stocks/dse-targets-fourfold-increase-daily-turnover-tk3000cr-five-years-1640466",
+   "source": "The Business Standard",
+   "summary": "The Dhaka Stock Exchange unveiled a five-year strategic plan targeting a fourfold increase in average daily turnover to Tk3,000 crore by 2031. The roadmap also aims to expand equity market capitalization to $200 billion and lift the market cap-to-GDP ratio to 25%. DSE reported a 44.6% increase in net profit for fiscal year 2025-26 alongside governance and cybersecurity upgrades.",
+   "numbers": [
+    "Tk3,000 crore daily turnover target by 2031",
+    "$200 billion market cap target",
+    "44.6% net profit growth in FY26"
+   ]
+  },
+  {
+   "title": "PKSF doubles job creation allocation to Tk22,000cr",
+   "url": "https://www.tbsnews.net/economy/pksf-doubles-job-creation-allocation-tk22000cr-1640411",
+   "source": "The Business Standard",
+   "summary": "Palli Karma-Sahayak Foundation has increased its funding for skills development and employment generation to Tk22,000 crore for the current fiscal year. The allocation features Tk10,000 crore under the SOPAN program to expand microenterprises and create new jobs. PKSF signed an agreement with BIDS to closely monitor employment outcomes and job quality across partner organizations.",
+   "numbers": [
+    "Tk22,000 crore job creation allocation",
+    "Tk10,000 crore SOPAN programme fund"
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "term": "Unsubstantiated",
+   "pos": "adjective",
+   "meaning": "not supported or proven by evidence",
+   "bangla": "ভিত্তিহীন / প্রমাণহীন",
+   "synonyms": [
+    "unverified",
+    "unconfirmed",
+    "baseless"
+   ],
+   "antonyms": [
+    "substantiated",
+    "verified"
+   ],
+   "example": "The central bank dismissed unsubstantiated rumours regarding liquidity shortages in commercial banks.",
+   "from": "What is holding up justice for Dipu Chandra Das?"
+  },
+  {
+   "term": "Autonomy",
+   "pos": "noun",
+   "meaning": "the freedom or capacity to act independently",
+   "bangla": "স্বায়ত্তশাসন / স্বাধীনতা",
+   "synonyms": [
+    "independence",
+    "self-governance",
+    "freedom"
+   ],
+   "antonyms": [
+    "dependence",
+    "subjection"
+   ],
+   "example": "Editorial autonomy is essential for news agencies to deliver objective reporting.",
+   "from": "Implement media reform now"
+  },
+  {
+   "term": "Elusive",
+   "pos": "adjective",
+   "meaning": "difficult to find, achieve, or catch",
+   "bangla": "ধরা-ছোঁয়ার বাইরে / দুষ্প্রাপ্য",
+   "synonyms": [
+    "evasive",
+    "fleeting",
+    "slippery"
+   ],
+   "antonyms": [
+    "accessible",
+    "attainable"
+   ],
+   "example": "Achieving double-digit revenue growth remained elusive due to ongoing supply chain bottlenecks.",
+   "from": "What is holding up justice for Dipu Chandra Das?"
+  },
+  {
+   "term": "Emboldened",
+   "pos": "verb",
+   "meaning": "gave someone the courage or confidence to take bold action",
+   "bangla": "সাহসী বা উৎসাহিত করা",
+   "synonyms": [
+    "encouraged",
+    "fortified",
+    "inspired"
+   ],
+   "antonyms": [
+    "discouraged",
+    "daunted"
+   ],
+   "example": "Rising export receipts emboldened the company to invest in automated machinery.",
+   "from": "We want neither violence nor bullets"
+  },
+  {
+   "term": "Pertinent",
+   "pos": "adjective",
+   "meaning": "relevant or directly applicable to a particular matter",
+   "bangla": "প্রাসঙ্গিক / উপযুক্ত",
+   "synonyms": [
+    "relevant",
+    "germane",
+    "apposite"
+   ],
+   "antonyms": [
+    "irrelevant",
+    "inapplicable"
+   ],
+   "example": "The law minister raised several pertinent points during the judicial conference.",
+   "from": "Has the executive done enough to ensure judicial independence?"
+  },
+  {
+   "term": "Outperformed",
+   "pos": "verb",
+   "meaning": "performed better or achieved higher results than others",
+   "bangla": "অপেক্ষাকৃত ভালো ফল দেখানো",
+   "synonyms": [
+    "surpassed",
+    "exceeded",
+    "excelled"
+   ],
+   "antonyms": [
+    "underperformed",
+    "lagged"
+   ],
+   "example": "Ten open-ended mutual funds outperformed the general stock index over the first nine months.",
+   "from": "Ten open-ended mutual funds beat equity market in Jan-Sept"
+  },
+  {
+   "term": "Refinance",
+   "pos": "verb",
+   "meaning": "to finance again by replacing an existing debt with a new debt instrument",
+   "bangla": "পুনর্বিত্তায়ন করা",
+   "synonyms": [
+    "renegotiate",
+    "re-fund",
+    "restructure"
+   ],
+   "antonyms": [],
+   "example": "The steel company announced a plan to issue zero-coupon bonds to refinance its bank debts.",
+   "from": "GPH Ispat to issue Tk14,010cr in zero-coupon bonds, sukuk to refinance bank loans"
+  },
+  {
+   "term": "Mortgage",
+   "pos": "verb",
+   "meaning": "to convey property as security for a debt or loan",
+   "bangla": "বন্ধক রাখা",
+   "synonyms": [
+    "pledge",
+    "encumber",
+    "pawn"
+   ],
+   "antonyms": [
+    "redeem",
+    "release"
+   ],
+   "example": "The firm agreed to mortgage its solar power assets to guarantee principal repayments.",
+   "from": "BEXIMCO revises sukuk repayment plan to seek extension until 2032"
+  },
+  {
+   "term": "Intermediaries",
+   "pos": "noun",
+   "meaning": "mediators or agents operating between producers and end consumers",
+   "bangla": "মধ্যস্বত্বভোগী / মধ্যস্থতাকারী",
+   "synonyms": [
+    "middlemen",
+    "brokers",
+    "mediators"
+   ],
+   "antonyms": [
+    "principals",
+    "end-users"
+   ],
+   "example": "Eliminating unnecessary market intermediaries helps keep essential product prices stable.",
+   "from": "Lack of invoices, middlemen hurdles to Ramadan price control: Traders"
+  },
+  {
+   "term": "Preemptively",
+   "pos": "adverb",
+   "meaning": "taking action preventatively to forestall anticipated danger",
+   "bangla": "পূর্বাভাসমূলকভাবে / অগ্রিম সতর্কতাস্বরূপ",
+   "synonyms": [
+    "proactively",
+    "preventatively",
+    "precautionarily"
+   ],
+   "antonyms": [
+    "reactively"
+   ],
+   "example": "Commercial banks preemptively shut down digital transaction portals to prevent potential cyber attacks.",
+   "from": "Banks reel from cyberattack threat"
+  }
+ ],
+ "idioms": [
+  {
+   "phrase": "Get away with",
+   "meaning": "to escape punishment or negative consequences for a wrong action",
+   "bangla": "শাস্তি না পেয়ে পার পাওয়া",
+   "example": "The regulatory body warned that market manipulators would not get away with failing to maintain sales invoices."
+  },
+  {
+   "phrase": "Step up",
+   "meaning": "to increase the intensity, speed, or efforts of an activity",
+   "bangla": "জোরদার করা / মাত্রা বাড়ানো",
+   "example": "The ministry decided to step up bill recovery drives to collect unpaid dues from state agencies."
+  },
+  {
+   "phrase": "Grind to a halt",
+   "meaning": "to slow down and stop functioning completely",
+   "bangla": "সম্পূর্ণ অচল হয়ে পড়া",
+   "example": "Digital payment channels ground to a halt following precautionary banking system shutdowns."
+  }
+ ],
+ "oneWord": [
+  {
+   "clue": "a legal entity created specifically to isolate financial risks and manage debt obligations",
+   "word": "Special Purpose Vehicle"
+  },
+  {
+   "clue": "a debt security that pays no regular interest and is sold at a discount to face value",
+   "word": "Zero-coupon bond"
+  },
+  {
+   "clue": "a commercial document issued by a seller indicating products, quantities, and agreed prices",
+   "word": "Invoice"
+  }
+ ],
+ "vocabQuiz": [
+  {
+   "q": "What is the synonym of the word 'Pertinent' as used in official texts?",
+   "options": [
+    "Irrelevant",
+    "Germane",
+    "Dubious",
+    "Redundant"
+   ],
+   "answer": 1,
+   "explain": "'Pertinent' means directly relevant or applicable; 'germane' is a direct synonym."
+  },
+  {
+   "q": "Select the option that acts as the opposite (antonym) of 'Elusive'.",
+   "options": [
+    "Evasive",
+    "Accessible",
+    "Mysterious",
+    "Ambiguous"
+   ],
+   "answer": 1,
+   "explain": "'Elusive' means hard to achieve or reach, making 'accessible' its antonym."
+  },
+  {
+   "q": "Following security alerts, digital fund transfer services across several banks __________.",
+   "options": [
+    "called the shots",
+    "stepped up",
+    "ground to a halt",
+    "bucked the trend"
+   ],
+   "answer": 2,
+   "explain": "'Ground to a halt' means to completely stop functioning."
+  },
+  {
+   "q": "The phrase 'unsubstantiated allegations' refers to statements that are:",
+   "options": [
+    "Fully verified",
+    "Legally binding",
+    "Unverified and lacking proof",
+    "Commercially profitable"
+   ],
+   "answer": 2,
+   "explain": "'Unsubstantiated' means unsupported by evidence or facts."
+  },
+  {
+   "q": "What does the term 'Volatility' mean in capital market contexts?",
+   "options": [
+    "Tendency of prices or markets to change rapidly and unpredictably",
+    "Complete exemption from legal penalties",
+    "Ability of different systems to exchange information",
+    "Permanent suspension of all trading activities"
+   ],
+   "answer": 0,
+   "explain": "'Volatility' describes rapid, unpredictable price or market changes."
+  },
+  {
+   "q": "Which of the following is the correct definition of the review word 'Impunity'?",
+   "options": [
+    "Financial insolvency",
+    "Exemption from punishment or negative consequences",
+    "Strict regulatory oversight",
+    "The starting point of an organization"
+   ],
+   "answer": 1,
+   "explain": "'Impunity' means exemption from punishment or freedom from adverse legal results."
+  }
+ ],
+ "focus": {
+  "topic": "Cybersecurity Threats in Bangladesh's Financial Sector: Challenges and Strategic Safeguards",
+  "ideas": [
+   "Widespread shutdowns of mobile banking portals highlight vulnerabilities in digital financial infrastructure against AI-assisted threats.",
+   "Disruptions in electronic payment networks directly imperil government revenue collection and slow customs clearing operations.",
+   "Central bank leadership must mandate continuous 24/7 security monitoring rather than relying on emergency shutdowns.",
+   "Coordinated efforts among the National Cyber Security Agency, Bangladesh Bank, and commercial IT departments are vital for systemic resilience.",
+   "Ensuring depositor trust requires transparent public communication and robust safeguards against phishing and unauthorized breaches."
+  ],
+  "openings": [
+   "As digital transactions become the backbone of modern banking, recent cyber threats highlight that rapid digital adoption must be backed by unyielding cyber resilience.",
+   "Protecting national payment gateways from sophisticated cyber threats is no longer a isolated IT challenge, but a fundamental prerequisite for financial stability."
+  ]
+ },
+ "translations": [
+  {
+   "bn": "সাইবার হামলার আশঙ্কায় ডিজিটাল ব্যাংকিং সেবা সাময়িক স্থগিত হওয়ায় রাজস্ব আদায়ে ঝুঁকি তৈরি হয়েছে।",
+   "en": "The temporary suspension of digital banking services due to cyberattack fears has created risks for revenue collection."
+  },
+  {
+   "bn": "পুঁজিবাজারে বৈদেশিক বিনিয়োগ বৃদ্ধি এবং গভীরতা আনার লক্ষ্যে বাংলাদেশ ব্যাংক মার্চেন্ট ব্যাংকগুলোকে নিটা হিসাব ব্যবহারের সুযোগ দিয়েছে।",
+   "en": "Bangladesh Bank has allowed merchant banks to use NITA accounts to boost foreign investment and add depth to the capital market."
+  },
+  {
+   "bn": "খোলা বাজারে নগদ ডলারের সরবরাহে ঘাটতি দেখা দেওয়ায় ব্যাংক ও কার্ব মার্কেটের বিনিময় হারের ব্যবধান বৃদ্ধি পাচ্ছে।",
+   "en": "A shortage in the supply of cash dollars in the open market is widening the exchange rate gap between banks and the curb market."
+  }
+ ],
+ "facts": [
+  "The National Board of Revenue must collect an average of Tk 16.55 billion daily to achieve its annual target of Tk 6.04 trillion.",
+  "Bangladesh received $15,776 million in remittances between July and December 14 of FY27, reflecting a 6.9% year-on-year growth.",
+  "Bangladesh Bank authorized BSEC-licensed merchant banks to conduct portfolio investment transactions through Non-Resident Investor’s Taka Accounts (NITAs).",
+  "Palli Karma-Sahayak Foundation doubled its allocation for employment generation and skills training to Tk 22,000 crore in FY27.",
+  "The Dhaka Stock Exchange set a strategic goal to increase its average daily turnover to Tk 3,000 crore and market capitalization to $200 billion by 2031."
+ ],
+ "date": "2026-12-23",
+ "model": "gemini-3.5-flash",
+ "notes": [],
+ "review": [
+  {
+   "term": "Syphoned",
+   "meaning": "to illegally or secretly move money from one place to another",
+   "bangla": "সরিয়ে ফেলা",
+   "example": "Hackers syphoned money from several customer accounts using AI-driven cyberattacks.",
+   "date": "2026-12-22",
+   "gap": 1
+  },
+  {
+   "term": "Precautionary",
+   "meaning": "done to prevent something unpleasant or dangerous from happening",
+   "bangla": "সতর্কতামূলক",
+   "example": "Banks took precautionary measures by suspending digital services during the cyber alert.",
+   "date": "2026-12-22",
+   "gap": 1
+  },
+  {
+   "term": "Interoperability",
+   "meaning": "the ability of computer systems or software to exchange and make use of information",
+   "bangla": "আন্তঃকার্যক্ষমতা",
+   "example": "The shutdown of banking gateways severely affected the interoperability between banks and MFS providers.",
+   "date": "2026-12-22",
+   "gap": 1
+  },
+  {
+   "term": "Impunity",
+   "meaning": "exemption from punishment or negative consequences",
+   "bangla": "শাস্তি থেকে মুক্তি",
+   "example": "Cultural events are being attacked with impunity by local groups.",
+   "date": "2026-12-20",
+   "gap": 3
+  },
+  {
+   "term": "Inception",
+   "meaning": "the starting point or beginning of an institution or activity",
+   "bangla": "শুরু বা প্রারম্ভ",
+   "example": "Since its inception, the newspaper has advocated for democratic values.",
+   "date": "2026-12-20",
+   "gap": 3
+  },
+  {
+   "term": "Prohibit",
+   "meaning": "to formally forbid something by law or rule",
+   "bangla": "নিষিদ্ধ করা",
+   "example": "Police prohibited the music event citing noise complaints.",
+   "date": "2026-12-20",
+   "gap": 3
+  },
+  {
+   "term": "Revisionism",
+   "meaning": "The act of reinterpreting or changing historical facts to suit a new narrative.",
+   "bangla": "ইতিহাস বিকৃতি",
+   "example": "We must guard against historical revisionism to preserve the truth of our independence.",
+   "date": "2026-12-16",
+   "gap": 7
+  },
+  {
+   "term": "Concessional",
+   "meaning": "Offered at a lower price or with special benefits.",
+   "bangla": "ছাড়কৃত বা বিশেষ সুবিধা",
+   "example": "The government granted a concessional duty rate to support local manufacturers.",
+   "date": "2026-12-16",
+   "gap": 7
+  },
+  {
+   "term": "Volatility",
+   "meaning": "The tendency of prices or markets to change rapidly and unpredictably.",
+   "bangla": "অস্থিরতা",
+   "example": "The central bank intervened to reduce the volatility of the dollar exchange rate.",
+   "date": "2026-12-16",
+   "gap": 7
+  }
+ ]
+}
