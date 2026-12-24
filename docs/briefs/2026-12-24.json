@@ -1,0 +1,437 @@
+{
+ "headline": "Bangladesh Bank has lowered the policy rate to 9.0% to stimulate private sector credit, despite concerns from economists about potential inflationary risks.",
+ "keyFigures": [
+  {
+   "value": "9.0%",
+   "label": "New Policy Rate"
+  },
+  {
+   "value": "7.97%",
+   "label": "Inflation, November"
+  },
+  {
+   "value": "16.12B",
+   "label": "Remittance Inflow (July-Dec 20)"
+  },
+  {
+   "value": "35%",
+   "label": "Projected fall in overseas employment"
+  },
+  {
+   "value": "Tk 100M",
+   "label": "Performance bond for bunkering license"
+  }
+ ],
+ "editorials": [
+  {
+   "title": "Development must not cost us our hills",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/development-must-not-cost-us-our-hills-4368046",
+   "source": "The Daily Star",
+   "summary": "The editorial criticizes the indiscriminate destruction of hills in Chattogram for solar power projects without environmental clearance. It highlights that recurring violations by public and private entities persist due to a lack of accountability. The authorities are urged to halt unauthorized work and ensure projects are environmentally viable before proceeding.",
+   "examUse": "Focus writing on environmental sustainability vs development."
+  },
+  {
+   "title": "Vulnerable women must not be left behind",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/vulnerable-women-must-not-be-left-behind-4367301",
+   "source": "The Daily Star",
+   "summary": "A survey reveals that over half of eligible poor households are excluded from government social protection programs like the VWBP. The exclusion is attributed to weak poverty assessments, political interference, and corruption. The government is urged to reform selection criteria and establish independent grievance systems to ensure aid reaches those most in need.",
+   "examUse": "Essay on social safety nets and poverty reduction."
+  }
+ ],
+ "news": [
+  {
+   "title": "BB lowers policy rate to 9.0pc",
+   "url": "https://thefinancialexpress.com.bd/trade/bb-lowers-policy-rate-to-90pc-to-help-boost-pvt-sector-credit-flow",
+   "source": "The Financial Express",
+   "summary": "The Monetary Policy Committee cut the policy rate by 50 basis points to stimulate the sluggish economy. Economists warn this is premature while inflation remains high.",
+   "numbers": [
+    "9.0% policy rate"
+   ]
+  },
+  {
+   "title": "Hacked funds remain inside banking channels",
+   "url": "https://thefinancialexpress.com.bd/economy/hacked-funds-remain-inside-banking-channels-central-bank-says",
+   "source": "The Financial Express",
+   "summary": "Bangladesh Bank confirmed that funds siphoned during recent cyberattacks are frozen within local banking channels. Inspection teams are auditing the affected institutions.",
+   "numbers": [
+    "14 institutions hit"
+   ]
+  },
+  {
+   "title": "Overseas employment likely to fall 35pc",
+   "url": "https://thefinancialexpress.com.bd/trade/overseas-employment-35pc-fall-likely-in-2026-despite-rising-remittance-inflow",
+   "source": "The Financial Express",
+   "summary": "RMMRU projects a significant decline in migrant workers due to market restrictions and safety concerns. Despite this, total remittance inflow has grown year-on-year.",
+   "numbers": [
+    "35% projected decline"
+   ]
+  },
+  {
+   "title": "Government opens marine fuel imports to pvt sector",
+   "url": "https://thefinancialexpress.com.bd/trade/government-opens-marine-fuel-imports-to-pvt-sector",
+   "source": "The Financial Express",
+   "summary": "The new Bunkering Policy 2026 ends the state monopoly on marine fuel, allowing private companies to import and supply fuel to vessels. This aims to turn Bangladesh into a regional bunkering hub.",
+   "numbers": [
+    "Tk 100M bond"
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "term": "Malaise",
+   "pos": "noun",
+   "meaning": "a general feeling of discomfort or a problematic condition that is hard to identify",
+   "bangla": "অস্বস্তি বা সমস্যা",
+   "synonyms": [
+    "unease",
+    "trouble"
+   ],
+   "antonyms": [
+    "well-being"
+   ],
+   "example": "Mob vigilantism has become a persistent malaise in the country.",
+   "from": "Party vigilantism must not be tolerated"
+  },
+  {
+   "term": "Arbitrary",
+   "pos": "adjective",
+   "meaning": "based on random choice rather than reason or law",
+   "bangla": "স্বেচ্ছাচারী",
+   "synonyms": [
+    "capricious",
+    "random"
+   ],
+   "antonyms": [
+    "rational"
+   ],
+   "example": "The activists engaged in arbitrary detention of citizens without legal authority.",
+   "from": "Party vigilantism must not be tolerated"
+  },
+  {
+   "term": "Siphoned",
+   "pos": "verb",
+   "meaning": "to illegally transfer money from one account to another",
+   "bangla": "অবৈধভাবে সরিয়ে নেওয়া",
+   "synonyms": [
+    "diverted",
+    "stolen"
+   ],
+   "antonyms": [],
+   "example": "Hackers siphoned funds from customer accounts during the cyberattack.",
+   "from": "Hacked funds remain inside banking channels, central bank says"
+  },
+  {
+   "term": "Accommodative",
+   "pos": "adjective",
+   "meaning": "willing to fit in with someone's wishes or needs; in policy, it means easing restrictions",
+   "bangla": "সহনশীল বা নমনীয়",
+   "synonyms": [
+    "flexible",
+    "lenient"
+   ],
+   "antonyms": [
+    "restrictive"
+   ],
+   "example": "The central bank adopted an accommodative monetary policy to boost investment.",
+   "from": "BB lowers policy rate to 9.0pc to help boost pvt sector credit flow"
+  },
+  {
+   "term": "Cognisable",
+   "pos": "adjective",
+   "meaning": "an offence for which the police can arrest without a warrant",
+   "bangla": "আমলযোগ্য (অপরাধ)",
+   "synonyms": [
+    "arrestable"
+   ],
+   "antonyms": [],
+   "example": "Citizens can only detain someone if they witness a cognisable offence.",
+   "from": "Party vigilantism must not be tolerated"
+  },
+  {
+   "term": "Vigilantism",
+   "pos": "noun",
+   "meaning": "law enforcement undertaken by a group of people without legal authority",
+   "bangla": "আইন নিজের হাতে তুলে নেওয়া",
+   "synonyms": [
+    "extrajudicial action"
+   ],
+   "antonyms": [],
+   "example": "Party vigilantism undermines the rule of law.",
+   "from": "Party vigilantism must not be tolerated"
+  },
+  {
+   "term": "Erode",
+   "pos": "verb",
+   "meaning": "to gradually destroy or wear away",
+   "bangla": "ক্ষয় করা",
+   "synonyms": [
+    "corrode",
+    "weaken"
+   ],
+   "antonyms": [
+    "strengthen"
+   ],
+   "example": "High inflation will erode the purchasing power of small depositors.",
+   "from": "BB lowers policy rate to 9.0pc to help boost pvt sector credit flow"
+  },
+  {
+   "term": "Phantom",
+   "pos": "noun",
+   "meaning": "something that seems to exist but has no physical reality",
+   "bangla": "মরীচিকা বা ছায়া",
+   "synonyms": [
+    "illusion",
+    "specter"
+   ],
+   "antonyms": [
+    "reality"
+   ],
+   "example": "The chief justice described judicial independence as a phantom.",
+   "from": "Is the government backtracking on judicial independence?"
+  },
+  {
+   "term": "Concessional",
+   "pos": "adjective",
+   "meaning": "granted as a concession, often at a lower interest rate",
+   "bangla": "সহজ শর্তযুক্ত",
+   "synonyms": [
+    "subsidized",
+    "favorable"
+   ],
+   "antonyms": [
+    "market-based"
+   ],
+   "example": "The ADB provided loans on concessional terms to support infrastructure.",
+   "from": "ADB to lend Bangladesh $5b over next 2 years"
+  },
+  {
+   "term": "Ineligible",
+   "pos": "adjective",
+   "meaning": "not having the necessary requirements to do or receive something",
+   "bangla": "অযোগ্য",
+   "synonyms": [
+    "disqualified",
+    "unqualified"
+   ],
+   "antonyms": [
+    "eligible"
+   ],
+   "example": "Many households were found ineligible for the government benefit program.",
+   "from": "Vulnerable women must not be left behind"
+  }
+ ],
+ "idioms": [
+  {
+   "phrase": "Sullied by",
+   "meaning": "damaged or stained by something negative",
+   "bangla": "কলঙ্কিত হওয়া",
+   "example": "The government's reputation must not be sullied by party vigilantism."
+  },
+  {
+   "phrase": "Left behind",
+   "meaning": "ignored or excluded from progress or support",
+   "bangla": "পিছিয়ে পড়া",
+   "example": "We must ensure that the poorest households are not left behind in development."
+  },
+  {
+   "phrase": "Fling on",
+   "meaning": "to do something quickly or without much thought",
+   "bangla": "দ্রুত কিছু করা",
+   "example": "Banks might fling on cutting deposit rates following the policy rate reduction."
+  }
+ ],
+ "oneWord": [
+  {
+   "clue": "a person who acts as a judge or authority without legal power",
+   "word": "vigilante"
+  },
+  {
+   "clue": "a person who moves to another country for work",
+   "word": "migrant"
+  },
+  {
+   "clue": "a person who is unable to pay their debts",
+   "word": "insolvent"
+  }
+ ],
+ "vocabQuiz": [
+  {
+   "q": "What is the synonym of 'Malaise'?",
+   "options": [
+    "Well-being",
+    "Unease",
+    "Strength",
+    "Certainty"
+   ],
+   "answer": 1,
+   "explain": "Malaise refers to a general feeling of discomfort or trouble."
+  },
+  {
+   "q": "What is the antonym of 'Ineligible'?",
+   "options": [
+    "Unqualified",
+    "Disqualified",
+    "Eligible",
+    "Incapable"
+   ],
+   "answer": 2,
+   "explain": "Eligible is the opposite of ineligible."
+  },
+  {
+   "q": "Which word describes an action taken without legal authority?",
+   "options": [
+    "Vigilantism",
+    "Judicial",
+    "Authoritative",
+    "Legal"
+   ],
+   "answer": 0,
+   "explain": "Vigilantism is taking law enforcement into one's own hands."
+  },
+  {
+   "q": "What does 'Erode' mean in an economic context?",
+   "options": [
+    "Increase",
+    "Build",
+    "Wear away",
+    "Stabilize"
+   ],
+   "answer": 2,
+   "explain": "Erode means to gradually diminish or wear away value."
+  },
+  {
+   "q": "Which word means 'firmly established and difficult to change' (Review Word)?",
+   "options": [
+    "Entrenched",
+    "Precarious",
+    "Elusive",
+    "Autonomy"
+   ],
+   "answer": 0,
+   "explain": "Entrenched means firmly established."
+  },
+  {
+   "q": "Which word means 'not securely held' (Review Word)?",
+   "options": [
+    "Entrenched",
+    "Precarious",
+    "Autonomy",
+    "Insolvent"
+   ],
+   "answer": 1,
+   "explain": "Precarious means dangerously likely to fall."
+  }
+ ],
+ "focus": {
+  "topic": "The Impact of Monetary Policy on Economic Stability",
+  "ideas": [
+   "The role of the policy rate in controlling inflation versus stimulating growth.",
+   "The trade-off between lowering lending rates and protecting depositor income.",
+   "Structural constraints (energy/gas) that limit the effectiveness of rate cuts.",
+   "The importance of government fiscal discipline in reducing reliance on bank borrowing.",
+   "Ensuring that monetary policy supports productive investment rather than just consumption."
+  ],
+  "openings": [
+   "Monetary policy acts as a delicate balancing act for central banks, particularly in economies struggling with both high inflation and sluggish growth.",
+   "While lowering the policy rate is often touted as a tool to reinvigorate the private sector, its success depends heavily on addressing underlying structural bottlenecks."
+  ]
+ },
+ "translations": [
+  {
+   "bn": "বাংলাদেশ ব্যাংক মুদ্রাস্ফীতি নিয়ন্ত্রণে রাখার পাশাপাশি অর্থনৈতিক প্রবৃদ্ধি অর্জনের চেষ্টা করছে।",
+   "en": "Bangladesh Bank is attempting to achieve economic growth while simultaneously keeping inflation under control."
+  },
+  {
+   "bn": "মুদ্রানীতির পরিবর্তনগুলো বেসরকারি খাতে ঋণের প্রবাহ বাড়াতে সাহায্য করবে বলে আশা করা হচ্ছে।",
+   "en": "The changes in monetary policy are expected to help increase the flow of credit to the private sector."
+  },
+  {
+   "bn": "সরকারকে অবশ্যই নিশ্চিত করতে হবে যে সামাজিক সুরক্ষা কর্মসূচির সুবিধাগুলো প্রকৃত দরিদ্রদের কাছে পৌঁছায়।",
+   "en": "The government must ensure that the benefits of social protection programs reach the truly poor."
+  }
+ ],
+ "facts": [
+  "Bangladesh Bank cut the policy rate by 50 basis points to 9.0% for the January-March 2027 quarter.",
+  "The ADB plans to provide $5.09 billion in assistance to Bangladesh over 2027 and 2028.",
+  "Bangladesh's imports of US cotton surged 76.49% in fiscal year 2025-26.",
+  "The new Bunkering Policy 2026 allows private companies to import and supply marine fuel.",
+  "Bangladesh Bank has ordered banks to audit and report financial losses from cyberattacks within two working days."
+ ],
+ "date": "2026-12-24",
+ "model": "gemini-3.1-flash-lite",
+ "notes": [],
+ "review": [
+  {
+   "term": "Unsubstantiated",
+   "meaning": "not supported or proven by evidence",
+   "bangla": "ভিত্তিহীন / প্রমাণহীন",
+   "example": "The central bank dismissed unsubstantiated rumours regarding liquidity shortages in commercial banks.",
+   "date": "2026-12-23",
+   "gap": 1
+  },
+  {
+   "term": "Autonomy",
+   "meaning": "the freedom or capacity to act independently",
+   "bangla": "স্বায়ত্তশাসন / স্বাধীনতা",
+   "example": "Editorial autonomy is essential for news agencies to deliver objective reporting.",
+   "date": "2026-12-23",
+   "gap": 1
+  },
+  {
+   "term": "Elusive",
+   "meaning": "difficult to find, achieve, or catch",
+   "bangla": "ধরা-ছোঁয়ার বাইরে / দুষ্প্রাপ্য",
+   "example": "Achieving double-digit revenue growth remained elusive due to ongoing supply chain bottlenecks.",
+   "date": "2026-12-23",
+   "gap": 1
+  },
+  {
+   "term": "Bifurcation",
+   "meaning": "The division of something into two branches or parts",
+   "bangla": "দ্বিখণ্ডন",
+   "example": "The government is fast-tracking the bifurcation of the NBR into policy and administration wings.",
+   "date": "2026-12-21",
+   "gap": 3
+  },
+  {
+   "term": "Insolvent",
+   "meaning": "Unable to pay one's debts",
+   "bangla": "দেউলিয়া",
+   "example": "The government will no longer use public funds to bail out insolvent banks.",
+   "date": "2026-12-21",
+   "gap": 3
+  },
+  {
+   "term": "Misappropriated",
+   "meaning": "Dishonestly or unfairly taken for one's own use",
+   "bangla": "আত্মসাৎকৃত",
+   "example": "Funds were misappropriated through various loan irregularities in the banking sector.",
+   "date": "2026-12-21",
+   "gap": 3
+  },
+  {
+   "term": "Entrenched",
+   "meaning": "firmly established and difficult to change",
+   "bangla": "সুপ্রতিষ্ঠিত",
+   "example": "The economic slowdown has become entrenched, making recovery difficult.",
+   "date": "2026-12-17",
+   "gap": 7
+  },
+  {
+   "term": "Discretion",
+   "meaning": "the freedom to decide what should be done in a particular situation",
+   "bangla": "বিবেচনাধীন ক্ষমতা",
+   "example": "The central bank granted banks more discretion over large loan approvals.",
+   "date": "2026-12-17",
+   "gap": 7
+  },
+  {
+   "term": "Precarious",
+   "meaning": "not securely held or in position; dangerously likely to fall or collapse",
+   "bangla": "ঝুঁকিপূর্ণ",
+   "example": "Bangladesh's water security is in a precarious state without a new treaty.",
+   "date": "2026-12-17",
+   "gap": 7
+  }
+ ]
+}
