@@ -1,0 +1,486 @@
+{
+ "headline": "Bangladesh Bank enforces strict cybersecurity protocols and appoints observers to 15 banks, while ADB plans $5.09 billion in loans for Bangladesh over the next two years.",
+ "keyFigures": [
+  {
+   "value": "$34.31 billion",
+   "label": "Gross forex reserves, Dec 24"
+  },
+  {
+   "value": "$29.26 billion",
+   "label": "Forex reserves under IMF BPM6"
+  },
+  {
+   "value": "$5.09 billion",
+   "label": "Planned ADB financing, 2027-28"
+  },
+  {
+   "value": "21.48%",
+   "label": "Import value growth, Jul-Nov FY27"
+  },
+  {
+   "value": "Tk 54 crore",
+   "label": "Stolen money in cyberattacks across 5 entities"
+  }
+ ],
+ "editorials": [
+  {
+   "title": "Our workforce must be future-ready",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/our-workforce-must-be-future-ready-4365551",
+   "source": "The Daily Star",
+   "summary": "The WEF Future of Jobs Report projects major workforce disruptions from automation and artificial intelligence, requiring 40 percent of core worker skills to change by 2032. Bangladesh faces a widening mismatch between job seekers and actual job creation, leaving roughly 86 lakh young people disengaged from education or employment. To mitigate these threats, the nation must modernize educational curricula, expand vocational training, and diversify production beyond the readymade garment sector.",
+   "examUse": "Essays on human capital development, automation impact on employment, and economic diversification strategies."
+  },
+  {
+   "title": "To fight off the hackers, our banks need more than an off switch",
+   "url": "https://www.thedailystar.net/opinion/views/news/fight-the-hackers-our-banks-need-more-switch-4368916",
+   "source": "The Daily Star",
+   "summary": "In response to a wave of cyberattacks, over 30 Bangladeshi banks temporarily shut down online portals, exposing deep technical vulnerabilities within the financial sector. While isolating systems is a standard initial defense, financial institutions fail to fix core issues such as legacy software, weak passwords, and undertrained technology teams. Central bank studies show that banks spend less than eight percent of IT budgets on security, making complete infrastructure upgrades and strict compliance essential.",
+   "examUse": "Focus writing on cybersecurity in banking, digital financial service risks, and IT governance."
+  },
+  {
+   "title": "Why should ordinary people suffer due to AL men's vandalism?",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/why-should-ordinary-people-suffer-due-al-mens-vandalism-4368766",
+   "source": "The Daily Star",
+   "summary": "Recent political blockades and public infrastructure damage caused by banned political activists have severely disrupted regional transport and local commerce. Such destructive tactics compound public suffering caused by high inflation and broader macroeconomic strains. Authorities must enforce law and order through official intelligence and legal mechanisms rather than relying on party vigilantism.",
+   "examUse": "Essays on political stability, economic fallout from supply chain disruptions, and rule of law."
+  }
+ ],
+ "news": [
+  {
+   "title": "Jul-Nov imports rise over 21pc amid midyear momentum",
+   "url": "https://thefinancialexpress.com.bd/bangladesh/jul-nov-imports-rise-over-21pc-amid-midyear-momentum",
+   "source": "The Financial Express",
+   "summary": "Bangladesh's import payments climbed by 21.48 percent to $34.21 billion during July-November of FY27, driven mainly by higher purchases of petroleum and consumer items ahead of Ramadan. Fresh import orders also surged by 27.63 percent to reach $38.36 billion. Central bank officials expect import expenses to abate starting January 2027 as global commodity prices soften.",
+   "numbers": [
+    "$34.21 billion imports Jul-Nov FY27",
+    "21.48% import value growth",
+    "$38.36 billion LC openings"
+   ]
+  },
+  {
+   "title": "BB appoints observers at 15 banks to strengthen oversight",
+   "url": "https://thefinancialexpress.com.bd/trade/bb-appoints-observers-at-15-banks-to-strengthen-oversight",
+   "source": "The Financial Express",
+   "summary": "Bangladesh Bank has assigned executive directors and directors as observers to 15 commercial banks to improve operational governance and board oversight. Effective December 27, these assigned officials will participate in board, executive, and audit committee meetings across target institutions including BASIC Bank, Agrani Bank, and Janata Bank. The initiative combines new observer assignments with a reshuffle of existing supervisory personnel.",
+   "numbers": [
+    "15 banks receiving observers"
+   ]
+  },
+  {
+   "title": "BB keeps digital banking restrictions until full cyber security clearance",
+   "url": "https://thefinancialexpress.com.bd/economy/bb-keeps-digital-banking-restrictions-until-full-cyber-security-clearance",
+   "source": "The Financial Express",
+   "summary": "The central bank announced that digital banking services will not be fully restored until the National Cyber Security Agency grants complete security clearance. Officials noted that 14 financial institutions faced cyberattack attempts, though customer deposits remain safe. Banks are permitted to relaunch digital services in phases after verifying the safety of their individual systems.",
+   "numbers": [
+    "14 target financial institutions",
+    "100% security clearance required"
+   ]
+  },
+  {
+   "title": "ADB to lend Bangladesh $5b over next 2 years, 54% at market-based rates",
+   "url": "https://www.tbsnews.net/economy/adb-lend-bangladesh-5b-over-next-2-years-54-market-based-rates-1641571",
+   "source": "The Business Standard",
+   "summary": "The Asian Development Bank plans to disburse $5.09 billion in loans and grants to Bangladesh for 33 projects during 2027 and 2028. Market-based interest rate loans will comprise 54.38 percent of the total lending package, while the remainder will consist of concessional capital resources. The financing will target key sectors including transportation, power and energy, agriculture, and economic reforms.",
+   "numbers": [
+    "$5.09 billion ADB loan package",
+    "54.38% market-based loans",
+    "33 projects targeted"
+   ]
+  },
+  {
+   "title": "BSEC clears gold, silver, palm oil for Bangladesh’s first commodity futures market",
+   "url": "https://thefinancialexpress.com.bd/stock/bsec-clears-gold-silver-palm-oil-for-bangladeshs-first-commodity-futures-market",
+   "source": "The Financial Express",
+   "summary": "The Bangladesh Securities and Exchange Commission approved gold, silver, and crude palm oil as underlying assets for cash-settled futures contracts. The Chittagong Stock Exchange aims to initiate commodity derivatives trading by late February 2027. The regulator also mandated that the exchange establish logistical infrastructure for physical delivery futures contracts in the future.",
+   "numbers": [
+    "3 underlying commodities approved",
+    "Feb 2027 CX launch target",
+    "30 commodity brokers target"
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "term": "Spate",
+   "pos": "noun",
+   "meaning": "a sudden large number of similar events occurring in a short time",
+   "bangla": "আকস্মিক প্রাচুর্য বা ঢল",
+   "synonyms": [
+    "surge",
+    "deluge",
+    "outpouring"
+   ],
+   "antonyms": [
+    "dearth",
+    "trickle"
+   ],
+   "example": "The banking sector faced a sudden spate of cyber breaches over the past week.",
+   "from": "To fight off the hackers, our banks need more than an off switch"
+  },
+  {
+   "term": "Subversive",
+   "pos": "adjective",
+   "meaning": "seeking or intended to disrupt or overthrow an established system",
+   "bangla": "ধ্বংসাত্মক বা সরকার-বিরোধী",
+   "synonyms": [
+    "disruptive",
+    "seditious",
+    "insurgent"
+   ],
+   "antonyms": [
+    "loyal",
+    "supportive"
+   ],
+   "example": "Law enforcement agencies were alerted to prevent subversive activities targeting major highways.",
+   "from": "Why should ordinary people suffer due to AL men's vandalism?"
+  },
+  {
+   "term": "Vehemently",
+   "pos": "adverb",
+   "meaning": "in a forceful, passionate, or intense manner",
+   "bangla": "প্রবলভাবে বা তীব্রভাবে",
+   "synonyms": [
+    "intensely",
+    "forcefully",
+    "fervently"
+   ],
+   "antonyms": [
+    "mildly",
+    "indifferently"
+   ],
+   "example": "Business leaders vehemently criticized blockades that halted internal trade.",
+   "from": "Why should ordinary people suffer due to AL men's vandalism?"
+  },
+  {
+   "term": "Pragmatically",
+   "pos": "adverb",
+   "meaning": "in a sensible, realistic, and practical way",
+   "bangla": "ব্যবহারিক বা বাস্তবসম্মতভাবে",
+   "synonyms": [
+    "practically",
+    "realistically",
+    "sensibly"
+   ],
+   "antonyms": [
+    "idealistically",
+    "impractically"
+   ],
+   "example": "Policymakers must act pragmatically to upgrade technical training programs for the future workforce.",
+   "from": "Our workforce must be future-ready"
+  },
+  {
+   "term": "Asymmetry",
+   "pos": "noun",
+   "meaning": "lack of equality or equivalence between two parts or aspects",
+   "bangla": "অসমতা বা বৈষম্য",
+   "synonyms": [
+    "imbalance",
+    "disproportion",
+    "unevenness"
+   ],
+   "antonyms": [
+    "symmetry",
+    "balance",
+    "equality"
+   ],
+   "example": "The asymmetry between quick deposit rate cuts and slow lending rate drops harms ordinary savers.",
+   "from": "Policy rate cut: Depositors stand to lose"
+  },
+  {
+   "term": "Assayer",
+   "pos": "noun",
+   "meaning": "a person or entity that tests metals or commodities to assess their quality and purity",
+   "bangla": "ধাতু বা পণ্যের মান পরীক্ষক",
+   "synonyms": [
+    "tester",
+    "analyst",
+    "evaluator"
+   ],
+   "antonyms": [],
+   "example": "A functional commodity exchange requires licensed assayers to verify physical goods.",
+   "from": "BSEC clears gold, silver, palm oil for Bangladesh’s first commodity futures market"
+  },
+  {
+   "term": "Thwart",
+   "pos": "verb",
+   "meaning": "to prevent someone from accomplishing a goal or plan",
+   "bangla": "ব্যর্থ করা বা প্রতিহত করা",
+   "synonyms": [
+    "foil",
+    "frustrate",
+    "block"
+   ],
+   "antonyms": [
+    "assist",
+    "facilitate"
+   ],
+   "example": "Robust security protocols helped several commercial banks thwart unauthorized login attempts.",
+   "from": "BB keeps digital banking restrictions until full cyber security clearance"
+  },
+  {
+   "term": "Alienate",
+   "pos": "verb",
+   "meaning": "to cause someone to feel isolated or hostile",
+   "bangla": "বিচ্ছিন্ন করে তোলা",
+   "synonyms": [
+    "estrange",
+    "isolate",
+    "distance"
+   ],
+   "antonyms": [
+    "endear",
+    "unite"
+   ],
+   "example": "Violent street tactics only serve to alienate the general public from political causes.",
+   "from": "Why should ordinary people suffer due to AL men's vandalism?"
+  },
+  {
+   "term": "Repatriated",
+   "pos": "verb",
+   "meaning": "sent back to one's own country, such as earnings or funds",
+   "bangla": "নিজ দেশে ফেরত আনা",
+   "synonyms": [
+    "returned",
+    "remitted",
+    "restored"
+   ],
+   "antonyms": [
+    "exported",
+    "outflowed"
+   ],
+   "example": "Jute exporters may receive cash incentives if proceeds are repatriated through banking channels.",
+   "from": "Jute exporters to get cash incentives even if proceeds come from third countries: BB"
+  },
+  {
+   "term": "Unutilised",
+   "pos": "adjective",
+   "meaning": "not put to practical use or remaining unspent",
+   "bangla": "অব্যবহৃত",
+   "synonyms": [
+    "unused",
+    "unspent",
+    "idle"
+   ],
+   "antonyms": [
+    "utilized",
+    "spent"
+   ],
+   "example": "Regulators penalized companies that kept millions of taka in unutilised IPO funds for years.",
+   "from": "BSEC extends IPO fund deadline for Aman Cotton, rejects two others"
+  }
+ ],
+ "idioms": [
+  {
+   "phrase": "Squeezed from both sides",
+   "meaning": "facing simultaneous pressure or economic burdens from two different sources",
+   "bangla": "উভয় সংকট বা দ্বিমুখী চাপের মুখে পড়া",
+   "example": "Ordinary depositors are squeezed from both sides by rising living costs and declining interest rates."
+  },
+  {
+   "phrase": "In a tight spot",
+   "meaning": "in a difficult, problematic, or stressful situation",
+   "bangla": "কঠিন বা বিপদের পরিস্থিতিতে থাকা",
+   "example": "RMG manufacturers found themselves in a tight spot while trying to disburse worker wages on time."
+  },
+  {
+   "phrase": "Stem the tide",
+   "meaning": "to stop or contain the spread of something harmful or unwelcome",
+   "bangla": "কোন খারাপ কিছুর প্রবাহ থামানো",
+   "example": "The central bank introduced strict cybersecurity guidelines to stem the tide of unauthorized transactions."
+  }
+ ],
+ "oneWord": [
+  {
+   "clue": "a person or organization that tests and evaluates the composition and purity of metals or commodities",
+   "word": "assayer"
+  },
+  {
+   "clue": "a financial agreement where contracts to buy or sell commodities at a future date are settled in money rather than physical delivery",
+   "word": "cash-settled futures market"
+  },
+  {
+   "clue": "the return of financial assets, earnings, or currency back to one's home nation",
+   "word": "repatriation"
+  }
+ ],
+ "vocabQuiz": [
+  {
+   "q": "What is the synonym of 'Spate' as used in recent financial headlines?",
+   "options": [
+    "Trickle",
+    "Surge",
+    "Deficit",
+    "Stagnation"
+   ],
+   "answer": 1,
+   "explain": "'Spate' means a sudden surge or large outpouring of events."
+  },
+  {
+   "q": "Which of the following is an ANTONYM of 'Thwart'?",
+   "options": [
+    "Foil",
+    "Baffle",
+    "Block",
+    "Facilitate"
+   ],
+   "answer": 3,
+   "explain": "'Thwart' means to block or defeat; 'facilitate' means to assist or make easy."
+  },
+  {
+   "q": "What does the phrase 'Squeezed from both sides' mean in an economic context?",
+   "options": [
+    "Facing dual financial pressures or hardships",
+    "Earning high returns on equity",
+    "Receiving subsidies from two sources",
+    "Selling assets at double market price"
+   ],
+   "answer": 0,
+   "explain": "It refers to suffering simultaneous economic pressures from two distinct ends."
+  },
+  {
+   "q": "What does 'Asymmetry' mean in relation to banking policy interest rates?",
+   "options": [
+    "Equal adjustment of deposit and lending rates",
+    "Complete removal of interest rate caps",
+    "Imbalance between fast deposit rate drops and slow lending rate cuts",
+    "Government takeover of commercial banks"
+   ],
+   "answer": 2,
+   "explain": "In banking, asymmetry describes an uneven or disproportionate rate adjustment between deposits and loans."
+  },
+  {
+   "q": "REVIEW WORD: Select the correct meaning of 'Malaise'.",
+   "options": [
+    "A general feeling of discomfort or an ill-defined problematic condition",
+    "A temporary surge in stock market capital",
+    "A legally binding contract between banks",
+    "A sudden inflow of foreign direct investment"
+   ],
+   "answer": 0,
+   "explain": "'Malaise' refers to an unspecific feeling of illness, discomfort, or systemic trouble."
+  },
+  {
+   "q": "REVIEW WORD: Which word is an ANTONYM for 'Discrepancy'?",
+   "options": [
+    "Inconsistency",
+    "Variance",
+    "Consistency",
+    "Divergence"
+   ],
+   "answer": 2,
+   "explain": "'Discrepancy' means a lack of compatibility or difference; 'consistency' means agreement or uniformity."
+  }
+ ],
+ "focus": {
+  "topic": "Managing Cybersecurity Risks and Strengthening Governance in Bangladesh's Banking Sector",
+  "ideas": [
+   "Recent coordinated cyber incidents targeting over 14 financial entities highlight critical vulnerabilities in legacy IT software and infrastructure.",
+   "Temporary operational measures, such as disabling online platforms, cannot replace continuous security monitoring and comprehensive system upgrades.",
+   "Bangladesh Bank's appointment of observers to 15 commercial banks underscores the imperative for stronger board oversight and risk governance.",
+   "Low capital allocation for IT auditing and cybersecurity training leaves financial institutions vulnerable to evolving artificial intelligence threats.",
+   "Establishing robust cybersecurity frameworks and enforcing regulatory compliance are vital to maintaining public trust in digital financial systems."
+  ],
+  "openings": [
+   "The recent surge in coordinated cyber attacks across Bangladesh's financial sector demonstrates that technological adoption without resilient cybersecurity infrastructure poses severe systemic risks to national financial stability.",
+   "Building a trustworthy banking system requires transitioning from temporary reactive measures toward institutionalized IT governance, mandatory cybersecurity audits, and proactive risk management."
+  ]
+ },
+ "translations": [
+  {
+   "bn": "কেন্দ্রীয় ব্যাংক সাম্প্রতিক সাইবার হামলার ক্ষতি নিরীক্ষা করে দুই কার্যদিবসের মধ্যে প্রতিবেদন জমা দিতে ব্যাংকগুলোকে নির্দেশ দিয়েছে।",
+   "en": "The central bank has directed banks to audit the financial losses caused by recent cyberattacks and submit a report within two working days."
+  },
+  {
+   "bn": "পণ্য বিনিময় বাজারে লেনদেন চালুর লক্ষ্যে বিএসইসি সোনা, রূপা এবং অপরিশোধিত পাম তেলকে ফিউচার মার্কেটের অনুমোদন দিয়েছে।",
+   "en": "The BSEC has approved gold, silver, and crude palm oil for the futures market to facilitate trading in the commodity exchange."
+  },
+  {
+   "bn": "পোশাক খাতের শ্রমিকদের বেতন ভাতা মেটাতে বাংলাদেশ ব্যাংক সাত শতাংশ সুদে বিশেষ ঋণ সুবিধা চালু করেছে।",
+   "en": "Bangladesh Bank has introduced a special loan facility at a seven percent interest rate to help the garment sector pay workers' wages and allowances."
+  }
+ ],
+ "facts": [
+  "Gross foreign exchange reserves of Bangladesh stood at $34.31 billion as of December 24, 2026.",
+  "Foreign exchange reserves under the IMF BPM6 formula stood at $29.26 billion as of December 24, 2026.",
+  "The Asian Development Bank plans to disburse $5.09 billion in assistance to Bangladesh for 33 projects in 2027-2028.",
+  "Import settlement values in Bangladesh grew by 21.48 percent to $34.21 billion during July-November of FY27.",
+  "Bangladesh Bank appointed observers to 15 commercial banks to strengthen governance and operational oversight."
+ ],
+ "date": "2026-12-25",
+ "model": "gemini-3.5-flash",
+ "notes": [],
+ "review": [
+  {
+   "term": "Malaise",
+   "meaning": "a general feeling of discomfort or a problematic condition that is hard to identify",
+   "bangla": "অস্বস্তি বা সমস্যা",
+   "example": "Mob vigilantism has become a persistent malaise in the country.",
+   "date": "2026-12-24",
+   "gap": 1
+  },
+  {
+   "term": "Arbitrary",
+   "meaning": "based on random choice rather than reason or law",
+   "bangla": "স্বেচ্ছাচারী",
+   "example": "The activists engaged in arbitrary detention of citizens without legal authority.",
+   "date": "2026-12-24",
+   "gap": 1
+  },
+  {
+   "term": "Siphoned",
+   "meaning": "to illegally transfer money from one account to another",
+   "bangla": "অবৈধভাবে সরিয়ে নেওয়া",
+   "example": "Hackers siphoned funds from customer accounts during the cyberattack.",
+   "date": "2026-12-24",
+   "gap": 1
+  },
+  {
+   "term": "Syphoned",
+   "meaning": "to illegally or secretly move money from one place to another",
+   "bangla": "সরিয়ে ফেলা",
+   "example": "Hackers syphoned money from several customer accounts using AI-driven cyberattacks.",
+   "date": "2026-12-22",
+   "gap": 3
+  },
+  {
+   "term": "Precautionary",
+   "meaning": "done to prevent something unpleasant or dangerous from happening",
+   "bangla": "সতর্কতামূলক",
+   "example": "Banks took precautionary measures by suspending digital services during the cyber alert.",
+   "date": "2026-12-22",
+   "gap": 3
+  },
+  {
+   "term": "Interoperability",
+   "meaning": "the ability of computer systems or software to exchange and make use of information",
+   "bangla": "আন্তঃকার্যক্ষমতা",
+   "example": "The shutdown of banking gateways severely affected the interoperability between banks and MFS providers.",
+   "date": "2026-12-22",
+   "gap": 3
+  },
+  {
+   "term": "Imperative",
+   "meaning": "Crucial or essential",
+   "bangla": "অপরিহার্য",
+   "example": "It is imperative that the central bank ensures transparency in foreign exchange auctions.",
+   "date": "2026-12-18",
+   "gap": 7
+  },
+  {
+   "term": "Dwindling",
+   "meaning": "Gradually diminishing in size or amount",
+   "bangla": "হ্রাসমান",
+   "example": "The country is seeking new gas exploration to address dwindling local reserves.",
+   "date": "2026-12-18",
+   "gap": 7
+  },
+  {
+   "term": "Discrepancy",
+   "meaning": "A lack of compatibility or similarity between two facts",
+   "bangla": "অসামঞ্জস্য",
+   "example": "There was a clear discrepancy between the reported fuel consumption and the actual distance covered by the buses.",
+   "date": "2026-12-18",
+   "gap": 7
+  }
+ ]
+}
