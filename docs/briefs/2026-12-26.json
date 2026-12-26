@@ -1,0 +1,439 @@
+{
+ "headline": "Bangladesh Bank intensifies oversight of the banking sector amid a wave of coordinated cyberattacks and economic challenges.",
+ "keyFigures": [
+  {
+   "value": "9%",
+   "label": "New Policy Rate"
+  },
+  {
+   "value": "Tk 649 billion",
+   "label": "Subsidy spending (mid-Dec)"
+  },
+  {
+   "value": "$16.12b",
+   "label": "Remittance (July-Dec 20)"
+  },
+  {
+   "value": "Tk 54cr",
+   "label": "Total stolen in cyberattacks"
+  },
+  {
+   "value": "21.3%",
+   "label": "Remittance decline (first 20 days Dec)"
+  }
+ ],
+ "editorials": [
+  {
+   "title": "We have to rethink labour migration",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/we-have-rethink-labour-migration-4369551",
+   "source": "The Daily Star",
+   "summary": "Overseas labour migration is projected to fall by over 35 percent this year due to stricter recruitment rules and geopolitical issues. The sector suffers from a lack of skilled workers and rising recruitment fraud despite an increasing number of agencies. The government must invest in demand-driven training and improve regulatory oversight to protect migrant workers.",
+   "examUse": "Essay on 'Migration and Economy' or 'Challenges in the Labour Market'"
+  },
+  {
+   "title": "How long must we wait for clean air?",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/how-long-must-we-wait-clean-air-4369421",
+   "source": "The Daily Star",
+   "summary": "Decades of public expenditure on air pollution control have failed to yield results, with projects frequently suffering from institutional weaknesses and procurement irregularities. Air pollution remains a severe health crisis, causing significant premature deaths and economic losses equivalent to over 8 percent of GDP. Authorities must enforce environmental regulations strictly and ensure project accountability.",
+   "examUse": "Focus writing on 'Environmental Sustainability' or 'Public Health Policy'"
+  }
+ ],
+ "news": [
+  {
+   "title": "BB seeks cyberattack loss reports from banks within 2 days",
+   "url": "https://www.tbsnews.net/economy/banking/bb-seeks-cyberattack-loss-reports-banks-within-2-days-1641541",
+   "source": "The Business Standard",
+   "summary": "Bangladesh Bank has ordered scheduled banks to audit and report financial losses from recent AI-coordinated cyberattacks. Fourteen institutions have been targeted, with investigations focusing on security gaps and recovery of siphoned funds.",
+   "numbers": [
+    "14 banks affected"
+   ]
+  },
+  {
+   "title": "Subsidy spending overruns annual allocation in just 5.5 months",
+   "url": "",
+   "source": "The Financial Express",
+   "summary": "Government subsidy spending has already exceeded the annual budget due to high import costs for LNG and electricity. The finance ministry is cutting the Annual Development Programme to cover the deficit.",
+   "numbers": [
+    "Tk 649b spent"
+   ]
+  },
+  {
+   "title": "BB appoints observers to 15 banks, reshuffles officials",
+   "url": "https://www.tbsnews.net/economy/banking/bb-appoints-observers-15-banks-reshuffles-officials-1642276",
+   "source": "The Business Standard",
+   "summary": "To strengthen management oversight, Bangladesh Bank has assigned senior officials as observers to 15 banks. These observers will monitor board meetings and audit committees.",
+   "numbers": [
+    "15 banks"
+   ]
+  },
+  {
+   "title": "Policy rate cut 'unrealistic', 'premature'",
+   "url": "https://www.tbsnews.net/economy/banking/policy-rate-cut-unrealistic-premature-1641396",
+   "source": "The Business Standard",
+   "summary": "Economists have criticized the central bank's decision to cut the policy rate to 9 percent, arguing it could fuel inflation. They suggest that structural constraints, not interest rates, are the main barrier to private credit.",
+   "numbers": [
+    "9% policy rate"
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "term": "Apathy",
+   "pos": "noun",
+   "meaning": "lack of interest, enthusiasm, or concern",
+   "bangla": "উদাসীনতা",
+   "synonyms": [
+    "indifference",
+    "unconcern"
+   ],
+   "antonyms": [
+    "interest"
+   ],
+   "example": "Public apathy toward environmental regulations allows pollution to continue unchecked.",
+   "from": "The indignities we carry across borders"
+  },
+  {
+   "term": "Siphoned",
+   "pos": "verb",
+   "meaning": "to draw off or transfer money illegally",
+   "bangla": "অবৈধভাবে সরিয়ে নেওয়া",
+   "synonyms": [
+    "embezzled",
+    "drained"
+   ],
+   "antonyms": [],
+   "example": "Hackers siphoned millions from the bank's digital accounts.",
+   "from": "BB seeks cyberattack loss reports from banks within 2 days"
+  },
+  {
+   "term": "Complacency",
+   "pos": "noun",
+   "meaning": "a feeling of smug or uncritical satisfaction with oneself",
+   "bangla": "আত্মতুষ্টি",
+   "synonyms": [
+    "smugness",
+    "self-satisfaction"
+   ],
+   "antonyms": [
+    "dissatisfaction"
+   ],
+   "example": "The finance minister warned that there is no room for complacency regarding cybersecurity.",
+   "from": "No major crisis in banking sector: Finance minister"
+  },
+  {
+   "term": "Premature",
+   "pos": "adjective",
+   "meaning": "occurring or done before the usual or proper time",
+   "bangla": "অকাল",
+   "synonyms": [
+    "untimely",
+    "hasty"
+   ],
+   "antonyms": [
+    "timely"
+   ],
+   "example": "Economists argued that the policy rate cut was premature given the current inflation rate.",
+   "from": "Policy rate cut 'unrealistic', 'premature'"
+  },
+  {
+   "term": "Remit",
+   "pos": "verb",
+   "meaning": "to send money in payment",
+   "bangla": "টাকা পাঠানো",
+   "synonyms": [
+    "dispatch",
+    "transmit"
+   ],
+   "antonyms": [],
+   "example": "Expatriates remit billions of dollars annually to support the national economy.",
+   "from": "Remittance inflow reaches $16.12b so far in FY27"
+  },
+  {
+   "term": "Viability",
+   "pos": "noun",
+   "meaning": "the ability to work successfully or survive",
+   "bangla": "কার্যক্ষমতা",
+   "synonyms": [
+    "feasibility",
+    "sustainability"
+   ],
+   "antonyms": [
+    "infeasibility"
+   ],
+   "example": "Banks are conducting viability checks before lending to struggling factories.",
+   "from": "Governor urges financing to prevent RMG factory closures; banks cautious"
+  },
+  {
+   "term": "Discrepancy",
+   "pos": "noun",
+   "meaning": "a lack of compatibility or similarity between two facts",
+   "bangla": "অমিল",
+   "synonyms": [
+    "inconsistency",
+    "mismatch"
+   ],
+   "antonyms": [
+    "consistency"
+   ],
+   "example": "The tax authority is investigating the discrepancy between declared and actual assets.",
+   "from": "As income tax filing goes digital, how should we treat past undeclared assets?"
+  },
+  {
+   "term": "Escalating",
+   "pos": "adjective",
+   "meaning": "increasing rapidly in intensity or extent",
+   "bangla": "ক্রমবর্ধমান",
+   "synonyms": [
+    "mounting",
+    "intensifying"
+   ],
+   "antonyms": [
+    "decreasing"
+   ],
+   "example": "Escalating political violence has rattled investor confidence in the stock market.",
+   "from": "WEEKLY MARKET REVIEW: Stocks lose steam as political unrest, digital disruptions rattle investors"
+  },
+  {
+   "term": "Stipulated",
+   "pos": "adjective",
+   "meaning": "demanded or specified as part of an agreement",
+   "bangla": "শর্তযুক্ত",
+   "synonyms": [
+    "specified",
+    "required"
+   ],
+   "antonyms": [],
+   "example": "The bank must follow the stipulated guidelines for Islamic financing.",
+   "from": "BB issues new guidelines on Bai-Murabahah financing"
+  },
+  {
+   "term": "Prohibit",
+   "pos": "verb",
+   "meaning": "to formally forbid something by law or rule",
+   "bangla": "নিষিদ্ধ করা",
+   "synonyms": [
+    "ban",
+    "forbid"
+   ],
+   "antonyms": [
+    "allow"
+   ],
+   "example": "The central bank does not prohibit banks from lending, provided they follow risk management rules.",
+   "from": "BB issues new guidelines on Bai-Murabahah financing"
+  }
+ ],
+ "idioms": [
+  {
+   "phrase": "On the sidelines",
+   "meaning": "not actively involved in an activity",
+   "bangla": "বাইরে থেকে দেখা",
+   "example": "Many investors remained on the sidelines until the political situation stabilized."
+  },
+  {
+   "phrase": "Lose steam",
+   "meaning": "to lose energy or momentum",
+   "bangla": "গতি হারানো",
+   "example": "The stock market rally began to lose steam due to digital disruptions."
+  },
+  {
+   "phrase": "Brushed aside",
+   "meaning": "to ignore or treat as unimportant",
+   "bangla": "উপেক্ষা করা",
+   "example": "The allegations of police misconduct cannot be brushed aside as minor incidents."
+  }
+ ],
+ "oneWord": [
+  {
+   "clue": "A person who is sent to a foreign country to represent their government",
+   "word": "Envoy"
+  },
+  {
+   "clue": "The act of officially cancelling or postponing a debt or obligation",
+   "word": "Remission"
+  },
+  {
+   "clue": "A person who is legally responsible for managing property or money for someone else",
+   "word": "Trustee"
+  }
+ ],
+ "vocabQuiz": [
+  {
+   "q": "What is the synonym of 'Apathy'?",
+   "options": [
+    "Enthusiasm",
+    "Indifference",
+    "Concern",
+    "Passion"
+   ],
+   "answer": 1,
+   "explain": "Apathy means a lack of interest or concern."
+  },
+  {
+   "q": "Choose the correct meaning of 'Lose steam'.",
+   "options": [
+    "To gain speed",
+    "To become very profitable",
+    "To lose momentum",
+    "To start a new project"
+   ],
+   "answer": 2,
+   "explain": "To lose steam means to lose energy or progress."
+  },
+  {
+   "q": "What is the antonym of 'Premature'?",
+   "options": [
+    "Hasty",
+    "Untimely",
+    "Timely",
+    "Early"
+   ],
+   "answer": 2,
+   "explain": "Premature means early; timely means at the right time."
+  },
+  {
+   "q": "Fill in the blank: The government must not remain ______ about the rising cyber threats.",
+   "options": [
+    "Complacent",
+    "Vigilant",
+    "Active",
+    "Concerned"
+   ],
+   "answer": 0,
+   "explain": "Complacent means feeling uncritical satisfaction, which is dangerous here."
+  },
+  {
+   "q": "What is the meaning of 'Spate' (Review Word)?",
+   "options": [
+    "A small amount",
+    "A sudden large number of events",
+    "A peaceful period",
+    "A legal document"
+   ],
+   "answer": 1,
+   "explain": "Spate refers to a sudden surge of similar events."
+  },
+  {
+   "q": "What is the meaning of 'Disparity' (Review Word)?",
+   "options": [
+    "Equality",
+    "Similarity",
+    "A great difference",
+    "Agreement"
+   ],
+   "answer": 2,
+   "explain": "Disparity refers to a significant inequality or difference."
+  }
+ ],
+ "focus": {
+  "topic": "The Challenges of Digital Transformation in Bangladesh's Banking Sector",
+  "ideas": [
+   "The rapid integration of digital technology in banking has increased efficiency but also exposed systemic vulnerabilities.",
+   "Recent coordinated cyberattacks highlight the critical need for robust cybersecurity infrastructure and forensic capabilities.",
+   "Digital tax filing is a positive step, but it must be supported by public awareness and clear policies for handling past asset discrepancies.",
+   "The central bank's role in appointing observers is essential for maintaining oversight, but banks must also take internal responsibility for their operational failures.",
+   "Balancing digital growth with financial stability remains the primary challenge for the monetary authority."
+  ],
+  "openings": [
+   "As Bangladesh accelerates its transition toward a digital economy, the banking sector faces a dual challenge: embracing technological innovation while fortifying its defenses against sophisticated cyber threats.",
+   "The recent wave of cyberattacks on financial institutions serves as a stark reminder that digital transformation, while essential for economic progress, requires rigorous oversight and proactive risk management."
+  ]
+ },
+ "translations": [
+  {
+   "bn": "সরকার সাইবার নিরাপত্তা নিশ্চিত করতে ব্যাংকগুলোকে কঠোর নির্দেশ দিয়েছে।",
+   "en": "The government has issued strict directives to banks to ensure cybersecurity."
+  },
+  {
+   "bn": "মুদ্রাস্ফীতি নিয়ন্ত্রণে না আসা পর্যন্ত নীতি সুদহার কমানো ঝুঁকিপূর্ণ হতে পারে।",
+   "en": "Reducing the policy rate could be risky until inflation is brought under control."
+  },
+  {
+   "bn": "প্রবাসীদের পাঠানো রেমিট্যান্স দেশের অর্থনীতিতে গুরুত্বপূর্ণ ভূমিকা পালন করে।",
+   "en": "Remittances sent by expatriates play a crucial role in the country's economy."
+  }
+ ],
+ "facts": [
+  "Bangladesh Bank has cut the repo rate to 9 percent for the January-March 2027 quarter.",
+  "The government has spent Tk 649 billion on subsidies in the first 5.5 months of the fiscal year.",
+  "Beximco Green Sukuk tenure has been extended until 2032 to facilitate repayment.",
+  "Fourteen financial institutions in Bangladesh have been targeted by recent cyberattacks.",
+  "Remittance inflow reached $16.12 billion between July and December 20, 2026."
+ ],
+ "date": "2026-12-26",
+ "model": "gemini-3.1-flash-lite",
+ "notes": [],
+ "review": [
+  {
+   "term": "Spate",
+   "meaning": "a sudden large number of similar events occurring in a short time",
+   "bangla": "আকস্মিক প্রাচুর্য বা ঢল",
+   "example": "The banking sector faced a sudden spate of cyber breaches over the past week.",
+   "date": "2026-12-25",
+   "gap": 1
+  },
+  {
+   "term": "Subversive",
+   "meaning": "seeking or intended to disrupt or overthrow an established system",
+   "bangla": "ধ্বংসাত্মক বা সরকার-বিরোধী",
+   "example": "Law enforcement agencies were alerted to prevent subversive activities targeting major highways.",
+   "date": "2026-12-25",
+   "gap": 1
+  },
+  {
+   "term": "Vehemently",
+   "meaning": "in a forceful, passionate, or intense manner",
+   "bangla": "প্রবলভাবে বা তীব্রভাবে",
+   "example": "Business leaders vehemently criticized blockades that halted internal trade.",
+   "date": "2026-12-25",
+   "gap": 1
+  },
+  {
+   "term": "Unsubstantiated",
+   "meaning": "not supported or proven by evidence",
+   "bangla": "ভিত্তিহীন / প্রমাণহীন",
+   "example": "The central bank dismissed unsubstantiated rumours regarding liquidity shortages in commercial banks.",
+   "date": "2026-12-23",
+   "gap": 3
+  },
+  {
+   "term": "Autonomy",
+   "meaning": "the freedom or capacity to act independently",
+   "bangla": "স্বায়ত্তশাসন / স্বাধীনতা",
+   "example": "Editorial autonomy is essential for news agencies to deliver objective reporting.",
+   "date": "2026-12-23",
+   "gap": 3
+  },
+  {
+   "term": "Elusive",
+   "meaning": "difficult to find, achieve, or catch",
+   "bangla": "ধরা-ছোঁয়ার বাইরে / দুষ্প্রাপ্য",
+   "example": "Achieving double-digit revenue growth remained elusive due to ongoing supply chain bottlenecks.",
+   "date": "2026-12-23",
+   "gap": 3
+  },
+  {
+   "term": "Nonviable",
+   "meaning": "Not capable of working successfully or surviving",
+   "bangla": "অকার্যকর",
+   "example": "The central bank declared the struggling lender nonviable due to persistent financial irregularities.",
+   "date": "2026-12-19",
+   "gap": 7
+  },
+  {
+   "term": "Disparity",
+   "meaning": "A great difference or inequality",
+   "bangla": "বৈষম্য",
+   "example": "There is a significant regional disparity in how bank credit is distributed across the country.",
+   "date": "2026-12-19",
+   "gap": 7
+  },
+  {
+   "term": "Syndicated",
+   "meaning": "Organized as a group to control a market or activity",
+   "bangla": "সিন্ডিকেটভুক্ত",
+   "example": "Consumers alleged that the sudden medicine price hikes were a syndicated move by manufacturers.",
+   "date": "2026-12-19",
+   "gap": 7
+  }
+ ]
+}
