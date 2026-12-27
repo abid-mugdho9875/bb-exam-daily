@@ -1,0 +1,485 @@
+{
+ "headline": "Bangladesh Bank restricts digital banking services following a series of cyberattacks that compromised Tk 54 crore across 14 financial institutions, while NBR faces a steep Tk 4.37 trillion revenue target for the remainder of FY27.",
+ "keyFigures": [
+  {
+   "value": "Tk 4.37 trillion",
+   "label": "NBR tax collection target remaining for Dec-June FY27"
+  },
+  {
+   "value": "Tk 54 crore",
+   "label": "Stolen funds in recent cyberattacks across 14 financial entities"
+  },
+  {
+   "value": "Tk 240.18 billion",
+   "label": "Defaulted loans in 48,176 applications under BB exit policy"
+  },
+  {
+   "value": "$16.12 billion",
+   "label": "Cumulative remittance inflow (July 1 - Dec 20, FY27)"
+  },
+  {
+   "value": "11.02%",
+   "label": "NBR tax collection growth during July-November FY27"
+  }
+ ],
+ "editorials": [
+  {
+   "title": "The state bus service that forgot to run buses",
+   "url": "https://www.thedailystar.net/opinion/views/news/the-state-bus-service-forgot-run-buses-4370451",
+   "source": "The Daily Star",
+   "summary": "The Bangladesh Road Transport Corporation (BRTC) enjoys major government support, including subsidized fleet purchases and prime depot spaces in Dhaka. Despite these advantages, a significant portion of its fleet is leased out to private companies and institutions, sitting idle during peak hours while public commuters struggle with inadequate transport. Furthermore, poor maintenance leads to early breakdown of buses, which are subsequently sold off as scrap without proper documentation or financial accounting.",
+   "examUse": "Essay on 'Public Sector Efficiency and State-Owned Enterprise Governance' or 'Urban Transport Infrastructure Challenges in Dhaka'."
+  },
+  {
+   "title": "We need an accountable upper house elected by the people",
+   "url": "https://www.thedailystar.net/opinion/views/news/we-need-accountable-upper-house-elected-the-people-4370476",
+   "source": "The Daily Star",
+   "summary": "Proposals for a bicameral legislature in Bangladesh aim to create constitutional checks against single-party dominance in the lower house. However, current proposals for filling upper house seats based on national vote shares or lower house seats risk turning the chamber into a political rehabilitation venue for defeated candidates. True democratic legitimacy and institutional balance can only be achieved if members of the upper house are directly elected by citizens rather than appointed by party command.",
+   "examUse": "Essay on 'Constitutional Reforms and Parliamentary Balance in Bangladesh' or Focus Writing on 'Strengthening Democratic Accountability'."
+  },
+  {
+   "title": "Party vigilantism must not be tolerated",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/party-vigilantism-must-not-be-tolerated-4367911",
+   "source": "The Daily Star",
+   "summary": "Extralegal detentions conducted by political party activists targeting political opponents undermine the rule of law across the country. Such party vigilantism has led to tragic outcomes, including custody deaths following unauthorized detentions. Government officials and political leaders must enforce legal procedures strictly so that law enforcement agencies retain sole authority over criminal detentions.",
+   "examUse": "Focus Writing on 'Rule of Law versus Mob Vigilantism' or 'Human Rights and Legal Safeguards in Governance'."
+  }
+ ],
+ "news": [
+  {
+   "title": "NBR faces uphill task of collecting Tk 4.37t in seven months",
+   "url": "https://thefinancialexpress.com.bd/economy/nbr-faces-uphill-task-of-collecting-tk-437t-in-seven-months",
+   "source": "The Financial Express",
+   "summary": "The National Board of Revenue must collect Tk 4.37 trillion over the remaining seven months of FY27 to achieve its annual target of Tk 6.04 trillion. Although tax revenue registered an 11.02 percent growth during the July-November period, economists caution that low Annual Development Programme implementation and cyber security measures limiting online payment portals pose severe hurdles.",
+   "numbers": [
+    "Tk 4.37 trillion: Target to collect in 7 months",
+    "11.02%: Tax revenue growth (July-Nov FY27)"
+   ]
+  },
+  {
+   "title": "Cyberattacks steal Tk54cr from four banks, Nagad; Tk20cr recovered",
+   "url": "",
+   "source": "The Business Standard",
+   "summary": "Cybercriminals compromised the internal systems of 14 financial institutions and stole approximately Tk 54 crore, of which Tk 20 crore has been successfully blocked or retrieved. In response, Bangladesh Bank announced that full-scale digital banking services will remain suspended until institutions secure clearance from the National Cyber Security Agency.",
+   "numbers": [
+    "Tk 54 crore: Total stolen amount across entities",
+    "Tk 20 crore: Recovered amount through central intervention"
+   ]
+  },
+  {
+   "title": "Over 48,000 apply for one-time loan exit at 10 SoBs",
+   "url": "https://thefinancialexpress.com.bd/bangladesh/over-48000-apply-for-one-time-loan-exit-at-10-sobs",
+   "source": "The Financial Express",
+   "summary": "Over 48,000 defaulted borrowers carrying Tk 24,018 crore in non-performing loans have applied for Bangladesh Bank's special one-time exit facility across ten state-owned banks. Banks have already resolved over 26,000 applications, recovering Tk 705 crore in cash ahead of the December 31 deadline.",
+   "numbers": [
+    "48,176: Total exit applications received",
+    "Tk 240.18 billion: Total defaulted loan value"
+   ]
+  },
+  {
+   "title": "Cash-flow test for IPOs: What revised rules offer",
+   "url": "https://thefinancialexpress.com.bd/bangladesh/cash-flow-test-for-ipos-what-revised-rules-offer",
+   "source": "The Financial Express",
+   "summary": "The Bangladesh Securities and Exchange Commission published gazette amendments to the Public Offer Rules 2025, replacing paper profit requirements with positive operating cash flow tests for listing IPOs. This structural change aims to curb accounting manipulation and ensure that newly listed companies possess genuine operational liquidity.",
+   "numbers": [
+    "2 consecutive years: Required positive operating cash flow for fixed price IPOs",
+    "Tk 5 billion: Minimum paid-up capital for order-book method"
+   ]
+  },
+  {
+   "title": "Remittance inflow reaches $16.12b so far in FY27",
+   "url": "https://thefinancialexpress.com.bd/economy/remittance-inflow-reaches-1612b-so-far-in-fy27",
+   "source": "The Financial Express",
+   "summary": "Bangladesh generated $16.12 billion in cumulative remittance inflows from July 1 to December 20 of FY27, reflecting a 5.9 percent year-on-year growth. Despite a temporary 21.3 percent drop during the first 20 days of December, overall foreign exchange inflows from expatriate workers remain positive.",
+   "numbers": [
+    "$16.12 billion: Cumulative remittances in FY27",
+    "5.9%: Year-on-year growth rate"
+   ]
+  },
+  {
+   "title": "BB to publish cash us dollar exchange rates on website",
+   "url": "https://thefinancialexpress.com.bd/economy/bb-to-publish-cash-us-dollar-exchange-rates-on-website",
+   "source": "The Financial Express",
+   "summary": "Bangladesh Bank has started publishing real-time cash US dollar exchange rates of commercial banks and licensed money changers on its official website to bring transparency to foreign currency transactions. The central bank has also urged citizens to report any institution refusing to sell currency at the published rates using its dedicated helpline.",
+   "numbers": [
+    "16236: Bangladesh Bank helpline for currency complaints"
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "term": "Bulwark",
+   "pos": "noun",
+   "meaning": "a defensive wall or protective shield against a threat",
+   "bangla": "সুরক্ষাকবচ / প্রতিরক্ষা প্রাচীর",
+   "synonyms": [
+    "shield",
+    "safeguard",
+    "fortification"
+   ],
+   "antonyms": [
+    "vulnerability"
+   ],
+   "example": "Mandating positive operating cash flows serves as a bulwark against paper profit manipulation in capital markets.",
+   "from": "Cash-flow test for IPOs: What revised rules offer"
+  },
+  {
+   "term": "Scrutiny",
+   "pos": "noun",
+   "meaning": "critical observation or detailed examination",
+   "bangla": "কঠোর পর্যবেক্ষণ / পুঙ্খানুপুঙ্খ পরীক্ষা",
+   "synonyms": [
+    "inspection",
+    "examination",
+    "audit"
+   ],
+   "antonyms": [
+    "neglect",
+    "oversight"
+   ],
+   "example": "All financial applications under the special exit facility must undergo rigorous board-level scrutiny.",
+   "from": "Over 48,000 apply for one-time loan exit at 10 SoBs"
+  },
+  {
+   "term": "Callousness",
+   "pos": "noun",
+   "meaning": "insensitive and cruel disregard for others",
+   "bangla": "নিষ্ঠুরতা / উদাসীনতা",
+   "synonyms": [
+    "apathy",
+    "insensitivity",
+    "indifference"
+   ],
+   "antonyms": [
+    "compassion",
+    "sympathy"
+   ],
+   "example": "Operating dangerous public rides without routine checks reflects extreme callousness toward public safety.",
+   "from": "When a fun ride turns tragic"
+  },
+  {
+   "term": "Mandate",
+   "pos": "noun",
+   "meaning": "an official order or authority given by an electorate or authority",
+   "bangla": "জনসংযোগ বা আইনি পরোয়ানা / আদেশ",
+   "synonyms": [
+    "authorization",
+    "sanction",
+    "command"
+   ],
+   "antonyms": [
+    "prohibition",
+    "denial"
+   ],
+   "example": "Constitutional institutions require a clear democratic mandate directly from the voting public.",
+   "from": "We need an accountable upper house elected by the people"
+  },
+  {
+   "term": "Expedite",
+   "pos": "verb",
+   "meaning": "to accelerate the progress of an action or process",
+   "bangla": "ত্বরান্বিত করা",
+   "synonyms": [
+    "accelerate",
+    "hasten",
+    "speed up"
+   ],
+   "antonyms": [
+    "delay",
+    "hinder"
+   ],
+   "example": "The central bank issued circulars urging state-owned lenders to expedite default loan recovery.",
+   "from": "Over 48,000 apply for one-time loan exit at 10 SoBs"
+  },
+  {
+   "term": "Intimidation",
+   "pos": "noun",
+   "meaning": "the act of frightening or threatening someone to compel action",
+   "bangla": "ভীতি প্রদর্শন / হুমকি",
+   "synonyms": [
+    "coercion",
+    "harassment",
+    "menace"
+   ],
+   "antonyms": [
+    "reassurance",
+    "encouragement"
+   ],
+   "example": "Victims of legal misconduct must be shielded from political intimidation.",
+   "from": "Alleged rape attempt by police shocking"
+  },
+  {
+   "term": "Unfathomable",
+   "pos": "adjective",
+   "meaning": "impossible to comprehend or measure fully",
+   "bangla": "অচিন্তনীয় / পরিমাপাতীত",
+   "synonyms": [
+    "incomprehensible",
+    "inexplicable",
+    "baffling"
+   ],
+   "antonyms": [
+    "comprehensible",
+    "understandable"
+   ],
+   "example": "It is unfathomable that transport companies continue running unverified vehicles on highways.",
+   "from": "When a fun ride turns tragic"
+  },
+  {
+   "term": "Perpetrator",
+   "pos": "noun",
+   "meaning": "a person who carries out a harmful or illegal act",
+   "bangla": "অপরাধী / দুষ্কৃতকারী",
+   "synonyms": [
+    "offender",
+    "culprit",
+    "wrongdoer"
+   ],
+   "antonyms": [
+    "victim"
+   ],
+   "example": "The central bank is coordinating with law enforcement to track down the cyber perpetrators.",
+   "from": "Cyberattacks steal Tk54cr from four banks, Nagad; Tk20cr recovered"
+  },
+  {
+   "term": "Subpar",
+   "pos": "adjective",
+   "meaning": "below an acceptable or required standard",
+   "bangla": "নিম্নমানের",
+   "synonyms": [
+    "inferior",
+    "substandard",
+    "deficient"
+   ],
+   "antonyms": [
+    "superior",
+    "excellent"
+   ],
+   "example": "Lack of operational oversight forces urban commuters to rely on subpar transport services.",
+   "from": "The state bus service that forgot to run buses"
+  },
+  {
+   "term": "Reluctant",
+   "pos": "adjective",
+   "meaning": "unwilling and hesitant to take action",
+   "bangla": "অনিচ্ছুক / দ্বিধাগ্রস্ত",
+   "synonyms": [
+    "unwilling",
+    "hesitant",
+    "loath"
+   ],
+   "antonyms": [
+    "eager",
+    "willing"
+   ],
+   "example": "Commercial banks remain reluctant to extend fresh credit to shuttered factories without strict viability checks.",
+   "from": "Governor urges financing to prevent RMG factory closures; banks cautious"
+  }
+ ],
+ "idioms": [
+  {
+   "phrase": "Window-dressing",
+   "meaning": "the practice of presenting financial statements deceptively to make a business look healthier than it is",
+   "bangla": "আর্থিক বিবরণীতে কৃত্রিম ইতিবাচক চিত্র প্রদর্শন",
+   "example": "The securities regulator introduced operating cash flow rules to prevent window-dressing by IPO applicants."
+  },
+  {
+   "phrase": "Run into the ground",
+   "meaning": "to use or mismanage something to the point of severe damage or complete breakdown",
+   "bangla": "অতিরিক্ত ব্যবহার বা অব্যবস্থাপনার মাধ্যমে ধ্বংস করা",
+   "example": "State-owned public buses were leased out and run into the ground due to a lack of maintenance."
+  },
+  {
+   "phrase": "Spiral out of control",
+   "meaning": "to rapidly worsen and become unmanageable",
+   "bangla": "দ্রুত অনিয়ন্ত্রিত হয়ে পরা",
+   "example": "Prompt cyber security measures were taken to prevent financial breaches from spiraling out of control."
+  }
+ ],
+ "oneWord": [
+  {
+   "clue": "The practice of altering accounting figures deceptively to project financial stability",
+   "word": "Window-dressing"
+  },
+  {
+   "clue": "A customs tax imposed on goods imported from abroad",
+   "word": "Duty"
+  },
+  {
+   "clue": "Failure to fulfill a financial obligation or repay a loan",
+   "word": "Default"
+  }
+ ],
+ "vocabQuiz": [
+  {
+   "q": "Which word is most SIMILAR in meaning to 'Bulwark'?",
+   "options": [
+    "Safeguard",
+    "Weakness",
+    "Violation",
+    "Uncertainty"
+   ],
+   "answer": 0,
+   "explain": "'Bulwark' refers to a protective shield or safeguard against potential harms."
+  },
+  {
+   "q": "Which word is most OPPOSITE in meaning to 'Subpar'?",
+   "options": [
+    "Inferior",
+    "Substandard",
+    "Superior",
+    "Flawed"
+   ],
+   "answer": 2,
+   "explain": "'Subpar' means below standard, so 'Superior' is its direct antonym."
+  },
+  {
+   "q": "The central bank urged state lenders to _______ default loan recovery prior to the December deadline.",
+   "options": [
+    "postpone",
+    "expedite",
+    "hamper",
+    "ignore"
+   ],
+   "answer": 1,
+   "explain": "'Expedite' means to speed up or accelerate a process."
+  },
+  {
+   "q": "What does the idiom 'run into the ground' mean?",
+   "options": [
+    "To bury deeply",
+    "To ruin through severe mismanagement or overuse",
+    "To plant agricultural crops",
+    "To construct underground infrastructure"
+   ],
+   "answer": 1,
+   "explain": "'Run into the ground' means mismanaging or overusing an asset until it is damaged."
+  },
+  {
+   "q": "Review: Fraudulent officials had _______ millions of Taka into offshore accounts.",
+   "options": [
+    "siphoned",
+    "bolstered",
+    "rectified",
+    "relinquished"
+   ],
+   "answer": 0,
+   "explain": "'Siphoned' means illegally drawing off or transferring funds."
+  },
+  {
+   "q": "Review: Criminals must not be allowed to break financial laws with complete _______.",
+   "options": [
+    "apathy",
+    "impunity",
+    "complacency",
+    "malaise"
+   ],
+   "answer": 1,
+   "explain": "'Impunity' means exemption or freedom from punishment."
+  }
+ ],
+ "focus": {
+  "topic": "Strengthening Cyber Security and Governance in Bangladesh's Banking Sector",
+  "ideas": [
+   "Recent cyberattacks compromising Tk 54 crore across 14 financial entities highlight vulnerability in digital infrastructure.",
+   "Temporary suspension of online operations underlines the necessity of 100% security clearances from the National Cyber Security Agency.",
+   "Adopting strict core-banking firewalls, multi-factor authentication, and continuous forensic auditing is critical.",
+   "Ensuring financial transparency protects public confidence and reduces operational risks in digital channels.",
+   "Regulators and commercial banks must collaborate to establish real-time threat detection and rapid incident response teams."
+  ],
+  "openings": [
+   "The recent wave of cyberattacks on financial institutions serves as a wake-up call for modernizing digital security frameworks in Bangladesh's banking sector.",
+   "As digital financial channels expand, safeguarding critical economic infrastructure against cyber threats must take precedence over rapid service deployment."
+  ]
+ },
+ "translations": [
+  {
+   "bn": "জাতীয় রাজস্ব বোর্ড চলতি অর্থবছরের অবশিষ্ট সাত মাসে ৪.৩৭ ট্রিলিয়ন টাকা রাজস্ব সংগ্রহের চ্যালেঞ্জের সম্মুখীন হচ্ছে।",
+   "en": "The National Board of Revenue faces the uphill task of collecting Tk 4.37 trillion in taxes over the remaining seven months of the current fiscal year."
+  },
+  {
+   "bn": "বাংলাদেশ ব্যাংক নির্দেশ দিয়েছে যে সাইবার নিরাপত্তা শতভাগ নিশ্চিত না হওয়া পর্যন্ত ব্যাংকগুলোর সব ডিজিটাল পরিষেবা একসাথে চালু করা যাবে না।",
+   "en": "Bangladesh Bank has instructed that digital services of commercial banks will not be fully restored until one hundred percent cyber security is ensured."
+  },
+  {
+   "bn": "খেলাপি ঋণ নিরসনে বিশেষ এককালীন একজিট সুবিধার আওতায় ১০টি রাষ্ট্রায়ত্ত ব্যাংকে ২৪ হাজার কোটি টাকার বেশি ঋণের বিপরীতে ৪৮ হাজারের বেশি আবেদন জমা পড়েছে।",
+   "en": "More than 48,000 borrowers have applied to ten state-owned banks to settle defaulted loans worth over Tk 240 billion under the central bank's one-time special exit facility."
+  }
+ ],
+ "facts": [
+  "The NBR collected Tk 1.67 trillion in taxes during July-November FY27, recording an 11.02% growth.",
+  "Bangladesh received $16.12 billion in workers' remittances between July 1 and December 20, FY27.",
+  "A total of 48,176 borrowers applied to settle Tk 24,018 crore in defaulted loans under BB's one-time exit policy.",
+  "BSEC amended the Public Offer Rules 2025, mandating a positive operating cash flow requirement for IPO applicants.",
+  "Cyberattacks on 14 financial institutions compromised Tk 54 crore, of which Tk 20 crore has been recovered."
+ ],
+ "date": "2026-12-27",
+ "model": "gemini-3.5-flash",
+ "notes": [],
+ "review": [
+  {
+   "term": "Apathy",
+   "meaning": "lack of interest, enthusiasm, or concern",
+   "bangla": "উদাসীনতা",
+   "example": "Public apathy toward environmental regulations allows pollution to continue unchecked.",
+   "date": "2026-12-26",
+   "gap": 1
+  },
+  {
+   "term": "Siphoned",
+   "meaning": "to draw off or transfer money illegally",
+   "bangla": "অবৈধভাবে সরিয়ে নেওয়া",
+   "example": "Hackers siphoned millions from the bank's digital accounts.",
+   "date": "2026-12-26",
+   "gap": 1
+  },
+  {
+   "term": "Complacency",
+   "meaning": "a feeling of smug or uncritical satisfaction with oneself",
+   "bangla": "আত্মতুষ্টি",
+   "example": "The finance minister warned that there is no room for complacency regarding cybersecurity.",
+   "date": "2026-12-26",
+   "gap": 1
+  },
+  {
+   "term": "Malaise",
+   "meaning": "a general feeling of discomfort or a problematic condition that is hard to identify",
+   "bangla": "অস্বস্তি বা সমস্যা",
+   "example": "Mob vigilantism has become a persistent malaise in the country.",
+   "date": "2026-12-24",
+   "gap": 3
+  },
+  {
+   "term": "Arbitrary",
+   "meaning": "based on random choice rather than reason or law",
+   "bangla": "স্বেচ্ছাচারী",
+   "example": "The activists engaged in arbitrary detention of citizens without legal authority.",
+   "date": "2026-12-24",
+   "gap": 3
+  },
+  {
+   "term": "Impunity",
+   "meaning": "exemption from punishment or negative consequences",
+   "bangla": "শাস্তি থেকে মুক্তি",
+   "example": "Cultural events are being attacked with impunity by local groups.",
+   "date": "2026-12-20",
+   "gap": 7
+  },
+  {
+   "term": "Inception",
+   "meaning": "the starting point or beginning of an institution or activity",
+   "bangla": "শুরু বা প্রারম্ভ",
+   "example": "Since its inception, the newspaper has advocated for democratic values.",
+   "date": "2026-12-20",
+   "gap": 7
+  },
+  {
+   "term": "Prohibit",
+   "meaning": "to formally forbid something by law or rule",
+   "bangla": "নিষিদ্ধ করা",
+   "example": "Police prohibited the music event citing noise complaints.",
+   "date": "2026-12-20",
+   "gap": 7
+  }
+ ]
+}
