@@ -1,0 +1,496 @@
+{
+ "headline": "Bangladesh's banking sector faces liquidity strains and exchange-rate pressures as non-performing loans rise and social allowance values erode under inflation.",
+ "keyFigures": [
+  {
+   "value": "$500 million",
+   "label": "Government import liabilities due in late December 2026"
+  },
+  {
+   "value": "24.7%",
+   "label": "Year-on-year drop in December remittance inflow (Dec 1–26)"
+  },
+  {
+   "value": "35%",
+   "label": "Erosion of Old Age Allowance real value due to inflation"
+  },
+  {
+   "value": "Tk 28 billion",
+   "label": "Restructured Beximco Green Sukuk tenure extended to 2032"
+  },
+  {
+   "value": "69%",
+   "label": "Share of Maldives' total outward remittance sent to Bangladesh in 2025"
+  }
+ ],
+ "editorials": [
+  {
+   "title": "A tumultuous year for banking, and the concerns ahead",
+   "url": "https://www.thedailystar.net/opinion/views/news/tumultuous-year-banking-and-the-concerns-ahead-4371216",
+   "source": "The Daily Star",
+   "summary": "The year 2026 was highly turbulent for Bangladesh's banking sector as non-performing loans reached roughly one-third of total advances. Private sector credit growth hovered below 4.5 percent while government borrowing from commercial banks surged to 35.7 percent, crowding out private investment. Consequently, private investment fell to 21.5 percent of GDP in FY2026, threatening long-term economic growth and depositor trust.",
+   "examUse": "Useful for written essays and focus writing on banking sector reforms, non-performing loans (NPLs), private credit growth, and fiscal borrowing challenges."
+  },
+  {
+   "title": "Don’t deviate far from the July charter",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/dont-deviate-far-the-july-charter-4371046",
+   "source": "The Daily Star",
+   "summary": "The parliamentary committee's proposed constitutional amendments diverge significantly from the July National Charter, risking political deadlock. Proposals alter the selection process for the caretaker government's chief adviser to favor the ruling party and allocate upper house seats based on lower house seats rather than vote shares. Such changes undermine the consensus spirit and compromise critical legislative scrutiny.",
+   "examUse": "Helps in essays discussing constitutional reforms, democratic governance, bicameral parliament structure, and political stability."
+  },
+  {
+   "title": "Restore public access to parks, playgrounds",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/restore-public-access-parks-playgrounds-4370441",
+   "source": "The Daily Star",
+   "summary": "Public parks and playgrounds in Dhaka are increasingly restricted due to commercialization, political occupation, and severe neglect. Dhaka North City Corporation maintains only 138 open spaces against the 479 recommended in urban planning guidelines. Restoring public access and enforcing local management guidelines are essential for urban livability and public health.",
+   "examUse": "Provides arguments for focus writing on urban livability, civic amenities, public infrastructure management, and urban planning."
+  }
+ ],
+ "news": [
+  {
+   "title": "Int’l payment concerns amid ebbing dollar inflow",
+   "url": "https://thefinancialexpress.com.bd/economy/intl-payment-concerns-amid-ebbing-dollar-inflow",
+   "source": "The Financial Express",
+   "summary": "Commercial banks with short foreign currency positions face intense pressure to meet $500 million in government import liabilities before the year-end balance sheet cleanup. Rising exchange rates in the interbank market and slowing remittance inflows have prompted bank executives to request direct dollar injections from Bangladesh Bank.",
+   "numbers": [
+    "$500 million import liabilities",
+    "Tk 125.34 interbank USD/BDT rate",
+    "Under $90 million sector Net Open Position"
+   ]
+  },
+  {
+   "title": "Remittance inflow declines by 24.7pc in December",
+   "url": "https://thefinancialexpress.com.bd/economy/remittance-inflow-declines-by-247pc-in-december",
+   "source": "The Financial Express",
+   "summary": "Inward worker remittances dropped by 24.7 percent year-on-year to $2.021 billion during the first 26 days of December FY2026-27. Despite the monthly drop, cumulative remittances for the fiscal year reached $16.432 billion, representing a 4.5 percent expansion compared to the same period in FY2025-26.",
+   "numbers": [
+    "$2.021 billion Dec 1–26 inflow",
+    "24.7% YoY December decline",
+    "$16.432 billion cumulative FY27 inflow"
+   ]
+  },
+  {
+   "title": "BSEC clears restructuring of Tk 28b Beximco Green Sukuk, extends tenure to 2032",
+   "url": "https://thefinancialexpress.com.bd/stock/bsec-clears-restructuring-of-tk-28b-beximco-green-sukuk-extends-tenure-to-2032",
+   "source": "The Financial Express",
+   "summary": "The Bangladesh Securities and Exchange Commission approved in principle the restructuring of the Tk 28 billion Beximco Green Sukuk, extending its maturity period to 2032. The regulatory approval requires mortgaging project lands to the Special Purpose Vehicle and temporarily halts exchange trading during the restructuring process.",
+   "numbers": [
+    "Tk 28 billion Sukuk value",
+    "Tenure extended to 2032"
+   ]
+  },
+  {
+   "title": "Inflation cuts old age allowance's real value by 35pc: SANEM",
+   "url": "https://thefinancialexpress.com.bd/bangladesh/inflation-cuts-old-age-allowances-real-value-by-35pc",
+   "source": "The Financial Express",
+   "summary": "High inflation has diminished the real purchasing power of Bangladesh's Tk 700 monthly Old Age Allowance by 35 percent, reducing its real value to Tk 453 in FY2021–22 prices. Economic experts at an IFPRI-SANEM policy dialogue urged automatic annual benefit adjustments linked to the Consumer Price Index.",
+   "numbers": [
+    "35% real value reduction",
+    "Tk 453 real purchasing value",
+    "Tk 1,200 proposed allowance by FY31"
+   ]
+  },
+  {
+   "title": "BB allows merchant banks to conduct transactions thru NITAs",
+   "url": "https://thefinancialexpress.com.bd/economy/bb-allows-merchant-banks-to-conduct-transactions-thru-nitas",
+   "source": "The Financial Express",
+   "summary": "Bangladesh Bank issued instructions permitting locally licensed merchant banks to execute investment transactions via Non-Resident Investor’s Taka Accounts (NITAs). The decision aims to attract foreign portfolio investments and enhance depth in the national capital market.",
+   "numbers": [
+    "Circular issued Dec 22, 2026"
+   ]
+  },
+  {
+   "title": "Cyberattacks steal Tk54cr from four banks, Nagad; Tk20cr recovered",
+   "url": "https://www.tbsnews.net/economy/banking/cyberattacks-steal-tk54cr-four-banks-nagad-tk20cr-recovered-1642561",
+   "source": "The Business Standard",
+   "summary": "A coordinated cyberattack on four banks and mobile financial operator Nagad resulted in the theft of Tk 54 crore, with authorities successfully blocking or recovering Tk 20 crore. Central bank officials stated that the stolen funds remain within domestic banking channels and customers will be compensated for system defaults.",
+   "numbers": [
+    "Tk 54 crore stolen",
+    "Tk 20 crore recovered",
+    "14 institutions targeted"
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "term": "contentious",
+   "pos": "adjective",
+   "meaning": "causing or likely to cause an argument or controversy",
+   "bangla": "বিতর্কিত",
+   "synonyms": [
+    "controversial",
+    "disputable",
+    "debated"
+   ],
+   "antonyms": [
+    "uncontroversial",
+    "agreeable"
+   ],
+   "example": "The formula for allocating seats in the upper house remains a contentious political issue.",
+   "from": "Don’t deviate far from the July charter"
+  },
+  {
+   "term": "turbulent",
+   "pos": "adjective",
+   "meaning": "characterized by conflict, disorder, or instability",
+   "bangla": "অশান্ত / উত্তাল",
+   "synonyms": [
+    "tumultuous",
+    "chaotic",
+    "unstable"
+   ],
+   "antonyms": [
+    "peaceful",
+    "stable"
+   ],
+   "example": "Commercial banks endured a turbulent year due to high non-performing loans and dollar liquidity strains.",
+   "from": "A tumultuous year for banking, and the concerns ahead"
+  },
+  {
+   "term": "juxtaposition",
+   "pos": "noun",
+   "meaning": "the placement of two contrasting things side by side",
+   "bangla": "পাশাপাশি অবস্থান বা তুলনা",
+   "synonyms": [
+    "contrast",
+    "comparison",
+    "collocation"
+   ],
+   "antonyms": [
+    "separation"
+   ],
+   "example": "The juxtaposition of a credit crunch in the private sector and high government borrowing reveals fiscal imbalances.",
+   "from": "A tumultuous year for banking, and the concerns ahead"
+  },
+  {
+   "term": "precipitous",
+   "pos": "adjective",
+   "meaning": "dangerously steep, sharp, or sudden",
+   "bangla": "খাড়া / আকস্মিক ও দ্রুত",
+   "synonyms": [
+    "steep",
+    "sharp",
+    "abrupt"
+   ],
+   "antonyms": [
+    "gradual",
+    "slight"
+   ],
+   "example": "Private investment recorded a precipitous drop as a percentage of GDP over recent years.",
+   "from": "A tumultuous year for banking, and the concerns ahead"
+  },
+  {
+   "term": "countervailing",
+   "pos": "adjective",
+   "meaning": "offsetting or counteracting an opposing force or effect",
+   "bangla": "ভারসাম্যরক্ষাকারী / ভর্তুকি-বিরোধী",
+   "synonyms": [
+    "offsetting",
+    "counteracting",
+    "compensating"
+   ],
+   "antonyms": [
+    "supporting"
+   ],
+   "example": "India imposed countervailing duties on imported jute items to protect domestic manufacturers from subsidized pricing.",
+   "from": "India imposes duties on selected jute products imported from Bangladesh, Nepal"
+  },
+  {
+   "term": "remonstrance",
+   "pos": "noun",
+   "meaning": "a forcefully reproachful protest or complaint",
+   "bangla": "আপত্তি / প্রতিবাদ",
+   "synonyms": [
+    "protest",
+    "objection",
+    "complaint"
+   ],
+   "antonyms": [
+    "approval",
+    "endorsement"
+   ],
+   "example": "Bank executives spoke anonymously to avoid regulatory remonstrance over dollar market demands.",
+   "from": "Int’l payment concerns amid ebbing dollar inflow"
+  },
+  {
+   "term": "oblivious",
+   "pos": "adjective",
+   "meaning": "not aware of or concerned about what is happening",
+   "bangla": "অসচেতন / বেখবর",
+   "synonyms": [
+    "unaware",
+    "heedless",
+    "unmindful"
+   ],
+   "antonyms": [
+    "aware",
+    "mindful"
+   ],
+   "example": "Regulators cannot remain oblivious to safety violations in private amusement parks.",
+   "from": "When a fun ride turns tragic"
+  },
+  {
+   "term": "decadence",
+   "pos": "noun",
+   "meaning": "moral or structural decline characterized by decay or deterioration",
+   "bangla": "অবক্ষয়",
+   "synonyms": [
+    "decline",
+    "deterioration",
+    "decay"
+   ],
+   "antonyms": [
+    "growth",
+    "improvement"
+   ],
+   "example": "High non-performing loans signal a structural decadence in core financial intermediation.",
+   "from": "A tumultuous year for banking, and the concerns ahead"
+  },
+  {
+   "term": "anaemic",
+   "pos": "adjective",
+   "meaning": "lacking in vitality, strength, or vigor",
+   "bangla": "দুর্বল / নিস্তেজ",
+   "synonyms": [
+    "feeble",
+    "weak",
+    "sluggish"
+   ],
+   "antonyms": [
+    "robust",
+    "strong"
+   ],
+   "example": "The capital market has turned anaemic as market capitalization fell relative to total GDP.",
+   "from": "A tumultuous year for banking, and the concerns ahead"
+  },
+  {
+   "term": "respite",
+   "pos": "noun",
+   "meaning": "a short period of rest or relief from difficulty",
+   "bangla": "সাময়িক বিরতি / স্বস্তি",
+   "synonyms": [
+    "pause",
+    "break",
+    "relief"
+   ],
+   "antonyms": [
+    "continuation"
+   ],
+   "example": "Urban families visit public recreational parks seeking a short respite from city life.",
+   "from": "When a fun ride turns tragic"
+  }
+ ],
+ "idioms": [
+  {
+   "phrase": "turn a deaf ear",
+   "meaning": "to refuse to listen to or ignore a request or complaint",
+   "bangla": "কান না দেওয়া / উপেক্ষা করা",
+   "example": "Financial institutions must not turn a deaf ear to legitimate depositor requests during liquidity strains."
+  },
+  {
+   "phrase": "domino effect",
+   "meaning": "a situation in which one event triggers a chain of similar events",
+   "bangla": "ধারাবাহিক প্রতিক্রিয়া",
+   "example": "A loss of confidence in compromised financial platforms can trigger a dangerous domino effect across the banking sector."
+  },
+  {
+   "phrase": "short position",
+   "meaning": "a condition where foreign currency liabilities exceed current holding assets",
+   "bangla": "ঘাটতি অবস্থান",
+   "example": "Banks holding a short position in dollars required regulatory support to meet upcoming foreign obligations."
+  }
+ ],
+ "oneWord": [
+  {
+   "clue": "a person or corporate body appointed to execute financial oversight and hold assets in trust for bondholders",
+   "word": "trustee"
+  },
+  {
+   "clue": "an asset-backed financial certificate that complies with Islamic Shariah law",
+   "word": "sukuk"
+  },
+  {
+   "clue": "a financial grant or monetary aid given by a government to support an industry or public service",
+   "word": "subsidy"
+  }
+ ],
+ "vocabQuiz": [
+  {
+   "q": "What is the closest synonym for 'precipitous' as used in economic investment contexts?",
+   "options": [
+    "Gradual and steady",
+    "Abrupt and steep",
+    "Negligible and minor",
+    "Predictable and smooth"
+   ],
+   "answer": 1,
+   "explain": "'Precipitous' means extremely steep or sudden, describing a sharp drop in investment."
+  },
+  {
+   "q": "Which word is opposite in meaning to 'contentious'?",
+   "options": [
+    "Disputable",
+    "Agitated",
+    "Argumentative",
+    "Uncontroversial"
+   ],
+   "answer": 3,
+   "explain": "'Contentious' means causing arguments; 'uncontroversial' means peaceful and agreeable."
+  },
+  {
+   "q": "What does the idiom 'turn a deaf ear' mean?",
+   "options": [
+    "To listen attentively",
+    "To suffer hearing loss",
+    "To refuse to listen or ignore",
+    "To speak loudly"
+   ],
+   "answer": 2,
+   "explain": "'Turn a deaf ear' means to intentionally ignore requests or warnings."
+  },
+  {
+   "q": "Fill in the blank: Regulatory authorities must not remain ________ to cyber vulnerabilities in banking channels.",
+   "options": [
+    "oblivious",
+    "mindful",
+    "vigilant",
+    "cautious"
+   ],
+   "answer": 0,
+   "explain": "'Oblivious' means unaware or unmindful of existing risks."
+  },
+  {
+   "q": "What does the review term 'bifurcation' refer to?",
+   "options": [
+    "The unification of two entities",
+    "The complete destruction of property",
+    "The division of something into two branches or parts",
+    "The act of borrowing money"
+   ],
+   "answer": 2,
+   "explain": "'Bifurcation' is the process of splitting something into two distinct branches or paths."
+  },
+  {
+   "q": "A company or bank that is unable to pay its outstanding debts is described as:",
+   "options": [
+    "Solvent",
+    "Buoyant",
+    "Concessional",
+    "Insolvent"
+   ],
+   "answer": 3,
+   "explain": "'Insolvent' means incapable of meeting financial liabilities as they fall due."
+  }
+ ],
+ "focus": {
+  "topic": "Challenges of Non-Performing Loans and Liquidity Pressure in Bangladesh's Banking Sector",
+  "ideas": [
+   "Surging non-performing loans, accounting for nearly one-third of total advances, severely impair core financial intermediation.",
+   "High government bank borrowing crowds out private sector credit, reducing private investment as a percentage of GDP.",
+   "Recent cybersecurity breaches and liquidity shortages undermine depositor trust, threatening financial stability.",
+   "Central bank intervention is required to manage short dollar positions and stabilize foreign exchange rate volatility.",
+   "Strengthening regulatory oversight and expanding capital market alternatives are vital for long-term economic resilience."
+  ],
+  "openings": [
+   "The financial backbone of Bangladesh's economy faces severe strain as escalating non-performing loans and foreign exchange shortages impair commercial banking operations.",
+   "Restoring stability in the banking sector requires structural reforms to curb excessive public borrowing, protect depositor confidence, and rebuild private investment momentum."
+  ]
+ },
+ "translations": [
+  {
+   "bn": "খেলাপি ঋণের পরিমাণ আশঙ্কাজনকভাবে বৃদ্ধি পাওয়ায় দেশের ব্যাংক খাতের মূলধনী সক্ষমতা দুর্বল হয়ে পড়েছে।",
+   "en": "The alarming rise in non-performing loans has weakened the capital capacity of the country's banking sector."
+  },
+  {
+   "bn": "মুদ্রাস্ফীতির কারণে প্রান্তিক ও বয়স্ক জনগোষ্ঠীর সামাজিক নিরাপত্তা ভাতার প্রকৃত ক্রয়ক্ষমতা হ্রাস পেয়েছে।",
+   "en": "Inflation has reduced the real purchasing power of social safety net allowances for marginalized and elderly populations."
+  },
+  {
+   "bn": "বৈনৈতিক মুদ্রার আন্তঃপ্রবাহ কমে যাওয়ায় বাণিজ্যিক ব্যাংকগুলো তাদের আন্তর্জাতিক দায় পরিশোধে চাপের মুখে রয়েছে।",
+   "en": "Declining foreign currency inflows have placed commercial banks under pressure to settle their international liabilities."
+  }
+ ],
+ "facts": [
+  "Private credit growth in Bangladesh remained below 4.5 percent as of October 2026, while government bank borrowing reached 35.7 percent.",
+  "Bangladesh received $2.021 billion in workers' remittance during the first 26 days of December FY2026-27.",
+  "The real value of Bangladesh's Tk 700 monthly Old Age Allowance eroded by 35 percent to Tk 453 in FY2021-22 prices.",
+  "Bangladesh received nearly 69 percent of total outward remittances sent from the Maldives in 2025, exceeding $111.1 million.",
+  "The BSEC approved restructuring the Tk 28 billion Beximco Green Sukuk and extended its tenure to December 2032."
+ ],
+ "date": "2026-12-28",
+ "model": "gemini-3.5-flash",
+ "notes": [],
+ "review": [
+  {
+   "term": "Bulwark",
+   "meaning": "a defensive wall or protective shield against a threat",
+   "bangla": "সুরক্ষাকবচ / প্রতিরক্ষা প্রাচীর",
+   "example": "Mandating positive operating cash flows serves as a bulwark against paper profit manipulation in capital markets.",
+   "date": "2026-12-27",
+   "gap": 1
+  },
+  {
+   "term": "Scrutiny",
+   "meaning": "critical observation or detailed examination",
+   "bangla": "কঠোর পর্যবেক্ষণ / পুঙ্খানুপুঙ্খ পরীক্ষা",
+   "example": "All financial applications under the special exit facility must undergo rigorous board-level scrutiny.",
+   "date": "2026-12-27",
+   "gap": 1
+  },
+  {
+   "term": "Callousness",
+   "meaning": "insensitive and cruel disregard for others",
+   "bangla": "নিষ্ঠুরতা / উদাসীনতা",
+   "example": "Operating dangerous public rides without routine checks reflects extreme callousness toward public safety.",
+   "date": "2026-12-27",
+   "gap": 1
+  },
+  {
+   "term": "Spate",
+   "meaning": "a sudden large number of similar events occurring in a short time",
+   "bangla": "আকস্মিক প্রাচুর্য বা ঢল",
+   "example": "The banking sector faced a sudden spate of cyber breaches over the past week.",
+   "date": "2026-12-25",
+   "gap": 3
+  },
+  {
+   "term": "Subversive",
+   "meaning": "seeking or intended to disrupt or overthrow an established system",
+   "bangla": "ধ্বংসাত্মক বা সরকার-বিরোধী",
+   "example": "Law enforcement agencies were alerted to prevent subversive activities targeting major highways.",
+   "date": "2026-12-25",
+   "gap": 3
+  },
+  {
+   "term": "Vehemently",
+   "meaning": "in a forceful, passionate, or intense manner",
+   "bangla": "প্রবলভাবে বা তীব্রভাবে",
+   "example": "Business leaders vehemently criticized blockades that halted internal trade.",
+   "date": "2026-12-25",
+   "gap": 3
+  },
+  {
+   "term": "Bifurcation",
+   "meaning": "The division of something into two branches or parts",
+   "bangla": "দ্বিখণ্ডন",
+   "example": "The government is fast-tracking the bifurcation of the NBR into policy and administration wings.",
+   "date": "2026-12-21",
+   "gap": 7
+  },
+  {
+   "term": "Insolvent",
+   "meaning": "Unable to pay one's debts",
+   "bangla": "দেউলিয়া",
+   "example": "The government will no longer use public funds to bail out insolvent banks.",
+   "date": "2026-12-21",
+   "gap": 7
+  },
+  {
+   "term": "Misappropriated",
+   "meaning": "Dishonestly or unfairly taken for one's own use",
+   "bangla": "আত্মসাৎকৃত",
+   "example": "Funds were misappropriated through various loan irregularities in the banking sector.",
+   "date": "2026-12-21",
+   "gap": 7
+  }
+ ]
+}
