@@ -1,0 +1,495 @@
+{
+ "headline": "Bangladesh Bank relaxes defaulted loan write-off rules during court recesses while BSEC clears initial commodities for futures trading.",
+ "keyFigures": [
+  {
+   "value": "Tk 82,895 crore",
+   "label": "Written-off loans balance in June"
+  },
+  {
+   "value": "Tk 131.80",
+   "label": "Open market cash dollar selling rate"
+  },
+  {
+   "value": "Tk 439.65 crore",
+   "label": "BSEC cleared IPO fundraising total"
+  },
+  {
+   "value": "$4.7 billion",
+   "label": "Targeted IMF-supported financing programme"
+  },
+  {
+   "value": "30 days",
+   "label": "Post-recess lawsuit deadline for loan write-offs"
+  }
+ ],
+ "editorials": [
+  {
+   "title": "Sheikh Hasina’s violence-instigating drama",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/sheikh-hasinas-violence-instigating-drama-4371981",
+   "source": "The Daily Star",
+   "summary": "The staged attempt by deposed Prime Minister Sheikh Hasina to return to Bangladesh via the Petrapole border triggered widespread violence that caused at least 13 deaths. Despite knowing entry would be barred, shifting arrival dates were publicized to bolster cadre morale while generating public panic. Moreover, India's protocol support and failure to respond to Bangladesh's extradition request raise critical diplomatic concerns.",
+   "examUse": "Focus writing on cross-border diplomacy, political stability, and international extradition frameworks."
+  },
+  {
+   "title": "Biranganas deserve more than symbolic recognition",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/biranganas-deserve-more-symbolic-recognition-4371211",
+   "source": "The Daily Star",
+   "summary": "While naming a government school after Birangana Mansura Begum honors her wartime sacrifices, numerous Liberation War heroines across Bangladesh remain unrecognised and deprived of state support. Cumbersome bureaucratic verification and intrusive documentation demands cause immense hardship for elderly survivors. The government must simplify recognition procedures, provide regular healthcare benefits, and eliminate social stigma.",
+   "examUse": "Essays on state welfare distribution, administrative efficiency, and historical recognition of war survivors."
+  },
+  {
+   "title": "When a fun ride turns tragic",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/when-fun-ride-turns-tragic-4370181",
+   "source": "The Daily Star",
+   "summary": "A fatal accident at a Barishal amusement park resulted in the death of a nine-year-old child when an aircraft-themed ride collapsed. Recurring park accidents reveal widespread negligence, faulty equipment, and an absence of regulatory oversight by municipal authorities. Establishing mandatory nationwide safety audits and public inspection certification is necessary to enforce private sector accountability.",
+   "examUse": "Written topics on public safety enforcement, commercial regulation, and municipal governance accountability."
+  }
+ ],
+ "news": [
+  {
+   "title": "BB relaxes lawsuit rule for writing off defaulted loans over Tk 5 lakh",
+   "url": "https://thefinancialexpress.com.bd/economy/bb-relaxes-lawsuit-rule-for-writing-off-defaulted-loans-over-tk-5-lakh",
+   "source": "The Financial Express",
+   "summary": "Bangladesh Bank has allowed scheduled banks to write off defaulted loans exceeding Tk 5 lakh during civil court closures without filing prior lawsuits, provided preparatory steps under the Money Loan Court Act are complete. Banks must initiate legal proceedings against borrowers within 30 days after courts reopen. Written-off loans across the country's banking sector totaled Tk 82,895 crore at the end of June.",
+   "numbers": [
+    "Tk 5 lakh - threshold for lawsuit waiver during recess",
+    "Tk 82,895 crore - written-off loan total in June",
+    "30 days - legal filing deadline after court reopens"
+   ]
+  },
+  {
+   "title": "BSEC clears gold, silver, palm oil for Bangladesh’s first commodity futures market",
+   "url": "https://thefinancialexpress.com.bd/stock/bsec-clears-gold-silver-palm-oil-for-bangladeshs-first-commodity-futures-market",
+   "source": "The Financial Express",
+   "summary": "The Bangladesh Securities and Exchange Commission approved gold, silver, and crude palm oil as initial underlying assets for cash-settled futures contracts on the Chittagong Stock Exchange. Contracts will settle financially without requiring physical delivery of goods at the initial stage. BSEC instructed the exchange to build logistics such as warehouses and assayers for future physical delivery trading.",
+   "numbers": [
+    "3 items - initial approved commodities"
+   ]
+  },
+  {
+   "title": "Withdrawing tax exemptions: PM asks NBR to make phased plan",
+   "url": "https://thefinancialexpress.com.bd/trade/withdrawing-tax-exemptions-pm-asks-nbr-to-make-phased-plan",
+   "source": "The Financial Express",
+   "summary": "Prime Minister Tarique Rahman directed the National Board of Revenue to formulate a phased roadmap to withdraw tax exemptions without creating sudden disruptions. Exemption removals will exclude essential goods, healthcare, and education sectors to protect consumers. The revenue plan will be presented to the visiting IMF mission on January 18, 2027, to support a $4.7 billion financing package.",
+   "numbers": [
+    "$4.7 billion - IMF-supported programme",
+    "Jan 18, 2027 - IMF mission arrival date"
+   ]
+  },
+  {
+   "title": "Cash dollar sells for Tk131.80 on open market, Tk6.40 above bank rate",
+   "url": "",
+   "source": "The Business Standard",
+   "summary": "The open market cash dollar exchange rate rose to Tk 131.80, expanding the price gap with commercial bank indicative rates to Tk 6.40. Market traders attribute the supply drop to a central bank circular making customs declarations mandatory for depositing foreign currency into RFCD accounts. This requirement has discouraged incoming travelers from bringing cash dollars into formal channels.",
+   "numbers": [
+    "Tk 131.80 - open market cash dollar price",
+    "Tk 6.40 - gap between open market and bank rate",
+    "Tk 127.50 - official money changers declared rate"
+   ]
+  },
+  {
+   "title": "IPO drought set to ease as BSEC clears Tk439.65cr fundraising",
+   "url": "https://www.tbsnews.net/economy/stocks/ipo-drought-set-ease-bsec-clears-tk43965cr-fundraising-1645336",
+   "source": "The Business Standard",
+   "summary": "The BSEC granted conditional clearance to Confidence Power and Energy PLC and Alliance Finance PLC to raise a combined Tk 439.65 crore through public offerings. Confidence Power plans to raise Tk 400 crore using the book-building method, while Alliance Finance proposes raising Tk 34.65 crore via fixed pricing. Additionally, Brain Station 23 PLC received consent to raise Tk 5 crore through a Qualified Investor Offer.",
+   "numbers": [
+    "Tk 439.65 crore - combined conditional IPO fundraising",
+    "Tk 400 crore - Confidence Power IPO proposal",
+    "Tk 34.65 crore - Alliance Finance IPO proposal"
+   ]
+  },
+  {
+   "title": "BB keeps digital banking restrictions until full cyber security clearance",
+   "url": "https://thefinancialexpress.com.bd/economy/bb-keeps-digital-banking-restrictions-until-full-cyber-security-clearance",
+   "source": "The Financial Express",
+   "summary": "Bangladesh Bank announced that commercial banks cannot fully restore digital banking services until obtaining complete security clearance from the National Cyber Security Agency. Precautionary measures began in late November following warnings regarding potential cyberattacks targeting financial institutions. Inspections revealed that most bank security platforms successfully thwarted attempted attacks, keeping customer deposits safe.",
+   "numbers": [
+    "14 - financial institutions warned of cyber risks",
+    "12 - banks inspected on-site by central bank teams"
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "term": "foment",
+   "pos": "verb",
+   "meaning": "to instigate or stir up trouble or rebellion",
+   "bangla": "উসকে দেওয়া বা প্ররোচিত করা",
+   "synonyms": [
+    "instigate",
+    "incite",
+    "provoke"
+   ],
+   "antonyms": [
+    "suppress",
+    "quell"
+   ],
+   "example": "Fugitive politicians must not be allowed to foment political unrest from foreign soil.",
+   "from": "Sheikh Hasina’s violence-instigating drama"
+  },
+  {
+   "term": "repeal",
+   "pos": "verb",
+   "meaning": "to officially revoke or annul a law or regulation",
+   "bangla": "রহিত করা বা বাতিল করা",
+   "synonyms": [
+    "revoke",
+    "annul",
+    "nullify"
+   ],
+   "antonyms": [
+    "enact",
+    "validate"
+   ],
+   "example": "The NBR plans to repeal statutory tax exemption orders in phases ahead of the IMF visit.",
+   "from": "Withdrawing tax exemptions: PM asks NBR to make phased plan"
+  },
+  {
+   "term": "negligible",
+   "pos": "adjective",
+   "meaning": "so small or unimportant as to be not worth considering",
+   "bangla": "নগণ্য বা তুচ্ছ",
+   "synonyms": [
+    "insignificant",
+    "trivial",
+    "minor"
+   ],
+   "antonyms": [
+    "significant",
+    "substantial"
+   ],
+   "example": "Central bank officials reported that physical damage from attempted cyberattacks was negligible.",
+   "from": "BB keeps digital banking restrictions until full cyber security clearance"
+  },
+  {
+   "term": "unabated",
+   "pos": "adjective",
+   "meaning": "continuing at full force without losing intensity",
+   "bangla": "অব্যাহত বা প্রশমিত না হওয়া",
+   "synonyms": [
+    "unchecked",
+    "relentless",
+    "unremitting"
+   ],
+   "antonyms": [
+    "subsided",
+    "moderated"
+   ],
+   "example": "Dollar purchases above official bank rates continued unabated due to high import demand.",
+   "from": "Dollar prices rise in formal, informal markets amid strong demand"
+  },
+  {
+   "term": "recess",
+   "pos": "noun",
+   "meaning": "a temporary break or period of suspension in official proceedings",
+   "bangla": "ছুটি বা মুলতবি কাল",
+   "synonyms": [
+    "adjournment",
+    "pause",
+    "break"
+   ],
+   "antonyms": [
+    "continuation",
+    "session"
+   ],
+   "example": "Banks must prepare legal filings before civil courts go into recess in December.",
+   "from": "BB relaxes lawsuit rule for writing off defaulted loans over Tk 5 lakh"
+  },
+  {
+   "term": "gambit",
+   "pos": "noun",
+   "meaning": "a calculated action intended to gain an advantage",
+   "bangla": "সুবিধা পাওয়ার জন্য পরিকল্পিত পদক্ষেপ",
+   "synonyms": [
+    "tactics",
+    "stratagem",
+    "manoeuvre"
+   ],
+   "antonyms": [
+    "blunder",
+    "miscalculation"
+   ],
+   "example": "Announcing tentative return dates was viewed as a political gambit to boost cadre morale.",
+   "from": "The absurd theatre of waiting for Hasina"
+  },
+  {
+   "term": "limbo",
+   "pos": "noun",
+   "meaning": "an uncertain or unresolved intermediate state",
+   "bangla": "অনিশ্চিত ঝুলন্ত অবস্থা",
+   "synonyms": [
+    "uncertainty",
+    "suspension",
+    "impasse"
+   ],
+   "antonyms": [
+    "certainty",
+    "resolution"
+   ],
+   "example": "The deposed political leader remained in legal limbo following her conviction.",
+   "from": "The absurd theatre of waiting for Hasina"
+  },
+  {
+   "term": "mandatory",
+   "pos": "adjective",
+   "meaning": "required by law or authoritative command",
+   "bangla": "বাধ্যতামূলক",
+   "synonyms": [
+    "compulsory",
+    "obligatory",
+    "binding"
+   ],
+   "antonyms": [
+    "optional",
+    "voluntary"
+   ],
+   "example": "Customs declarations are now mandatory when depositing foreign currency into RFCD accounts.",
+   "from": "Cash dollar sells for Tk131.80 on open market, Tk6.40 above bank rate"
+  },
+  {
+   "term": "derivatives",
+   "pos": "noun",
+   "meaning": "financial contracts whose values are derived from underlying assets",
+   "bangla": "উদ্ভূত আর্থিক চুক্তি",
+   "synonyms": [
+    "futures",
+    "options",
+    "financial contracts"
+   ],
+   "antonyms": [],
+   "example": "BSEC approved gold and silver to initiate commodity derivatives trading on the stock exchange.",
+   "from": "BSEC clears gold, silver, palm oil for Bangladesh’s first commodity futures market"
+  },
+  {
+   "term": "traceable",
+   "pos": "adjective",
+   "meaning": "able to be investigated, tracked, or located to its origin",
+   "bangla": "শনাক্তযোগ্য বা অনুসরণযোগ্য",
+   "synonyms": [
+    "trackable",
+    "identifiable",
+    "detectable"
+   ],
+   "antonyms": [
+    "untraceable",
+    "obscure"
+   ],
+   "example": "The central bank assured customers that stolen funds moved to MFS accounts remain traceable.",
+   "from": "Hacked funds remain inside banking channels, central bank says"
+  }
+ ],
+ "idioms": [
+  {
+   "phrase": "in light of",
+   "meaning": "taking into account or considering new information",
+   "bangla": "বিবেচনায় নিয়ে / কোনো কিছুর সাপেক্ষে",
+   "example": "In light of recent cyber threats, Bangladesh Bank mandated cybersecurity audits before fully restoring digital banking."
+  },
+  {
+   "phrase": "bear fruit",
+   "meaning": "to yield successful or positive results",
+   "bangla": "সফল বা ফলপ্রসূ হওয়া",
+   "example": "The government hopes revenue diversification efforts will bear fruit ahead of the upcoming IMF visit."
+  },
+  {
+   "phrase": "fall short of",
+   "meaning": "to fail to reach a required amount or standard",
+   "bangla": "প্রত্যাশিত পরিমাণের চেয়ে কম হওয়া",
+   "example": "Trust account balances fell short of the principal repayment needed for BEXIMCO's green sukuk bond."
+  }
+ ],
+ "oneWord": [
+  {
+   "clue": "a financial contract whose value is derived from an underlying asset",
+   "word": "derivative"
+  },
+  {
+   "clue": "a temporary suspension or pause of official proceedings such as court sessions",
+   "word": "recess"
+  },
+  {
+   "clue": "a formal cancellation or revoking of an existing law or tax duty",
+   "word": "repeal"
+  }
+ ],
+ "vocabQuiz": [
+  {
+   "q": "What is the synonym of 'foment' as used in political context?",
+   "options": [
+    "A) suppress",
+    "B) incite",
+    "C) mitigate",
+    "D) terminate"
+   ],
+   "answer": 1,
+   "explain": "'Foment' means to instigate or incite trouble or unrest."
+  },
+  {
+   "q": "What is the antonym of 'negligible'?",
+   "options": [
+    "A) Trivial",
+    "B) Minor",
+    "C) Substantial",
+    "D) Neglected"
+   ],
+   "answer": 2,
+   "explain": "'Negligible' means minor or insignificant, so 'substantial' is its antonym."
+  },
+  {
+   "q": "What does the phrase 'fall short of' mean?",
+   "options": [
+    "A) To exceed expectations",
+    "B) To fail to reach a required amount",
+    "C) To completely collapse",
+    "D) To delay intentionally"
+   ],
+   "answer": 1,
+   "explain": "'Fall short of' means to fail to meet or reach a specific standard or target amount."
+  },
+  {
+   "q": "Bangladesh Bank mandated that a customs declaration is __________ when depositing cash foreign currency into RFCD accounts.",
+   "options": [
+    "A) optional",
+    "B) arbitrary",
+    "C) mandatory",
+    "D) negligible"
+   ],
+   "answer": 2,
+   "explain": "'Mandatory' means required or compulsory by rule."
+  },
+  {
+   "q": "Which of the following best defines the review word 'contentious'?",
+   "options": [
+    "A) Peaceful and harmonious",
+    "B) Causing or likely to cause an argument or controversy",
+    "C) Lacking energy or strength",
+    "D) Completely clear and obvious"
+   ],
+   "answer": 1,
+   "explain": "'Contentious' describes something causing or likely to cause controversy or argument."
+  },
+  {
+   "q": "What is the meaning of the review word 'Apathy'?",
+   "options": [
+    "A) High enthusiasm",
+    "B) Deep concern",
+    "C) Lack of interest or concern",
+    "D) Strict vigilance"
+   ],
+   "answer": 2,
+   "explain": "'Apathy' refers to a complete lack of interest, enthusiasm, or concern."
+  }
+ ],
+ "focus": {
+  "topic": "Challenges and Governance Standards in Managing Defaulted Loan Write-Offs in Bangladesh",
+  "ideas": [
+   "High bank lending rates of 13-14 percent hinder enterprise competitiveness and increase non-performing loan risks.",
+   "Central bank relaxations allowing loan write-offs during court recesses provide operational flexibility but require strict 30-day legal follow-ups.",
+   "Accumulated written-off loans exceeding Tk 82,895 crore highlight structural delays in Money Loan Courts and debt recovery mechanisms.",
+   "Mandatory digitization of court filings and credit monitoring can eliminate arbitrary practices and discourage intentional defaults.",
+   "Long-term financial stability relies on improving asset recovery rather than depending heavily on balance sheet accounting adjustments."
+  ],
+  "openings": [
+   "Effective management of defaulted loan write-offs remains a critical prerequisite for maintaining liquidity discipline and public trust in Bangladesh's banking sector.",
+   "While central bank relaxations offer temporary accounting relief during judicial recesses, sustainable financial recovery requires addressing high borrowing costs and expediting judicial debt recovery."
+  ]
+ },
+ "translations": [
+  {
+   "bn": "আদালত বন্ধ থাকার সময়ে পাঁচ লাখ টাকার বেশি খেলাপি ঋণ অবলোপনের নিয়ম শিথিল করেছে বাংলাদেশ ব্যাংক।",
+   "en": "Bangladesh Bank has relaxed the rule for writing off defaulted loans exceeding Tk 5 lakh during court recesses."
+  },
+  {
+   "bn": "আইএমএফের মিশন আসার আগেই রাজস্ব খাত থেকে কর অব্যাহতি ধাপে ধাপে তুলে নেওয়ার পরিকল্পনা করা হচ্ছে।",
+   "en": "A phased plan is being prepared to withdraw tax exemptions before the IMF mission arrives."
+  },
+  {
+   "bn": "অনলাইন ব্যাংকিং সেবার নিরাপত্তা নিশ্চিত করতে কেন্দ্রীয় ব্যাংক নিবিড় তদারকি বজায় রাখছে।",
+   "en": "The central bank is maintaining close supervision to ensure the security of online banking services."
+  }
+ ],
+ "facts": [
+  "Bangladesh Bank allows banks to write off defaulted loans over Tk 5 lakh during court recesses, provided lawsuits are filed within 30 days of reopening.",
+  "The balance of written-off loans in Bangladesh's banking sector stood at Tk 82,895 crore at the end of June.",
+  "BSEC has cleared gold, silver, and crude palm oil as underlying assets for cash-settled commodity futures trading on the Chittagong Stock Exchange.",
+  "The NBR is formulating a phased strategy to withdraw tax exemptions ahead of the IMF team visit scheduled for January 18, 2027.",
+  "The open market cash US dollar rate reached Tk 131.80 following mandatory customs declaration rules for RFCD account deposits."
+ ],
+ "date": "2026-12-29",
+ "model": "gemini-3.5-flash",
+ "notes": [],
+ "review": [
+  {
+   "term": "contentious",
+   "meaning": "causing or likely to cause an argument or controversy",
+   "bangla": "বিতর্কিত",
+   "example": "The formula for allocating seats in the upper house remains a contentious political issue.",
+   "date": "2026-12-28",
+   "gap": 1
+  },
+  {
+   "term": "turbulent",
+   "meaning": "characterized by conflict, disorder, or instability",
+   "bangla": "অশান্ত / উত্তাল",
+   "example": "Commercial banks endured a turbulent year due to high non-performing loans and dollar liquidity strains.",
+   "date": "2026-12-28",
+   "gap": 1
+  },
+  {
+   "term": "juxtaposition",
+   "meaning": "the placement of two contrasting things side by side",
+   "bangla": "পাশাপাশি অবস্থান বা তুলনা",
+   "example": "The juxtaposition of a credit crunch in the private sector and high government borrowing reveals fiscal imbalances.",
+   "date": "2026-12-28",
+   "gap": 1
+  },
+  {
+   "term": "Apathy",
+   "meaning": "lack of interest, enthusiasm, or concern",
+   "bangla": "উদাসীনতা",
+   "example": "Public apathy toward environmental regulations allows pollution to continue unchecked.",
+   "date": "2026-12-26",
+   "gap": 3
+  },
+  {
+   "term": "Siphoned",
+   "meaning": "to draw off or transfer money illegally",
+   "bangla": "অবৈধভাবে সরিয়ে নেওয়া",
+   "example": "Hackers siphoned millions from the bank's digital accounts.",
+   "date": "2026-12-26",
+   "gap": 3
+  },
+  {
+   "term": "Complacency",
+   "meaning": "a feeling of smug or uncritical satisfaction with oneself",
+   "bangla": "আত্মতুষ্টি",
+   "example": "The finance minister warned that there is no room for complacency regarding cybersecurity.",
+   "date": "2026-12-26",
+   "gap": 3
+  },
+  {
+   "term": "Syphoned",
+   "meaning": "to illegally or secretly move money from one place to another",
+   "bangla": "সরিয়ে ফেলা",
+   "example": "Hackers syphoned money from several customer accounts using AI-driven cyberattacks.",
+   "date": "2026-12-22",
+   "gap": 7
+  },
+  {
+   "term": "Precautionary",
+   "meaning": "done to prevent something unpleasant or dangerous from happening",
+   "bangla": "সতর্কতামূলক",
+   "example": "Banks took precautionary measures by suspending digital services during the cyber alert.",
+   "date": "2026-12-22",
+   "gap": 7
+  },
+  {
+   "term": "Interoperability",
+   "meaning": "the ability of computer systems or software to exchange and make use of information",
+   "bangla": "আন্তঃকার্যক্ষমতা",
+   "example": "The shutdown of banking gateways severely affected the interoperability between banks and MFS providers.",
+   "date": "2026-12-22",
+   "gap": 7
+  }
+ ]
+}
