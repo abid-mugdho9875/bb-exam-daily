@@ -1,0 +1,439 @@
+{
+ "headline": "Bangladesh Bank is introducing an electronic interbank dollar trading platform to increase transparency and market efficiency as exchange rate volatility persists.",
+ "keyFigures": [
+  {
+   "value": "125.34",
+   "label": "Interbank dollar rate (Tk)"
+  },
+  {
+   "value": "131.80",
+   "label": "Open market cash dollar (Tk)"
+  },
+  {
+   "value": "34.31 billion",
+   "label": "Foreign exchange reserves (USD)"
+  },
+  {
+   "value": "30,177 crore",
+   "label": "Disbursed incentive funds (Tk)"
+  },
+  {
+   "value": "5,688",
+   "label": "DSEX index points"
+  }
+ ],
+ "editorials": [
+  {
+   "title": "Bring trafficking kingpins to book",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/bring-trafficking-kingpins-book-4372821",
+   "source": "The Daily Star",
+   "summary": "Human trafficking remains a critical issue with a conviction rate of only 4 percent due to weak investigations and powerful patronage. Masterminds often evade justice by intimidating witnesses, while victims from poor backgrounds struggle to recover their losses. The government must prioritize specialized training for law enforcers and demonstrate strong political will to break this cycle of impunity.",
+   "examUse": "Essay on Human Rights or Social Challenges in Bangladesh."
+  },
+  {
+   "title": "Verify overseas jobs before clearance",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/verify-overseas-jobs-clearance-4372106",
+   "source": "The Daily Star",
+   "summary": "Despite new rules, authorities have cleared thousands of workers for high-risk destinations like Russia and Ukraine, raising concerns about worker safety. Many migrants are lured by fake job offers, only to face exploitation or forced military service. The government must stop clearing jobs that cannot be verified and establish an emergency crisis cell to protect vulnerable workers.",
+   "examUse": "Focus writing on Migration Policy or Human Trafficking."
+  }
+ ],
+ "news": [
+  {
+   "title": "Electronic platform soon for banks to trade dollar",
+   "url": "https://thefinancialexpress.com.bd/trade/electronic-platform-soon-for-banks-to-trade-dollar",
+   "source": "The Financial Express",
+   "summary": "Bangladesh Bank is launching an automated 'matching order' system in January to make interbank dollar trading more transparent. This move aims to reduce discretionary regulatory intervention and reflect actual market exchange rates.",
+   "numbers": [
+    "January launch"
+   ]
+  },
+  {
+   "title": "Interbank dollar rate crosses Tk 125 for first time",
+   "url": "https://thefinancialexpress.com.bd/economy/interbank-dollar-rate-crosses-tk-125-for-first-time",
+   "source": "The Financial Express",
+   "summary": "The interbank exchange rate hit a record high of Tk 125.34 due to mounting import pressure for fuel and essential goods. Sluggish export and remittance growth have further strained foreign exchange reserves.",
+   "numbers": [
+    "Tk 125.34 rate"
+   ]
+  },
+  {
+   "title": "Stocks rally on renewed investor confidence",
+   "url": "https://www.tbsnews.net/economy/stocks/stocks-rally-renewed-investor-confidence-turnover-jumps-23-tk1087cr-1646566",
+   "source": "The Business Standard",
+   "summary": "The Dhaka Stock Exchange saw a significant boost in indices and turnover as political uncertainty eased and the central bank cut the policy rate. Investors are showing renewed interest following the resumption of IPO approvals.",
+   "numbers": [
+    "Tk 1,087cr turnover"
+   ]
+  },
+  {
+   "title": "Cenbank disburses over Tk30,000cr from incentive fund",
+   "url": "https://www.tbsnews.net/economy/banking/banks-disburse-tk30177cr-tk60000cr-incentive-package-1646501",
+   "source": "The Business Standard",
+   "summary": "Bangladesh Bank has released over 50% of its Tk 60,000 crore incentive package to support struggling industries. The central bank relaxed previous legal conditions to speed up the disbursement process.",
+   "numbers": [
+    "Tk 30,177cr disbursed"
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "term": "Impunity",
+   "pos": "noun",
+   "meaning": "exemption from punishment or negative consequences",
+   "bangla": "শাস্তি থেকে মুক্তি",
+   "synonyms": [
+    "exemption",
+    "immunity"
+   ],
+   "antonyms": [
+    "liability"
+   ],
+   "example": "The government must act to break the cycle of impunity for human trafficking kingpins.",
+   "from": "Bring trafficking kingpins to book"
+  },
+  {
+   "term": "Discretionary",
+   "pos": "adjective",
+   "meaning": "based on individual judgment rather than fixed rules",
+   "bangla": "বিবেচনামূলক",
+   "synonyms": [
+    "optional",
+    "arbitrary"
+   ],
+   "antonyms": [
+    "mandatory"
+   ],
+   "example": "The new electronic platform reduces the scope for discretionary intervention in dollar trading.",
+   "from": "Electronic platform soon for banks to trade dollar"
+  },
+  {
+   "term": "Volatility",
+   "pos": "noun",
+   "meaning": "tendency to change rapidly and unpredictably",
+   "bangla": "অস্থিরতা",
+   "synonyms": [
+    "instability",
+    "fluctuation"
+   ],
+   "antonyms": [
+    "stability"
+   ],
+   "example": "The foreign exchange market is experiencing high volatility due to import pressure.",
+   "from": "Interbank dollar rate crosses Tk 125 for first time"
+  },
+  {
+   "term": "Sluggish",
+   "pos": "adjective",
+   "meaning": "moving or reacting slowly; lacking energy",
+   "bangla": "মন্থর",
+   "synonyms": [
+    "slow",
+    "lethargic"
+   ],
+   "antonyms": [
+    "brisk"
+   ],
+   "example": "Sluggish export growth has contributed to the current dollar shortage.",
+   "from": "Interbank dollar rate crosses Tk 125 for first time"
+  },
+  {
+   "term": "Diversification",
+   "pos": "noun",
+   "meaning": "the process of enlarging or varying a range of products or fields",
+   "bangla": "বৈচিত্র্যকরণ",
+   "synonyms": [
+    "variation",
+    "expansion"
+   ],
+   "antonyms": [],
+   "example": "Bangladesh needs market diversification to increase its overseas employment potential.",
+   "from": "We have to rethink labour migration"
+  },
+  {
+   "term": "Threshold",
+   "pos": "noun",
+   "meaning": "a level or point at which something starts or changes",
+   "bangla": "প্রারম্ভিক সীমা",
+   "synonyms": [
+    "limit",
+    "brink"
+   ],
+   "antonyms": [],
+   "example": "Banks must meet a specific capital adequacy threshold to qualify for higher car allowances.",
+   "from": "Bank chiefs qualify for Tk 15m cars if classified loan ratio stays below 10pc"
+  },
+  {
+   "term": "Overrun",
+   "pos": "verb",
+   "meaning": "to exceed an expected limit or amount",
+   "bangla": "সীমা অতিক্রম করা",
+   "synonyms": [
+    "exceed",
+    "surpass"
+   ],
+   "antonyms": [],
+   "example": "Subsidy spending has already overrun the annual budget allocation.",
+   "from": "Subsidy spending overruns annual allocation in just 5.5 months"
+  },
+  {
+   "term": "Austerity",
+   "pos": "noun",
+   "meaning": "sternness or severity; strict economy in spending",
+   "bangla": "মিতব্যয়িতা",
+   "synonyms": [
+    "frugality",
+    "thrift"
+   ],
+   "antonyms": [
+    "extravagance"
+   ],
+   "example": "The government is advised to adopt austerity measures during this economic crisis.",
+   "from": "Subsidy spending overruns annual allocation in just 5.5 months"
+  },
+  {
+   "term": "Discrepancy",
+   "pos": "noun",
+   "meaning": "a lack of compatibility or similarity between two facts",
+   "bangla": "অসামঞ্জস্য",
+   "synonyms": [
+    "inconsistency",
+    "mismatch"
+   ],
+   "antonyms": [
+    "conformity"
+   ],
+   "example": "Customers can report any discrepancy in dollar rates charged by money changers.",
+   "from": "Cash dollar sells for Tk131.80 on open market"
+  },
+  {
+   "term": "Resumption",
+   "pos": "noun",
+   "meaning": "the action of beginning something again after a pause",
+   "bangla": "পুনরায় শুরু",
+   "synonyms": [
+    "restart",
+    "recommencement"
+   ],
+   "antonyms": [
+    "suspension"
+   ],
+   "example": "Banks must file cases within 30 days of the resumption of court proceedings.",
+   "from": "BB eases lawsuit rule for bad loan write-offs above Tk5 lakh"
+  }
+ ],
+ "idioms": [
+  {
+   "phrase": "Drive home",
+   "meaning": "to make something clearly understood",
+   "bangla": "ভালোভাবে বুঝিয়ে দেওয়া",
+   "example": "Recent media reports drive home the fact that human trafficking is a growing crisis."
+  },
+  {
+   "phrase": "Turn a blind eye",
+   "meaning": "to ignore something intentionally",
+   "bangla": "দেখেও না দেখার ভান করা",
+   "example": "Authorities must not turn a blind eye to the illegal activities of recruiting agencies."
+  },
+  {
+   "phrase": "On the sidelines",
+   "meaning": "not actively involved in a main event",
+   "bangla": "পার্শ্ববর্তী অবস্থানে থাকা",
+   "example": "Investors who remained on the sidelines are now returning to the stock market."
+  }
+ ],
+ "oneWord": [
+  {
+   "clue": "a person who is sent to represent a country or organization",
+   "word": "delegate"
+  },
+  {
+   "clue": "a person who lends money at very high interest",
+   "word": "usurer"
+  },
+  {
+   "clue": "the action of saving or protecting something from harm",
+   "word": "preservation"
+  }
+ ],
+ "vocabQuiz": [
+  {
+   "q": "What is the synonym of 'Impunity'?",
+   "options": [
+    "Liability",
+    "Immunity",
+    "Punishment",
+    "Accountability"
+   ],
+   "answer": 1,
+   "explain": "Impunity means exemption from punishment."
+  },
+  {
+   "q": "What is the antonym of 'Sluggish'?",
+   "options": [
+    "Brisk",
+    "Slow",
+    "Lethargic",
+    "Dull"
+   ],
+   "answer": 0,
+   "explain": "Brisk means active and energetic, opposite to sluggish."
+  },
+  {
+   "q": "Which word means 'to exceed an expected limit'?",
+   "options": [
+    "Austerity",
+    "Overrun",
+    "Discrepancy",
+    "Threshold"
+   ],
+   "answer": 1,
+   "explain": "Overrun means to exceed a limit."
+  },
+  {
+   "q": "Choose the correct meaning of 'Drive home'.",
+   "options": [
+    "To travel by car",
+    "To ignore facts",
+    "To make something clearly understood",
+    "To start a business"
+   ],
+   "answer": 2,
+   "explain": "Drive home means to emphasize a point until it is understood."
+  },
+  {
+   "q": "What is the meaning of 'foment' (Review Word)?",
+   "options": [
+    "To calm down",
+    "To instigate trouble",
+    "To ignore",
+    "To analyze"
+   ],
+   "answer": 1,
+   "explain": "Foment means to stir up or instigate."
+  },
+  {
+   "q": "What is the meaning of 'repeal' (Review Word)?",
+   "options": [
+    "To enforce",
+    "To revoke a law",
+    "To create",
+    "To debate"
+   ],
+   "answer": 1,
+   "explain": "Repeal means to officially annul a law."
+  }
+ ],
+ "focus": {
+  "topic": "The necessity of market-based reforms in the banking sector",
+  "ideas": [
+   "The role of electronic platforms in ensuring transparent dollar trading.",
+   "Impact of interest rate policies on private sector competitiveness.",
+   "Balancing regulatory oversight with market flexibility.",
+   "The importance of digitizing government services to reduce corruption.",
+   "Strategies for managing non-performing loans through better institutional governance."
+  ],
+  "openings": [
+   "The introduction of an electronic matching platform for interbank dollar transactions marks a significant shift toward a more transparent and market-driven financial system in Bangladesh.",
+   "As the banking sector faces challenges with liquidity and exchange rate volatility, the move toward digital, automated systems is essential to restore market discipline and investor confidence."
+  ]
+ },
+ "translations": [
+  {
+   "bn": "বাংলাদেশ ব্যাংক ডলার বাণিজ্যে স্বচ্ছতা আনতে একটি ইলেকট্রনিক প্ল্যাটফর্ম চালু করতে যাচ্ছে।",
+   "en": "Bangladesh Bank is set to introduce an electronic platform to bring transparency to dollar trading."
+  },
+  {
+   "bn": "শেয়ার বাজারে বিনিয়োগকারীদের আস্থা বাড়ছে কারণ রাজনৈতিক অনিশ্চয়তা হ্রাস পাচ্ছে।",
+   "en": "Investor confidence in the stock market is rising as political uncertainty is easing."
+  },
+  {
+   "bn": "সরকার স্থানীয় পণ্যগুলোকে বিশ্ববাজারে নিয়ে যাওয়ার লক্ষ্য নির্ধারণ করেছে।",
+   "en": "The government has set a goal to take local products to global markets."
+  }
+ ],
+ "facts": [
+  "The interbank dollar exchange rate reached Tk 125.34 on Monday.",
+  "Bangladesh Bank has disbursed over Tk 30,000 crore from its incentive package for struggling industries.",
+  "The DSEX index rose by 54 points to close at 5,688.",
+  "Banks with a classified loan ratio below 10% can now purchase cars up to Tk 1.5 crore for their top executives.",
+  "The government has cut the Annual Development Programme (ADP) by Tk 600 billion to meet rising subsidy demands."
+ ],
+ "date": "2026-12-30",
+ "model": "gemini-3.1-flash-lite",
+ "notes": [],
+ "review": [
+  {
+   "term": "foment",
+   "meaning": "to instigate or stir up trouble or rebellion",
+   "bangla": "উসকে দেওয়া বা প্ররোচিত করা",
+   "example": "Fugitive politicians must not be allowed to foment political unrest from foreign soil.",
+   "date": "2026-12-29",
+   "gap": 1
+  },
+  {
+   "term": "repeal",
+   "meaning": "to officially revoke or annul a law or regulation",
+   "bangla": "রহিত করা বা বাতিল করা",
+   "example": "The NBR plans to repeal statutory tax exemption orders in phases ahead of the IMF visit.",
+   "date": "2026-12-29",
+   "gap": 1
+  },
+  {
+   "term": "negligible",
+   "meaning": "so small or unimportant as to be not worth considering",
+   "bangla": "নগণ্য বা তুচ্ছ",
+   "example": "Central bank officials reported that physical damage from attempted cyberattacks was negligible.",
+   "date": "2026-12-29",
+   "gap": 1
+  },
+  {
+   "term": "Bulwark",
+   "meaning": "a defensive wall or protective shield against a threat",
+   "bangla": "সুরক্ষাকবচ / প্রতিরক্ষা প্রাচীর",
+   "example": "Mandating positive operating cash flows serves as a bulwark against paper profit manipulation in capital markets.",
+   "date": "2026-12-27",
+   "gap": 3
+  },
+  {
+   "term": "Scrutiny",
+   "meaning": "critical observation or detailed examination",
+   "bangla": "কঠোর পর্যবেক্ষণ / পুঙ্খানুপুঙ্খ পরীক্ষা",
+   "example": "All financial applications under the special exit facility must undergo rigorous board-level scrutiny.",
+   "date": "2026-12-27",
+   "gap": 3
+  },
+  {
+   "term": "Callousness",
+   "meaning": "insensitive and cruel disregard for others",
+   "bangla": "নিষ্ঠুরতা / উদাসীনতা",
+   "example": "Operating dangerous public rides without routine checks reflects extreme callousness toward public safety.",
+   "date": "2026-12-27",
+   "gap": 3
+  },
+  {
+   "term": "Unsubstantiated",
+   "meaning": "not supported or proven by evidence",
+   "bangla": "ভিত্তিহীন / প্রমাণহীন",
+   "example": "The central bank dismissed unsubstantiated rumours regarding liquidity shortages in commercial banks.",
+   "date": "2026-12-23",
+   "gap": 7
+  },
+  {
+   "term": "Autonomy",
+   "meaning": "the freedom or capacity to act independently",
+   "bangla": "স্বায়ত্তশাসন / স্বাধীনতা",
+   "example": "Editorial autonomy is essential for news agencies to deliver objective reporting.",
+   "date": "2026-12-23",
+   "gap": 7
+  },
+  {
+   "term": "Elusive",
+   "meaning": "difficult to find, achieve, or catch",
+   "bangla": "ধরা-ছোঁয়ার বাইরে / দুষ্প্রাপ্য",
+   "example": "Achieving double-digit revenue growth remained elusive due to ongoing supply chain bottlenecks.",
+   "date": "2026-12-23",
+   "gap": 7
+  }
+ ]
+}
