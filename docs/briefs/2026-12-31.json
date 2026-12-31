@@ -1,0 +1,483 @@
+{
+ "headline": "Bangladesh Bank readies its upcoming monetary policy and relaxes bank executive vehicle limits, while the World Bank outlines a $10 billion structural reform plan for Bangladesh.",
+ "keyFigures": [
+  {
+   "value": "7.97%",
+   "label": "Inflation, November 2026"
+  },
+  {
+   "value": "4.14%",
+   "label": "Provisional GDP Growth, FY2026"
+  },
+  {
+   "value": "$16.74 billion",
+   "label": "Remittance Inflow, July-Dec FY27"
+  },
+  {
+   "value": "$10 billion",
+   "label": "Proposed World Bank CPF Financing"
+  },
+  {
+   "value": "17%",
+   "label": "DSEX Index Growth in 2026"
+  }
+ ],
+ "editorials": [
+  {
+   "title": "A fire will not put out the fire",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/fire-will-not-put-out-the-fire-4373711",
+   "source": "The Daily Star",
+   "summary": "Following announcements by deposed political leaders, acts of mob vigilantism and property destruction targeting opposition and ruling party affiliates have escalated across Bangladesh. Frontline political actors are resorting to extrajudicial intimidation and property demolition rather than permitting joint security forces to enforce law and order. Political parties must practice restraint, reject mob violence, and uphold due process under the rule of law to stabilize the country.",
+   "examUse": "Essays on rule of law vs extrajudicial justice, political stability and economic development, and good governance."
+  },
+  {
+   "title": "Why is justice still so elusive for rape victims?",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/why-justice-still-so-elusive-rape-victims-4373016",
+   "source": "The Daily Star",
+   "summary": "A preliminary study highlights widespread institutional and social barriers that prevent victims of sexual violence from securing justice in Bangladesh. Most incidents occur in daylight and involve known individuals, yet victims face financial constraints, political interference, and social stigma, resulting in convictions in only 8 percent of cases. Timely forensic support, legal aid, and strict police accountability are essential to eliminate systemic impunity.",
+   "examUse": "Focus writing on gender equality, social protection, judicial reforms, and institutional accountability in Bangladesh."
+  },
+  {
+   "title": "We must turn economic stabilisation into recovery in 2027",
+   "url": "https://www.thedailystar.net/opinion/views/macro-mirror/news/we-must-turn-economic-stabilisation-recovery-2027-4374056",
+   "source": "The Daily Star",
+   "summary": "While external-sector stability improved in 2026, domestic economic activity in Bangladesh remains hampered by elevated inflation, subdued private credit growth, and stagnant industrial manufacturing. GDP growth for FY2026 is provisionally estimated at 4.14 percent, while the central bank has gradually reduced policy rates to encourage investment. Transforming temporary stabilization into durable economic growth in FY2027 requires coordinated monetary easing, structural reforms, and enhanced energy security.",
+   "examUse": "Written essays and focus writing on macroeconomic management, monetary policy transmission, inflation control, and growth strategies for Bangladesh."
+  }
+ ],
+ "news": [
+  {
+   "title": "Lending framework prods reforms in banking, fiscal, energy fields",
+   "url": "https://thefinancialexpress.com.bd/economy/lending-framework-prods-reforms-in-banking-fiscal-energy-fields",
+   "source": "The Financial Express",
+   "summary": "The World Bank is finalizing a $10-billion Country Partnership Framework (CPF) for FY2027-34 focused on deep structural reforms across Bangladesh's banking, energy, and fiscal sectors. The framework prioritizes tackling non-performing loans, restoring central bank independence, expanding the tax base, and rationalizing exemptions. Government working groups are currently reviewing the proposed terms to assess implementation feasibility.",
+   "numbers": [
+    "$10 billion lending plan",
+    "FY2027-34 partnership period"
+   ]
+  },
+  {
+   "title": "Remittance inflow rises 4.1pc to $16.74 billion so far",
+   "url": "https://thefinancialexpress.com.bd/economy/remittance-inflow-rises-41pc-to-1674-billion-so-far",
+   "source": "The Financial Express",
+   "summary": "Inward remittance receipts in Bangladesh grew by 4.1 percent to $16.74 billion during the July-December period of FY2026-27 compared to the corresponding period last year. However, monthly remittance figures for December fell by 23.6 percent year-on-year to $2.323 billion. Overall earnings remain positive, supporting the external balance of payments.",
+   "numbers": [
+    "$16.74 billion in 6 months",
+    "4.1% overall growth"
+   ]
+  },
+  {
+   "title": "Bank chiefs qualify for Tk 15m cars if classified loan ratio stays below 10pc",
+   "url": "https://thefinancialexpress.com.bd/economy/bank-chiefs-qualify-for-tk-15m-cars-if-classified-loan-ratio-stays-below-10pc",
+   "source": "The Financial Express",
+   "summary": "Bangladesh Bank issued a circular raising the vehicle allowance cap to Tk 15 million for bank chairmen and managing directors whose institutions maintain a classified loan ratio under 10 percent and a CRAR of at least 12.5 percent. Banks that fail to meet these financial strength metrics will remain subject to the previous ceilings of Tk 5 million for regular cars and Tk 10 million for SUVs. The central bank also instructed financial institutions to prefer locally assembled, electric, or hybrid vehicles.",
+   "numbers": [
+    "Tk 15 million ceiling",
+    "Under 10% classified loan threshold"
+   ]
+  },
+  {
+   "title": "BB extends loan exit facility deadline to 31 Jan, a lifeline for stalled cases like JMI Gas",
+   "url": "https://www.tbsnews.net/economy/banking/bb-extends-loan-settlement-deadline-under-special-exit-facility-1647041",
+   "source": "The Business Standard",
+   "summary": "Bangladesh Bank extended the processing deadline for its one-time loan exit facility to 31 January 2027, allowing commercial banks additional time to resolve pending default cases. Nearly 52,000 defaulted borrowers have applied to settle loans valued at Tk 51,458 crore under the interest-waiver policy. The extension provides relief to complex settlement disputes between commercial banks and major corporate defaulters.",
+   "numbers": [
+    "31 January 2027 extended deadline",
+    "Tk 51,458 crore total disputed loans"
+   ]
+  },
+  {
+   "title": "Bangladesh to contest US proposal for up to 18 per cent tariff",
+   "url": "https://thefinancialexpress.com.bd/trade/bangladesh-to-contest-us-proposal-for-up-to-18-per-cent-tariff",
+   "source": "The Financial Express",
+   "summary": "Bangladesh is preparing a official position paper to challenge a proposed US additional tariff of up to 18 percent on its merchandise exports. Using US economic metrics, Bangladesh will demonstrate that its manufacturing sector comprises 21.9 percent of GDP and is driven by comparative market advantage rather than state-directed excess capacity.",
+   "numbers": [
+    "Up to 18% proposed US tariff",
+    "21.9% manufacturing share of GDP"
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "term": "Incendiary",
+   "pos": "adjective",
+   "meaning": "tending to stir up conflict, anger, or violence",
+   "bangla": "উস্কানিমূলক / উত্তেজক",
+   "synonyms": [
+    "inflammatory",
+    "provocative",
+    "instigative"
+   ],
+   "antonyms": [
+    "calming",
+    "pacifying"
+   ],
+   "example": "Political leaders should avoid making incendiary public statements during sensitive national transitions.",
+   "from": "A fire will not put out the fire"
+  },
+  {
+   "term": "Instigate",
+   "pos": "verb",
+   "meaning": "to provoke, incite, or bring about an action or event",
+   "bangla": "প্ররোচিত করা / উস্কানি দেওয়া",
+   "synonyms": [
+    "incite",
+    "provoke",
+    "foment"
+   ],
+   "antonyms": [
+    "suppress",
+    "deter"
+   ],
+   "example": "Unscrupulous elements tried to instigate labor unrest in the industrial zone.",
+   "from": "A fire will not put out the fire"
+  },
+  {
+   "term": "Indictment",
+   "pos": "noun",
+   "meaning": "a formal charge or strong expression of condemnation",
+   "bangla": "অভিযুক্তকরণ / তীব্র নিন্দা",
+   "synonyms": [
+    "accusation",
+    "condemnation",
+    "censure"
+   ],
+   "antonyms": [
+    "vindication",
+    "praise"
+   ],
+   "example": "The rising proportion of non-performing loans is a severe indictment of weak corporate governance in banking.",
+   "from": "Why is justice still so elusive for rape victims?"
+  },
+  {
+   "term": "Stagnant",
+   "pos": "adjective",
+   "meaning": "showing no activity, movement, or economic growth",
+   "bangla": "স্থবির / অলস",
+   "synonyms": [
+    "inactive",
+    "sluggish",
+    "dormant"
+   ],
+   "antonyms": [
+    "dynamic",
+    "flourishing"
+   ],
+   "example": "Private sector investment remained stagnant due to political uncertainty and credit constraints.",
+   "from": "We must turn economic stabilisation into recovery in 2027"
+  },
+  {
+   "term": "Rekindle",
+   "pos": "verb",
+   "meaning": "to revive, renew, or reignite interest or activity",
+   "bangla": "পুনরায় প্রজ্বলিত করা / পুনরায় জাগিয়ে তোলা",
+   "synonyms": [
+    "revive",
+    "reignite",
+    "renew"
+   ],
+   "antonyms": [
+    "extinguish",
+    "suppress"
+   ],
+   "example": "Reintroducing the lottery allocation system helped rekindle retail investor interest in primary share offerings.",
+   "from": "BO accounts on the rise: IPO lottery rekindles investor interest"
+  },
+  {
+   "term": "Bolster",
+   "pos": "verb",
+   "meaning": "to support, strengthen, or reinforce",
+   "bangla": "শক্তিশালী করা / সহায়তা করা",
+   "synonyms": [
+    "strengthen",
+    "fortify",
+    "shore up"
+   ],
+   "antonyms": [
+    "undermine",
+    "weaken"
+   ],
+   "example": "The bank issued rights shares to bolster its capital adequacy ratio in line with central bank regulations.",
+   "from": "UCB chair, associates plan to buy 19.65cr shares worth Tk179cr"
+  },
+  {
+   "term": "Prerequisite",
+   "pos": "noun",
+   "meaning": "a condition or requirement that must be met before something else can happen",
+   "bangla": "পূর্বশর্ত",
+   "synonyms": [
+    "precondition",
+    "requirement",
+    "necessity"
+   ],
+   "antonyms": [
+    "option"
+   ],
+   "example": "Institutional transparency is an essential prerequisite for attracting foreign direct investment.",
+   "from": "Lending framework prods reforms in banking, fiscal, energy fields"
+  },
+  {
+   "term": "Calibrate",
+   "pos": "verb",
+   "meaning": "to adjust precisely to fit specific conditions or targets",
+   "bangla": "নির্ভুলভাবে সামঞ্জস্য করা",
+   "synonyms": [
+    "adjust",
+    "fine-tune",
+    "regulate"
+   ],
+   "antonyms": [
+    "disarrange"
+   ],
+   "example": "Bangladesh Bank must carefully calibrate its monetary policy rate to curb inflation while supporting private investment.",
+   "from": "Lending framework prods reforms in banking, fiscal, energy fields"
+  },
+  {
+   "term": "Triage",
+   "pos": "verb",
+   "meaning": "to sort and prioritize items or institutions based on urgency and viability",
+   "bangla": "জরুরী বা কার্যক্ষমতার ভিত্তিতে বিন্যস্ত করা",
+   "synonyms": [
+    "prioritize",
+    "categorize",
+    "sort"
+   ],
+   "antonyms": [
+    "mix"
+   ],
+   "example": "Regulators need to triage distressed financial institutions to protect depositors and prevent systemic risk.",
+   "from": "Lending framework prods reforms in banking, fiscal, energy fields"
+  },
+  {
+   "term": "Transient",
+   "pos": "adjective",
+   "meaning": "lasting only for a short period of time; impermanent",
+   "bangla": "ক্ষণস্থায়ী / সাময়িক",
+   "synonyms": [
+    "temporary",
+    "fleeting",
+    "ephemeral"
+   ],
+   "antonyms": [
+    "permanent",
+    "lasting"
+   ],
+   "example": "Engineers tested the nuclear power facility under both steady-state and transient operational conditions.",
+   "from": "Trial commercial operation of Rooppur Unit-1"
+  }
+ ],
+ "idioms": [
+  {
+   "phrase": "Bring to book",
+   "meaning": "to punish someone or hold them accountable for wrongdoing",
+   "bangla": "শাস্তির আওতায় আনা / জবাবদিহিতার মুখোমুখি করা",
+   "example": "Financial offenders who misappropriate bank funds must be brought to book under strict legal standards."
+  },
+  {
+   "phrase": "Shore up",
+   "meaning": "to support, strengthen, or prevent the decline of something",
+   "bangla": "শক্তিশালী করা বা পতন ঠেকানো",
+   "example": "The central bank introduced new monetary guidelines to shore up foreign exchange reserves."
+  },
+  {
+   "phrase": "Level the playing field",
+   "meaning": "to create a situation where all participants have equal opportunities",
+   "bangla": "সবার জন্য সমান সুযোগ সৃষ্টি করা",
+   "example": "Eliminating discretionary tax exemptions helps level the playing field for private sector businesses."
+  }
+ ],
+ "oneWord": [
+  {
+   "clue": "a situation in which a country imports more goods and services than it exports",
+   "word": "trade deficit"
+  },
+  {
+   "clue": "the failure of a borrower to meet financial obligations or repay a debt",
+   "word": "default"
+  },
+  {
+   "clue": "a official tax or duty imposed on goods imported into or exported from a country",
+   "word": "tariff"
+  }
+ ],
+ "vocabQuiz": [
+  {
+   "q": "What is the synonym of the word 'Incendiary'?",
+   "options": [
+    "Tranquil",
+    "Inflammatory",
+    "Indifferent",
+    "Subdued"
+   ],
+   "answer": 1,
+   "explain": "'Incendiary' means tending to stir up conflict or violence, matching 'inflammatory'."
+  },
+  {
+   "q": "Which of the following is an antonym for 'Stagnant'?",
+   "options": [
+    "Sluggish",
+    "Dormant",
+    "Dynamic",
+    "Inactive"
+   ],
+   "answer": 2,
+   "explain": "'Stagnant' means inactive or showing no growth, so 'dynamic' is its opposite."
+  },
+  {
+   "q": "What does the phrase 'Level the playing field' mean?",
+   "options": [
+    "To flatten a piece of land",
+    "To create equal opportunities for everyone",
+    "To favor large corporations in business",
+    "To strictly enforce athletic ground rules"
+   ],
+   "answer": 1,
+   "explain": "'Level the playing field' means making conditions fair and equal for all participants."
+  },
+  {
+   "q": "Choose the correct word to fill in the blank: 'Commercial banks issued rights shares to ________ their capital base.'",
+   "options": [
+    "instigate",
+    "bolster",
+    "indict",
+    "triage"
+   ],
+   "answer": 1,
+   "explain": "'Bolster' means to strengthen or support, fitting the context of improving capital."
+  },
+  {
+   "q": "What is the meaning of the review word 'Discretionary'?",
+   "options": [
+    "Mandatory by statutory law",
+    "Based on individual judgment rather than fixed rules",
+    "Relating to strict regulatory control",
+    "Characterized by severe social conflict"
+   ],
+   "answer": 1,
+   "explain": "'Discretionary' means subject to individual judgment rather than mandatory rules."
+  },
+  {
+   "q": "Which review word refers to illegally transferring money from one account to another?",
+   "options": [
+    "Siphoned",
+    "Juxtaposition",
+    "Malaise",
+    "Arbitrary"
+   ],
+   "answer": 0,
+   "explain": "'Siphoned' means illegally diverting or transferring money."
+  }
+ ],
+ "focus": {
+  "topic": "Macroeconomic Stabilization and Structural Reforms for Economic Recovery in Bangladesh",
+  "ideas": [
+   "Harmonizing monetary policy easing with fiscal discipline to curb persistent inflation while supporting private investment.",
+   "Implementing comprehensive banking sector reforms to resolve non-performing loans, recapitalize viable institutions, and improve corporate governance.",
+   "Ensuring reliable and affordable energy supply to boost stagnant private industrial growth and manufacturing exports.",
+   "Expanding the domestic tax base and rationalizing exemptions to generate fiscal space for key public infrastructure.",
+   "Proactively defending trade interests and diversifying export products to counter external trade restrictions and high tariffs."
+  ],
+  "openings": [
+   "Translating recent external-sector stabilization into robust, sustainable economic recovery requires Bangladesh to address deep-seated structural vulnerabilities through coordinated macroeconomic reforms.",
+   "As Bangladesh navigates high domestic inflation and tight credit conditions, successful banking sector overhaul and prudent monetary management remain critical to restoring investor confidence in FY2027."
+  ]
+ },
+ "translations": [
+  {
+   "bn": "খেলাপি ঋণের অনুপাত ১০ শতাংশের নিচে রাখতে পারলে ব্যাংক নির্বাহীদের জন্য গাড়ি কেনার সীমা বাড়ানো হবে।",
+   "en": "The car purchase limit for bank executives will be increased if the non-performing loan ratio is maintained below 10 percent."
+  },
+  {
+   "bn": "পুঁজিবাজারে বিনিয়োগকারীদের নতুন করে আশাবাদী করতে লটারি ভিত্তিক আইপিও বরাদ্দ ব্যবস্থা চালু করা হয়েছে।",
+   "en": "The lottery-based IPO allocation system has been reintroduced to rekindle optimism among stock market investors."
+  },
+  {
+   "bn": "বিশ্বব্যাংক বাংলাদেশের ব্যাংকিং ও জ্বালানি খাতের সংস্কারের জন্য ১০ বিলিয়ন ডলারের ঋণ কাঠামো চূড়ান্ত করছে।",
+   "en": "The World Bank is finalizing a $10 billion lending framework to support structural reforms in Bangladesh's banking and energy sectors."
+  }
+ ],
+ "facts": [
+  "Inward remittance inflow to Bangladesh reached $16.74 billion in the first six months of FY2026-27, registering a 4.1 percent YoY growth.",
+  "Bangladesh Bank announced a policy rate reduction to 9 percent effective January 2027 to stimulate business activity.",
+  "The World Bank projects Bangladesh's gross domestic product growth at 3.4 percent for FY2027.",
+  "Rooppur Nuclear Power Plant Unit 1 has entered trial commercial operation, progressing toward its total plant capacity of 2,400 MW.",
+  "Provisional estimates put Bangladesh's GDP growth at 4.14 percent for FY2026, up from 3.49 percent in FY2025."
+ ],
+ "date": "2026-12-31",
+ "model": "gemini-3.5-flash",
+ "notes": [],
+ "review": [
+  {
+   "term": "Impunity",
+   "meaning": "exemption from punishment or negative consequences",
+   "bangla": "শাস্তি থেকে মুক্তি",
+   "example": "The government must act to break the cycle of impunity for human trafficking kingpins.",
+   "date": "2026-12-30",
+   "gap": 1
+  },
+  {
+   "term": "Discretionary",
+   "meaning": "based on individual judgment rather than fixed rules",
+   "bangla": "বিবেচনামূলক",
+   "example": "The new electronic platform reduces the scope for discretionary intervention in dollar trading.",
+   "date": "2026-12-30",
+   "gap": 1
+  },
+  {
+   "term": "Volatility",
+   "meaning": "tendency to change rapidly and unpredictably",
+   "bangla": "অস্থিরতা",
+   "example": "The foreign exchange market is experiencing high volatility due to import pressure.",
+   "date": "2026-12-30",
+   "gap": 1
+  },
+  {
+   "term": "contentious",
+   "meaning": "causing or likely to cause an argument or controversy",
+   "bangla": "বিতর্কিত",
+   "example": "The formula for allocating seats in the upper house remains a contentious political issue.",
+   "date": "2026-12-28",
+   "gap": 3
+  },
+  {
+   "term": "turbulent",
+   "meaning": "characterized by conflict, disorder, or instability",
+   "bangla": "অশান্ত / উত্তাল",
+   "example": "Commercial banks endured a turbulent year due to high non-performing loans and dollar liquidity strains.",
+   "date": "2026-12-28",
+   "gap": 3
+  },
+  {
+   "term": "juxtaposition",
+   "meaning": "the placement of two contrasting things side by side",
+   "bangla": "পাশাপাশি অবস্থান বা তুলনা",
+   "example": "The juxtaposition of a credit crunch in the private sector and high government borrowing reveals fiscal imbalances.",
+   "date": "2026-12-28",
+   "gap": 3
+  },
+  {
+   "term": "Malaise",
+   "meaning": "a general feeling of discomfort or a problematic condition that is hard to identify",
+   "bangla": "অস্বস্তি বা সমস্যা",
+   "example": "Mob vigilantism has become a persistent malaise in the country.",
+   "date": "2026-12-24",
+   "gap": 7
+  },
+  {
+   "term": "Arbitrary",
+   "meaning": "based on random choice rather than reason or law",
+   "bangla": "স্বেচ্ছাচারী",
+   "example": "The activists engaged in arbitrary detention of citizens without legal authority.",
+   "date": "2026-12-24",
+   "gap": 7
+  },
+  {
+   "term": "Siphoned",
+   "meaning": "to illegally transfer money from one account to another",
+   "bangla": "অবৈধভাবে সরিয়ে নেওয়া",
+   "example": "Hackers siphoned funds from customer accounts during the cyberattack.",
+   "date": "2026-12-24",
+   "gap": 7
+  }
+ ]
+}
