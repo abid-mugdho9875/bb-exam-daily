@@ -1,0 +1,491 @@
+{
+ "headline": "Bangladesh Bank cuts its policy rate to 9% and decides to liquidate Padma Bank, while external debt servicing payments continue to exceed incoming foreign disbursements.",
+ "keyFigures": [
+  {
+   "value": "7.97%",
+   "label": "Inflation, November 2026"
+  },
+  {
+   "value": "9.0%",
+   "label": "New BB Policy Rate"
+  },
+  {
+   "value": "$16.813b",
+   "label": "Remittances, July-December FY27"
+  },
+  {
+   "value": "$2.02b",
+   "label": "Foreign Debt Servicing, July-Nov FY27"
+  },
+  {
+   "value": "150%",
+   "label": "Debt Repayment-to-Disbursement Ratio"
+  }
+ ],
+ "editorials": [
+  {
+   "title": "Why should taxpayers pay for bureaucrats’ luxury?",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/why-should-taxpayers-pay-bureaucrats-luxury-4374541",
+   "source": "The Daily Star",
+   "summary": "The Officers’ Club in Dhaka, originally constructed at a cost of Tk 423.45 crore, is requesting an additional Tk 48 crore from the government treasury to complete unfinished work. The multi-storey facility features high-end amenities like spas and swimming pools, yet limits membership exclusively to senior public servants. Leasing the completed structure for private commercial operation could help recover public expenditure and ensure fiscal discipline.",
+   "examUse": "Essay or Focus Writing on Fiscal Discipline and Public Expenditure Management in Bangladesh"
+  },
+  {
+   "title": "Stop the sale of substandard fertilisers",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/stop-the-sale-substandard-fertilisers-4374046",
+   "source": "The Daily Star",
+   "summary": "Field testing across 17 upazilas revealed that several micronutrient fertilisers supplied by 42 companies lacked essential nutrient levels required by national standards. Substandard agricultural inputs cause poor crop yields and severe financial distress to farmers who cannot test quality prior to application. Rigorous enforcement of the Fertilizer Management Act and public disclosure of sample test results are necessary to protect agricultural output.",
+   "examUse": "Focus Writing on Agricultural Productivity and Food Security Challenges"
+  },
+  {
+   "title": "Don’t deviate far from the July charter",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/dont-deviate-far-the-july-charter-4371046",
+   "source": "The Daily Star",
+   "summary": "Draft constitutional amendments prepared by a parliamentary committee significantly depart from the agreed consensus of the July National Charter regarding the chief adviser selection panel and upper house composition. Altering the seat distribution mechanism in the proposed upper house risks creating a duplicate ruling party majority, defeating its purpose of providing legislative oversight. Maintaining political consensus is vital to prevent governance deadlocks and preserve trust among political forces.",
+   "examUse": "Essay on Constitutional Reforms, Democratic Governance, and Political Consensus"
+  }
+ ],
+ "news": [
+  {
+   "title": "Bangladesh Bank cuts policy rate, drops credit growth targets",
+   "url": "https://thefinancialexpress.com.bd/economy/bangladesh-bank-cuts-policy-rate-drops-credit-growth-targets",
+   "source": "The Financial Express",
+   "summary": "Bangladesh Bank lowered its policy interest rate by 50 basis points to 9 percent while eliminating traditional growth targets for public and private sector credit in its quarterly monetary policy. Private sector credit growth remained low at under 4.5 percent in November, prompting the central bank to also omit targets for net foreign assets, broad money, and GDP reserves.",
+   "numbers": [
+    "50 bps policy rate cut",
+    "Private credit growth <4.5% in Nov"
+   ]
+  },
+  {
+   "title": "Padma Bank to be liquidated",
+   "url": "https://thefinancialexpress.com.bd/economy/padma-bank-to-be-liquidated",
+   "source": "The Financial Express",
+   "summary": "In an unprecedented move for the domestic financial sector, the central bank announced the decision to liquidate the crisis-hit Padma Bank. The bank failed to recover from severe governance irregularities and liquidity shortages, with classified loans climbing to Tk 55.22 billion by September 2026, representing nearly 91 percent of its loan portfolio.",
+   "numbers": [
+    "Tk 55.22b classified loans",
+    "91% default ratio"
+   ]
+  },
+  {
+   "title": "Bangladesh earns $16.81b in remittances in July-December",
+   "url": "https://thefinancialexpress.com.bd/economy/bangladesh-earns-1681b-in-remittances-in-july-december-registers-36pc-growth",
+   "source": "The Financial Express",
+   "summary": "Remittance inflows reached $16.813 billion during the first six months of FY2026-27, registering a 3.6 percent increase over the same period in the prior fiscal year. However, monthly inflow plunged by 24.9 percent in December 2026 compared to December 2025, bringing in $2.395 billion.",
+   "numbers": [
+    "$16.813b remittances in 6 months",
+    "3.6% YoY growth"
+   ]
+  },
+  {
+   "title": "BB sells $445m in three days, but remittance dollar rate stays above Tk126",
+   "url": "https://www.tbsnews.net/economy/banking/bb-sells-445m-three-days-remittance-dollar-rate-stays-above-tk126-1647731",
+   "source": "The Business Standard",
+   "summary": "The central bank sold $445 million from foreign currency reserves over three consecutive days to support government import payments. Despite the dollar injection, commercial banks continued purchasing remittance dollars above Tk126 due to strong foreign currency demand and a $2 billion current account deficit.",
+   "numbers": [
+    "$445m sold from reserves in 3 days",
+    "$2b current account deficit"
+   ]
+  },
+  {
+   "title": "Bangladesh repays $150 for every $100 in foreign loan disbursements in Jul-Nov",
+   "url": "https://www.tbsnews.net/economy/bangladesh-repays-150-every-100-foreign-loan-disbursements-july-november-1648181",
+   "source": "The Business Standard",
+   "summary": "During the July-November period of FY2026-27, Bangladesh disbursed $2.02 billion toward foreign debt servicing while receiving $1.35 billion in foreign loan assistance. Consequently, the country paid out roughly $150 in principal and interest for every $100 received from development partners.",
+   "numbers": [
+    "$2.02b spent on foreign debt servicing",
+    "150% debt servicing ratio"
+   ]
+  },
+  {
+   "title": "Brain Station 23 to raise Tk 50m through QIO on SME platform",
+   "url": "https://thefinancialexpress.com.bd/stock/brain-station-23-to-raise-tk-50m-through-qio-on-sme-platform",
+   "source": "The Financial Express",
+   "summary": "Software services provider Brain Station 23 PLC obtained BSEC approval to raise Tk 50 million via a Qualified Investor Offer on the SME platform. The company becomes the first technology firm to list on the stock exchange's SME board.",
+   "numbers": [
+    "Tk 50m capital raise",
+    "5 million ordinary shares"
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "term": "Exchequer",
+   "pos": "noun",
+   "meaning": "the official national treasury or government funds",
+   "bangla": "সরকারি তহবিল / রাজকোষ",
+   "synonyms": [
+    "treasury",
+    "coffers",
+    "funds"
+   ],
+   "antonyms": [
+    "debt",
+    "liabilities"
+   ],
+   "example": "Constructing luxurious administrative facilities places an unnecessary burden on the public exchequer.",
+   "from": "Why should taxpayers pay for bureaucrats’ luxury?"
+  },
+  {
+   "term": "Consensual",
+   "pos": "adjective",
+   "meaning": "entered into or done by mutual consent of all parties",
+   "bangla": "সর্বসম্মত / পারস্পরিক সম্মতিভিত্তিক",
+   "synonyms": [
+    "unanimous",
+    "agreed",
+    "concurrent"
+   ],
+   "antonyms": [
+    "disputed",
+    "contentious"
+   ],
+   "example": "Political parties were urged to preserve the consensual nature of the National Charter.",
+   "from": "Don’t deviate far from the July charter"
+  },
+  {
+   "term": "Poignant",
+   "pos": "adjective",
+   "meaning": "evoking a keen sense of sadness, regret, or deep emotion",
+   "bangla": "হৃদয়বিদারক / গভীর অনুভূতিপূর্ণ",
+   "synonyms": [
+    "touching",
+    "moving",
+    "affecting"
+   ],
+   "antonyms": [
+    "unemotional",
+    "cheerful"
+   ],
+   "example": "It was a poignant occasion to mark the anniversary by expanding female education stipends.",
+   "from": "Khaleda Zia and the daughters who grew up"
+  },
+  {
+   "term": "Bicameral",
+   "pos": "adjective",
+   "meaning": "having two legislative chambers or houses",
+   "bangla": "দ্বিকক্ষবিশিষ্ট",
+   "synonyms": [
+    "two-chambered",
+    "dual-house"
+   ],
+   "antonyms": [
+    "unicameral"
+   ],
+   "example": "The committee debated whether establishing a bicameral parliament would effectively limit lower house power.",
+   "from": "Don’t deviate far from the July charter"
+  },
+  {
+   "term": "Intermediation",
+   "pos": "noun",
+   "meaning": "the action of serving as an intermediary between two financial parties",
+   "bangla": "আর্থিক মধ্যস্থতা",
+   "synonyms": [
+    "arbitration",
+    "negotiation",
+    "intervention"
+   ],
+   "antonyms": [],
+   "example": "High default rates hamper smooth financial intermediation across the commercial banking system.",
+   "from": "Policy rate cut fails to boost private credit growth, lending rate remains at 11.71%"
+  },
+  {
+   "term": "Obdurate",
+   "pos": "adjective",
+   "meaning": "stubbornly refusing to change one's opinion or course of action",
+   "bangla": "অনমনীয় / একগুঁয়ে",
+   "synonyms": [
+    "stubborn",
+    "unyielding",
+    "persistent"
+   ],
+   "antonyms": [
+    "flexible",
+    "compliant"
+   ],
+   "example": "Non-food inflation remained obdurate in late 2026 despite slight reductions in food costs.",
+   "from": "Inflation easing in late 2026 brings little respite"
+  },
+  {
+   "term": "Divergence",
+   "pos": "noun",
+   "meaning": "a difference or variance between two or more trends",
+   "bangla": "পার্থক্য / ভিন্নতা",
+   "synonyms": [
+    "disparity",
+    "deviation",
+    "variance"
+   ],
+   "antonyms": [
+    "convergence",
+    "agreement"
+   ],
+   "example": "The divergence between urban and rural inflation rates reflects unequal commodity price pressures.",
+   "from": "Inflation easing in late 2026 brings little respite"
+  },
+  {
+   "term": "Liquidation",
+   "pos": "noun",
+   "meaning": "the process of closing down a firm and distributing its assets to clear debts",
+   "bangla": "বিলুপ্তি / গুটিয়ে ফেলা",
+   "synonyms": [
+    "dissolution",
+    "winding-up",
+    "settlement"
+   ],
+   "antonyms": [
+    "inception",
+    "incorporation"
+   ],
+   "example": "The regulator initiated the liquidation of the failed commercial bank due to massive default debts.",
+   "from": "Padma Bank to be liquidated"
+  },
+  {
+   "term": "Stunt",
+   "pos": "verb",
+   "meaning": "to impede or hinder the normal growth or development of something",
+   "bangla": "বৃদ্ধি ব্যাহত করা",
+   "synonyms": [
+    "impede",
+    "hinder",
+    "inhibit"
+   ],
+   "antonyms": [
+    "foster",
+    "promote"
+   ],
+   "example": "Using micronutrient fertilisers of poor quality can stunt crop growth and lower farm output.",
+   "from": "Stop the sale of substandard fertilisers"
+  },
+  {
+   "term": "Revoked",
+   "pos": "verb",
+   "meaning": "officially canceled or taken back",
+   "bangla": "বাতিল করা / রদ করা",
+   "synonyms": [
+    "rescinded",
+    "annulled",
+    "canceled"
+   ],
+   "antonyms": [
+    "enacted",
+    "approved"
+   ],
+   "example": "The trade body warned that official permits would be revoked if companies distributed substandard products.",
+   "from": "Stop the sale of substandard fertilisers"
+  }
+ ],
+ "idioms": [
+  {
+   "phrase": "Pay through the nose",
+   "meaning": "to pay an excessively high price for goods or services",
+   "bangla": "অতিরিক্ত বা চড়া মূল্য প্রদান করা",
+   "example": "Low-income households continue to pay through the nose for essential goods despite a slight dip in general inflation."
+  },
+  {
+   "phrase": "Ring hollow",
+   "meaning": "to sound insincere, false, or meaningless",
+   "bangla": "ফাঁকা বুলি মনে হওয়া / ভিত্তিহীন শোনানো",
+   "example": "Government pledges to practice austerity ring hollow when spending on luxury administrative facilities continues."
+  },
+  {
+   "phrase": "Bail out",
+   "meaning": "to rescue a troubled enterprise or financial institution from bankruptcy",
+   "bangla": "আর্থিক উদ্ধার বা সহায়তা করা",
+   "example": "State institutions spent billions trying to bail out the troubled lender before central bank liquidations were declared."
+  }
+ ],
+ "oneWord": [
+  {
+   "clue": "The formal closing down and winding up of an insolvent company or bank",
+   "word": "liquidation"
+  },
+  {
+   "clue": "A legislature or parliament consisting of two separate chambers",
+   "word": "bicameral"
+  },
+  {
+   "clue": "The official national treasury or public funds of a government",
+   "word": "exchequer"
+  }
+ ],
+ "vocabQuiz": [
+  {
+   "q": "What is the SYNONYM of 'Obdurate' as used in recent economic reports?",
+   "options": [
+    "A) Flexible",
+    "B) Stubborn",
+    "C) Temporary",
+    "D) Subdued"
+   ],
+   "answer": 1,
+   "explain": "Obdurate means unyielding or stubborn, resisting change despite external pressure."
+  },
+  {
+   "q": "What is the ANTONYM of 'Consensual'?",
+   "options": [
+    "A) Disputed",
+    "B) Agreed",
+    "C) Unanimous",
+    "D) Harmonious"
+   ],
+   "answer": 0,
+   "explain": "Consensual means agreed to by all parties, making 'disputed' its direct opposite."
+  },
+  {
+   "q": "The expression 'pay through the nose' means to:",
+   "options": [
+    "A) Settle debt ahead of schedule",
+    "B) Borrow funds at zero interest",
+    "C) Pay an excessively high price",
+    "D) Evade tax obligations intentionally"
+   ],
+   "answer": 2,
+   "explain": "'Pay through the nose' implies paying far more for something than its actual value."
+  },
+  {
+   "q": "The regulatory board declared that commercial licenses would be ________ if safety guidelines were ignored.",
+   "options": [
+    "A) Stunted",
+    "B) Revoked",
+    "C) Intermediated",
+    "D) Responded"
+   ],
+   "answer": 1,
+   "explain": "'Revoked' means officially annulled, canceled, or withdrawn."
+  },
+  {
+   "q": "[REVIEW] Which word is a SYNONYM of 'Vehemently'?",
+   "options": [
+    "A) Gently",
+    "B) Passionately",
+    "C) Negligibly",
+    "D) Reluctantly"
+   ],
+   "answer": 1,
+   "explain": "Vehemently means expressing something in a forceful, passionate, or intense manner."
+  },
+  {
+   "q": "[REVIEW] Unverified rumors circulating online can easily ________ political violence and public disorder.",
+   "options": [
+    "A) Foment",
+    "B) Repeal",
+    "C) Indict",
+    "D) Subvert"
+   ],
+   "answer": 0,
+   "explain": "'Foment' means to instigate, stir up, or provoke trouble or rebellion."
+  }
+ ],
+ "focus": {
+  "topic": "Addressing Non-Performing Loans and Banking Sector Liquidation in Bangladesh",
+  "ideas": [
+   "Implementing strict bank resolution mechanisms, including the liquidation of non-viable lenders, to maintain overall financial sector stability.",
+   "Enforcing strict compliance with Basel III capital guidelines to cushion banks against systemic credit risks.",
+   "Streamlining money loan courts to accelerate recovery of defaulted loans exceeding threshold amounts.",
+   "Restricting executive spending and discretionary allowances in financial institutions to instill operational discipline.",
+   "Protecting depositor funds through sound central bank oversight and transparent governance structures."
+  ],
+  "openings": [
+   "The historic decision by Bangladesh Bank to liquidate a severely distressed commercial lender marks a decisive shift toward structural accountability in the national banking sector.",
+   "Persistent non-performing loans and weak corporate governance continue to undermine monetary policy transmission and financial stability in Bangladesh."
+  ]
+ },
+ "translations": [
+  {
+   "bn": "বাংলাদেশ ব্যাংক নীতিগত সুদের হার ৫০ বেসিস পয়েন্ট কমিয়ে ৯ শতাংশ নির্ধারণ করেছে।",
+   "en": "Bangladesh Bank has cut its policy interest rate by 50 basis points to 9 percent."
+  },
+  {
+   "bn": "কৃষকদের স্বার্থ রক্ষায় ভেজাল সার বিক্রি রোধে কঠোর আইন প্রয়োগ করা জরুরি।",
+   "en": "Strict enforcement of laws is essential to stop the sale of substandard fertilisers to protect farmers' interests."
+  },
+  {
+   "bn": "অপচয় রোধ ও রাজকোষের ওপর চাপ কমাতে সরকারি ব্যয়ে স্বচ্ছতা নিশ্চিত করা প্রয়োজন।",
+   "en": "Ensuring transparency in public spending is necessary to prevent waste and reduce pressure on the public exchequer."
+  }
+ ],
+ "facts": [
+  "Bangladesh received $16.813 billion in remittances during July–December FY27, representing a 3.6% YoY growth.",
+  "Bangladesh spent $2.02 billion servicing foreign debt while receiving $1.35 billion in disbursements during July–November FY27.",
+  "Point-to-point general inflation in Bangladesh fell to 7.97% in November 2026 from 8.27% in October.",
+  "Bangladesh Bank reduced its policy interest rate by 50 basis points to 9% for the January-March 2027 quarter.",
+  "Brain Station 23 PLC is set to raise Tk 50 million via QIO as the first IT company on the stock exchange's SME platform."
+ ],
+ "date": "2027-01-01",
+ "model": "gemini-3.5-flash",
+ "notes": [],
+ "review": [
+  {
+   "term": "Incendiary",
+   "meaning": "tending to stir up conflict, anger, or violence",
+   "bangla": "উস্কানিমূলক / উত্তেজক",
+   "example": "Political leaders should avoid making incendiary public statements during sensitive national transitions.",
+   "date": "2026-12-31",
+   "gap": 1
+  },
+  {
+   "term": "Instigate",
+   "meaning": "to provoke, incite, or bring about an action or event",
+   "bangla": "প্ররোচিত করা / উস্কানি দেওয়া",
+   "example": "Unscrupulous elements tried to instigate labor unrest in the industrial zone.",
+   "date": "2026-12-31",
+   "gap": 1
+  },
+  {
+   "term": "Indictment",
+   "meaning": "a formal charge or strong expression of condemnation",
+   "bangla": "অভিযুক্তকরণ / তীব্র নিন্দা",
+   "example": "The rising proportion of non-performing loans is a severe indictment of weak corporate governance in banking.",
+   "date": "2026-12-31",
+   "gap": 1
+  },
+  {
+   "term": "foment",
+   "meaning": "to instigate or stir up trouble or rebellion",
+   "bangla": "উসকে দেওয়া বা প্ররোচিত করা",
+   "example": "Fugitive politicians must not be allowed to foment political unrest from foreign soil.",
+   "date": "2026-12-29",
+   "gap": 3
+  },
+  {
+   "term": "repeal",
+   "meaning": "to officially revoke or annul a law or regulation",
+   "bangla": "রহিত করা বা বাতিল করা",
+   "example": "The NBR plans to repeal statutory tax exemption orders in phases ahead of the IMF visit.",
+   "date": "2026-12-29",
+   "gap": 3
+  },
+  {
+   "term": "negligible",
+   "meaning": "so small or unimportant as to be not worth considering",
+   "bangla": "নগণ্য বা তুচ্ছ",
+   "example": "Central bank officials reported that physical damage from attempted cyberattacks was negligible.",
+   "date": "2026-12-29",
+   "gap": 3
+  },
+  {
+   "term": "Spate",
+   "meaning": "a sudden large number of similar events occurring in a short time",
+   "bangla": "আকস্মিক প্রাচুর্য বা ঢল",
+   "example": "The banking sector faced a sudden spate of cyber breaches over the past week.",
+   "date": "2026-12-25",
+   "gap": 7
+  },
+  {
+   "term": "Subversive",
+   "meaning": "seeking or intended to disrupt or overthrow an established system",
+   "bangla": "ধ্বংসাত্মক বা সরকার-বিরোধী",
+   "example": "Law enforcement agencies were alerted to prevent subversive activities targeting major highways.",
+   "date": "2026-12-25",
+   "gap": 7
+  },
+  {
+   "term": "Vehemently",
+   "meaning": "in a forceful, passionate, or intense manner",
+   "bangla": "প্রবলভাবে বা তীব্রভাবে",
+   "example": "Business leaders vehemently criticized blockades that halted internal trade.",
+   "date": "2026-12-25",
+   "gap": 7
+  }
+ ]
+}
