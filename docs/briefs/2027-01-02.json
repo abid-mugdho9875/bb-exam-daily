@@ -1,0 +1,446 @@
+{
+ "headline": "Bangladesh Bank lowers private sector credit growth targets and initiates the first-ever liquidation of a private bank amid ongoing economic adjustments.",
+ "keyFigures": [
+  {
+   "value": "7.97%",
+   "label": "Inflation, November"
+  },
+  {
+   "value": "$28.57 billion",
+   "label": "BPM6 Forex Reserves"
+  },
+  {
+   "value": "7.0%",
+   "label": "Revised Credit Growth Target"
+  },
+  {
+   "value": "33.8%",
+   "label": "Gross NPL Ratio"
+  },
+  {
+   "value": "Tk5,252.96 crore",
+   "label": "Chittagong Port Revenue Surplus"
+  }
+ ],
+ "editorials": [
+  {
+   "title": "Towards a more accountable state",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/towards-more-accountable-state-4375196",
+   "source": "The Daily Star",
+   "summary": "The editorial highlights a significant rise in human rights violations, including rape and mob violence, throughout 2026. It criticizes the failure of law enforcement and the lack of institutional oversight in prisons. The government is urged to prioritize accountability and implement reforms to protect civil liberties as it completes its first year in office.",
+   "examUse": "Essay on Human Rights, Rule of Law, or Governance"
+  },
+  {
+   "title": "End arbitrary limits on women's mobility",
+   "url": "https://www.thedailystar.net/opinion/editorial/news/end-arbitrary-limits-womens-mobility-4374801",
+   "source": "The Daily Star",
+   "summary": "The piece condemns the recent harassment of a female student by immigration officials who prevented her from traveling abroad. It argues that gender-based restrictions are discriminatory and lack legal basis, violating constitutional rights. The government is called upon to establish clear, non-discriminatory guidelines for immigration screening.",
+   "examUse": "Focus writing on Gender Equality or Fundamental Rights"
+  }
+ ],
+ "news": [
+  {
+   "title": "Bangladesh Bank decides to liquidate Padma Bank",
+   "url": "https://thefinancialexpress.com.bd/economy/bangladesh-bank-decides-to-liquidate-padma-bank",
+   "source": "The Financial Express",
+   "summary": "In an unprecedented move for the country's banking sector, the central bank has formally decided to liquidate the struggling Padma Bank.",
+   "numbers": [
+    "First-ever liquidation"
+   ]
+  },
+  {
+   "title": "BB cuts private sector credit growth target to 7%",
+   "url": "https://www.tbsnews.net/economy/policy-rate-cut-fails-boost-private-credit-growth-lending-rate-remains-1171-1648046",
+   "source": "The Business Standard",
+   "summary": "The central bank reduced its private sector credit growth target to 7% and cut the policy rate by 50 basis points to 9% to combat sluggish investment.",
+   "numbers": [
+    "7% growth target",
+    "9% policy rate"
+   ]
+  },
+  {
+   "title": "Reserve buffer shrinks as 2027 begins",
+   "url": "https://thefinancialexpress.com.bd/bangladesh/reserve-buffer-shrinks-as-2027-begins-with-rising-imports-weak-inflows",
+   "source": "The Financial Express",
+   "summary": "Foreign exchange reserves have dropped significantly due to rising import costs and weaker remittance inflows, putting pressure on the external balance.",
+   "numbers": [
+    "$28.64 billion reserves"
+   ]
+  },
+  {
+   "title": "T+1 settlement cycle to be introduced",
+   "url": "",
+   "source": "The Financial Express",
+   "summary": "The capital market will transition to a T+1 settlement cycle starting January 4 to increase transaction efficiency.",
+   "numbers": [
+    "January 4 launch"
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "term": "Liquidate",
+   "pos": "verb",
+   "meaning": "to close a business and sell its assets to pay debts",
+   "bangla": "অবসায়ন করা",
+   "synonyms": [
+    "dissolve",
+    "wind up"
+   ],
+   "antonyms": [
+    "establish"
+   ],
+   "example": "The central bank decided to liquidate the failing financial institution.",
+   "from": "Bangladesh Bank decides to liquidate Padma Bank"
+  },
+  {
+   "term": "Obdurate",
+   "pos": "adjective",
+   "meaning": "stubbornly refusing to change one's opinion or course of action",
+   "bangla": "অদম্য",
+   "synonyms": [
+    "stubborn",
+    "inflexible"
+   ],
+   "antonyms": [
+    "pliant"
+   ],
+   "example": "Non-food inflation remained obdurate despite efforts to lower it.",
+   "from": "Inflation easing in late 2026 brings little respite"
+  },
+  {
+   "term": "Divergence",
+   "pos": "noun",
+   "meaning": "the process or state of separating or becoming different",
+   "bangla": "পার্থক্য",
+   "synonyms": [
+    "disparity",
+    "deviation"
+   ],
+   "antonyms": [
+    "convergence"
+   ],
+   "example": "The divergence between food and non-food inflation rates is concerning.",
+   "from": "Inflation easing in late 2026 brings little respite"
+  },
+  {
+   "term": "Stagnant",
+   "pos": "adjective",
+   "meaning": "showing no activity; dull and sluggish",
+   "bangla": "স্থবির",
+   "synonyms": [
+    "inactive",
+    "motionless"
+   ],
+   "antonyms": [
+    "dynamic"
+   ],
+   "example": "Investment remains stagnant due to political and economic uncertainty.",
+   "from": "BB cuts private sector credit growth target to 7% amid sluggish lending"
+  },
+  {
+   "term": "Concurrent",
+   "pos": "adjective",
+   "meaning": "existing, happening, or done at the same time",
+   "bangla": "সমসাময়িক",
+   "synonyms": [
+    "simultaneous",
+    "coincident"
+   ],
+   "antonyms": [
+    "separate"
+   ],
+   "example": "Inspections will run concurrent with the factory construction phase.",
+   "from": "No more long wait. You can start your business in just 14 days from January!"
+  },
+  {
+   "term": "Mitigate",
+   "pos": "verb",
+   "meaning": "to make something less severe, serious, or painful",
+   "bangla": "প্রশমিত করা",
+   "synonyms": [
+    "alleviate",
+    "ease"
+   ],
+   "antonyms": [
+    "aggravate"
+   ],
+   "example": "The budget aims to mitigate the impact of financial-sector crises.",
+   "from": "Tackling fiscal pressures from debt buildup high priority"
+  },
+  {
+   "term": "Disbursement",
+   "pos": "noun",
+   "meaning": "the payment of money from a fund",
+   "bangla": "অর্থ প্রদান",
+   "synonyms": [
+    "expenditure",
+    "payment"
+   ],
+   "antonyms": [
+    "collection"
+   ],
+   "example": "Foreign loan disbursement has declined significantly this fiscal year.",
+   "from": "Debt repayments outpace foreign loan inflows in Jul-Nov FY27"
+  },
+  {
+   "term": "Provisional",
+   "pos": "adjective",
+   "meaning": "arranged or existing for the present, possibly to be changed later",
+   "bangla": "সাময়িক",
+   "synonyms": [
+    "temporary",
+    "interim"
+   ],
+   "antonyms": [
+    "permanent"
+   ],
+   "example": "The ERD released provisional data on foreign debt servicing.",
+   "from": "Debt repayments outpace foreign loan inflows in Jul-Nov FY27"
+  },
+  {
+   "term": "Arbitrary",
+   "pos": "adjective",
+   "meaning": "based on random choice rather than any reason or system",
+   "bangla": "স্বেচ্ছাচারী",
+   "synonyms": [
+    "capricious",
+    "random"
+   ],
+   "antonyms": [
+    "rational"
+   ],
+   "example": "The airport authorities imposed arbitrary limits on the woman's travel.",
+   "from": "End arbitrary limits on women's mobility"
+  },
+  {
+   "term": "Transparency",
+   "pos": "noun",
+   "meaning": "the quality of being open and honest",
+   "bangla": "স্বচ্ছতা",
+   "synonyms": [
+    "clarity",
+    "openness"
+   ],
+   "antonyms": [
+    "secrecy"
+   ],
+   "example": "Regulatory reforms are essential to ensure market transparency.",
+   "from": "Capital Market: Major developments in 2026, outlook for 2027"
+  }
+ ],
+ "idioms": [
+  {
+   "phrase": "Pay through the nose",
+   "meaning": "to pay an extremely high price",
+   "bangla": "অতিরিক্ত মূল্য পরিশোধ করা",
+   "example": "Consumers had to pay through the nose for essential goods throughout 2026."
+  },
+  {
+   "phrase": "Fall on deaf ears",
+   "meaning": "to be ignored or disregarded",
+   "bangla": "উপেক্ষা করা",
+   "example": "Bangladesh's extradition request to India has unfortunately fallen on deaf ears."
+  },
+  {
+   "phrase": "Cut red tape",
+   "meaning": "to reduce bureaucratic delays and complex procedures",
+   "bangla": "আমলাতান্ত্রিক জটিলতা কমানো",
+   "example": "The new business initiative aims to cut red tape for entrepreneurs."
+  }
+ ],
+ "oneWord": [
+  {
+   "clue": "a person who is forced to leave their country due to war or persecution",
+   "word": "refugee"
+  },
+  {
+   "clue": "the total value of goods and services produced within a country in a year",
+   "word": "GDP"
+  },
+  {
+   "clue": "a person who holds a position of authority in a company or organization",
+   "word": "executive"
+  }
+ ],
+ "vocabQuiz": [
+  {
+   "q": "Which word is a synonym for 'Obdurate'?",
+   "options": [
+    "Flexible",
+    "Stubborn",
+    "Yielding",
+    "Agreeable"
+   ],
+   "answer": 1,
+   "explain": "Obdurate means stubbornly refusing to change."
+  },
+  {
+   "q": "Choose the correct meaning of 'Pay through the nose'.",
+   "options": [
+    "To pay a fair price",
+    "To pay very little",
+    "To pay an exorbitant amount",
+    "To avoid paying"
+   ],
+   "answer": 2,
+   "explain": "It means paying a very high price."
+  },
+  {
+   "q": "What is the antonym of 'Transparency'?",
+   "options": [
+    "Clarity",
+    "Openness",
+    "Secrecy",
+    "Honesty"
+   ],
+   "answer": 2,
+   "explain": "Secrecy is the opposite of transparency."
+  },
+  {
+   "q": "Which word describes 'existing at the same time'?",
+   "options": [
+    "Provisional",
+    "Concurrent",
+    "Stagnant",
+    "Arbitrary"
+   ],
+   "answer": 1,
+   "explain": "Concurrent means happening simultaneously."
+  },
+  {
+   "q": "Choose the meaning of 'Impunity' (Review word).",
+   "options": [
+    "Exemption from punishment",
+    "Strict legal action",
+    "A heavy fine",
+    "Public apology"
+   ],
+   "answer": 0,
+   "explain": "Impunity means being free from consequences."
+  },
+  {
+   "q": "What does 'Volatility' (Review word) mean?",
+   "options": [
+    "Stability",
+    "Rapid change",
+    "Lack of interest",
+    "Illegal transfer"
+   ],
+   "answer": 1,
+   "explain": "Volatility refers to the tendency to change rapidly."
+  }
+ ],
+ "focus": {
+  "topic": "The Need for Institutional Accountability in Bangladesh",
+  "ideas": [
+   "Rising human rights violations and mob violence require urgent legal intervention.",
+   "The banking sector needs strict oversight, evidenced by the first-ever liquidation of a private bank.",
+   "Regulatory reforms in the capital market must focus on transparency and investor protection.",
+   "Simplifying business registration processes is critical to improving the investment climate.",
+   "Economic stability depends on addressing high inflation and managing foreign debt effectively."
+  ],
+  "openings": [
+   "As Bangladesh navigates a challenging economic and political landscape, the restoration of institutional accountability has become the country's most pressing necessity.",
+   "The events of 2026, characterized by both regulatory progress and persistent social unrest, underscore the urgent need for a governance model rooted in the rule of law."
+  ]
+ },
+ "translations": [
+  {
+   "bn": "রাজনৈতিক স্থিতিশীলতা দেশের অর্থনৈতিক প্রবৃদ্ধিকে ত্বরান্বিত করার জন্য অত্যন্ত গুরুত্বপূর্ণ।",
+   "en": "Political stability is crucial to accelerate the country’s economic growth."
+  },
+  {
+   "bn": "বাংলাদেশ ব্যাংক প্রথমবারের মতো একটি বেসরকারি ব্যাংক অবসায়নের সিদ্ধান্ত নিয়েছে।",
+   "en": "Bangladesh Bank has decided to liquidate a private bank for the first time."
+  },
+  {
+   "bn": "মুদ্রাস্ফীতি কিছুটা কমলেও তা সাধারণ মানুষের জীবনযাত্রার ব্যয়ে তেমন স্বস্তি আনছে না।",
+   "en": "Although inflation has eased slightly, it is bringing little respite to the cost of living for common people."
+  }
+ ],
+ "facts": [
+  "Bangladesh Bank decided to liquidate Padma Bank, marking the first such instance in the country.",
+  "The point-to-point inflation rate in Bangladesh declined to 7.97% in November 2026.",
+  "Bangladesh's foreign exchange reserves fell to $28.57 billion under the IMF's BPM6 method by year-end 2026.",
+  "Chittagong Port handled a record 3.5 million TEUs of containers during the year 2026.",
+  "The government plans to shorten the 2027-28 fiscal year to nine months to transition to an April-March cycle."
+ ],
+ "date": "2027-01-02",
+ "model": "gemini-3.1-flash-lite",
+ "notes": [],
+ "review": [
+  {
+   "term": "Exchequer",
+   "meaning": "the official national treasury or government funds",
+   "bangla": "সরকারি তহবিল / রাজকোষ",
+   "example": "Constructing luxurious administrative facilities places an unnecessary burden on the public exchequer.",
+   "date": "2027-01-01",
+   "gap": 1
+  },
+  {
+   "term": "Consensual",
+   "meaning": "entered into or done by mutual consent of all parties",
+   "bangla": "সর্বসম্মত / পারস্পরিক সম্মতিভিত্তিক",
+   "example": "Political parties were urged to preserve the consensual nature of the National Charter.",
+   "date": "2027-01-01",
+   "gap": 1
+  },
+  {
+   "term": "Poignant",
+   "meaning": "evoking a keen sense of sadness, regret, or deep emotion",
+   "bangla": "হৃদয়বিদারক / গভীর অনুভূতিপূর্ণ",
+   "example": "It was a poignant occasion to mark the anniversary by expanding female education stipends.",
+   "date": "2027-01-01",
+   "gap": 1
+  },
+  {
+   "term": "Impunity",
+   "meaning": "exemption from punishment or negative consequences",
+   "bangla": "শাস্তি থেকে মুক্তি",
+   "example": "The government must act to break the cycle of impunity for human trafficking kingpins.",
+   "date": "2026-12-30",
+   "gap": 3
+  },
+  {
+   "term": "Discretionary",
+   "meaning": "based on individual judgment rather than fixed rules",
+   "bangla": "বিবেচনামূলক",
+   "example": "The new electronic platform reduces the scope for discretionary intervention in dollar trading.",
+   "date": "2026-12-30",
+   "gap": 3
+  },
+  {
+   "term": "Volatility",
+   "meaning": "tendency to change rapidly and unpredictably",
+   "bangla": "অস্থিরতা",
+   "example": "The foreign exchange market is experiencing high volatility due to import pressure.",
+   "date": "2026-12-30",
+   "gap": 3
+  },
+  {
+   "term": "Apathy",
+   "meaning": "lack of interest, enthusiasm, or concern",
+   "bangla": "উদাসীনতা",
+   "example": "Public apathy toward environmental regulations allows pollution to continue unchecked.",
+   "date": "2026-12-26",
+   "gap": 7
+  },
+  {
+   "term": "Siphoned",
+   "meaning": "to draw off or transfer money illegally",
+   "bangla": "অবৈধভাবে সরিয়ে নেওয়া",
+   "example": "Hackers siphoned millions from the bank's digital accounts.",
+   "date": "2026-12-26",
+   "gap": 7
+  },
+  {
+   "term": "Complacency",
+   "meaning": "a feeling of smug or uncritical satisfaction with oneself",
+   "bangla": "আত্মতুষ্টি",
+   "example": "The finance minister warned that there is no room for complacency regarding cybersecurity.",
+   "date": "2026-12-26",
+   "gap": 7
+  }
+ ]
+}
